@@ -236,50 +236,52 @@ $(function() {
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> kMPELowerZoneMasterChannel = 0;</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> kMPEUpperZoneMasterChannel = 15;</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>  <span class="keyword">inline</span> <span class="keywordtype">bool</span> IsMasterChannel(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c == 0)||(c == 15)); }</div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  <span class="keywordtype">bool</span> IsInLowerZone(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c &gt; 0)&amp;&amp;(c &lt; mMPELowerZoneChannels)); }</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  <span class="keywordtype">bool</span> IsInUpperZone(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c &lt; 15)&amp;&amp;(c &gt; 15 - mMPEUpperZoneChannels)); }</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  <span class="keywordtype">int</span> MasterChannelFor(<span class="keywordtype">int</span> memberChan)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> IsInUpperZone(memberChan) ? kMPEUpperZoneMasterChannel : kMPELowerZoneMasterChannel; }</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  <span class="keywordtype">int</span> MasterZoneFor(<span class="keywordtype">int</span> memberChan)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> IsInUpperZone(memberChan) ? 1 : 0; }</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span> </div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>  <span class="comment">// handy functions for writing loops on lower and upper Zone member channels</span></div>
-<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>  <span class="keywordtype">int</span> LowerZoneStart()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 1; }</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>  <span class="keywordtype">int</span> LowerZoneEnd()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mMPELowerZoneChannels - 1; }</div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>  <span class="keywordtype">int</span> UpperZoneStart()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 16 - mMPEUpperZoneChannels; }</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>  <span class="keywordtype">int</span> UpperZoneEnd()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 14; }</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span> </div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>  <span class="keywordtype">void</span> SetMPEZones(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> nChans);</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>  <span class="keywordtype">void</span> SetChannelPitchBendRange(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> range);</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span> </div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEventBasic(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEventMPE(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEvent(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>  <span class="keywordtype">void</span> HandleRPN(<a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg);</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  <span class="keywordtype">void</span> AddNoteOnExpressionEvents(<span class="keyword">const</span> <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a>&amp; noteOn);</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span> </div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  <span class="comment">// basic MIDI data</span></div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  <a class="code hl_class" href="class_voice_allocator.html">VoiceAllocator</a> mVoiceAllocator;</div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  uint16_t mUnisonVoices{1};</div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <a class="code hl_class" href="class_i_midi_queue_base.html">IMidiQueue</a> mMidiQueue;</div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>  <span class="keywordtype">float</span> mVelocityLUT[128];</div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  <span class="keywordtype">float</span> mAfterTouchLUT[128];</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  ChannelState mChannelStates[16]{};</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>  <span class="keywordtype">int</span> mBlockSize;</div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>  int64_t mSampleTime{0};</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  <span class="keywordtype">double</span> mSampleRate = DEFAULT_SAMPLE_RATE;</div>
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  <span class="keywordtype">bool</span> mVoicesAreActive = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  <span class="keywordtype">int</span> mNonMPEPitchBendRange = kDefaultPitchBendRange;</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  </div>
-<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  <span class="comment">// the synth will startup in basic MIDI mode. When an MPE Zone setup message is received, MPE mode is entered.</span></div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  <span class="comment">// To leave MPE mode, use RPNs to set all MPE zone channel counts to 0 as per the MPE spec.</span></div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="keywordtype">bool</span> mMPEMode{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span> </div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  <span class="comment">// MPE state - channels in zone including master channels.</span></div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  <span class="keywordtype">int</span> mMPELowerZoneChannels{0};</div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  <span class="keywordtype">int</span> mMPEUpperZoneChannels{0};</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>};</div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span> </div>
-<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>END_IPLUG_NAMESPACE</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  <span class="comment">// Channels 0 and 15 are only master channels if their zone exists: a zone with 15 member channels has the other one as a member</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  <span class="keywordtype">bool</span> IsMasterChannelOfZone(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c == kMPELowerZoneMasterChannel) &amp;&amp; mMPELowerZoneChannels) || ((c == kMPEUpperZoneMasterChannel) &amp;&amp; mMPEUpperZoneChannels); }</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  <span class="keywordtype">bool</span> IsInLowerZone(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c &gt; 0)&amp;&amp;(c &lt; mMPELowerZoneChannels)); }</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  <span class="keywordtype">bool</span> IsInUpperZone(<span class="keywordtype">int</span> c)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> ((c &lt; 15)&amp;&amp;(c &gt; 15 - mMPEUpperZoneChannels)); }</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>  <span class="keywordtype">int</span> MasterChannelFor(<span class="keywordtype">int</span> memberChan)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> IsInUpperZone(memberChan) ? kMPEUpperZoneMasterChannel : kMPELowerZoneMasterChannel; }</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>  <span class="keywordtype">int</span> MasterZoneFor(<span class="keywordtype">int</span> memberChan)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> IsInUpperZone(memberChan) ? 1 : 0; }</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span> </div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>  <span class="comment">// handy functions for writing loops on lower and upper Zone member channels</span></div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>  <span class="keywordtype">int</span> LowerZoneStart()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 1; }</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>  <span class="keywordtype">int</span> LowerZoneEnd()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mMPELowerZoneChannels - 1; }</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>  <span class="keywordtype">int</span> UpperZoneStart()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 16 - mMPEUpperZoneChannels; }</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>  <span class="keywordtype">int</span> UpperZoneEnd()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> 14; }</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>  <span class="keywordtype">void</span> SetMPEZones(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> nChans);</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  <span class="keywordtype">void</span> SetChannelPitchBendRange(<span class="keywordtype">int</span> channel, <span class="keywordtype">int</span> range);</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span> </div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEventBasic(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEventMPE(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a> MidiMessageToEvent(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a>&amp; msg);</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  <span class="keywordtype">void</span> HandleRPN(<a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg);</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  <span class="keywordtype">void</span> AddNoteOnExpressionEvents(<span class="keyword">const</span> <a class="code hl_struct" href="_voice_allocator_8h.html#struct_voice_input_event">VoiceInputEvent</a>&amp; noteOn);</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  <span class="comment">// basic MIDI data</span></div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <a class="code hl_class" href="class_voice_allocator.html">VoiceAllocator</a> mVoiceAllocator;</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>  uint16_t mUnisonVoices{1};</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  <a class="code hl_class" href="class_i_midi_queue_base.html">IMidiQueue</a> mMidiQueue;</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  <span class="keywordtype">float</span> mVelocityLUT[128];</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>  <span class="keywordtype">float</span> mAfterTouchLUT[128];</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>  ChannelState mChannelStates[16]{};</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  <span class="keywordtype">int</span> mBlockSize;</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  int64_t mSampleTime{0};</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  <span class="keywordtype">double</span> mSampleRate = DEFAULT_SAMPLE_RATE;</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  <span class="keywordtype">bool</span> mVoicesAreActive = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  <span class="keywordtype">int</span> mNonMPEPitchBendRange = kDefaultPitchBendRange;</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  </div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="comment">// the synth will startup in basic MIDI mode. When an MPE Zone setup message is received, MPE mode is entered.</span></div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  <span class="comment">// To leave MPE mode, use RPNs to set all MPE zone channel counts to 0 as per the MPE spec.</span></div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  <span class="keywordtype">bool</span> mMPEMode{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span> </div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  <span class="comment">// MPE state - channels in zone including master channels.</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>  <span class="keywordtype">int</span> mMPELowerZoneChannels{0};</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>  <span class="keywordtype">int</span> mMPEUpperZoneChannels{0};</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>};</div>
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span> </div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>END_IPLUG_NAMESPACE</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
 <div class="ttc" id="a_i_plug_constants_8h_html"><div class="ttname"><a href="_i_plug_constants_8h.html">IPlugConstants.h</a></div><div class="ttdoc">IPlug Constant definitions, Types, magic numbers.</div></div>
 <div class="ttc" id="a_i_plug_logger_8h_html"><div class="ttname"><a href="_i_plug_logger_8h.html">IPlugLogger.h</a></div><div class="ttdoc">IPlug logging a.k.a tracing functionality.</div></div>
 <div class="ttc" id="a_i_plug_midi_8h_html"><div class="ttname"><a href="_i_plug_midi_8h.html">IPlugMidi.h</a></div><div class="ttdoc">MIDI and sysex structs/utilites.</div></div>
