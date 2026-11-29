@@ -110,7 +110,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3cb500891a5a577c4f98274bbcaefb93"><td class="mdescLeft">&#160;</td><td class="mdescRight">If you are using this class in a non-traditional mode of polyphony (e.g.to stack loads of voices) you might want to manually <a class="el" href="class_midi_synth.html#a3cb500891a5a577c4f98274bbcaefb93" title="If you are using this class in a non-traditional mode of polyphony (e.g.to stack loads of voices) you...">SetVoicesActive()</a> usually this would happen when you trigger notes.  <a href="class_midi_synth.html#a3cb500891a5a577c4f98274bbcaefb93">More...</a><br /></td></tr>
 <tr class="separator:a3cb500891a5a577c4f98274bbcaefb93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f0819fc5c8c7a775c636729ca4807be"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_synth.html#a0f0819fc5c8c7a775c636729ca4807be">InitBasicMPE</a> ()</td></tr>
+<tr class="memdesc:a0f0819fc5c8c7a775c636729ca4807be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enter MPE mode with a lower zone that uses all 15 member channels, as if an MPE Configuration Message had been received.  <a href="class_midi_synth.html#a0f0819fc5c8c7a775c636729ca4807be">More...</a><br /></td></tr>
 <tr class="separator:a0f0819fc5c8c7a775c636729ca4807be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a211041a3b6099896bb96513e22cba5de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_synth.html#a211041a3b6099896bb96513e22cba5de">ExitMPE</a> ()</td></tr>
+<tr class="memdesc:a211041a3b6099896bb96513e22cba5de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove both MPE zones, which returns the synth to basic MIDI mode.  <a href="class_midi_synth.html#a211041a3b6099896bb96513e22cba5de">More...</a><br /></td></tr>
+<tr class="separator:a211041a3b6099896bb96513e22cba5de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa0f4ff36cf1aef63ddd0d9a8aba460d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_synth.html#aaa0f4ff36cf1aef63ddd0d9a8aba460d">IsMPEMode</a> () const</td></tr>
+<tr class="separator:aaa0f4ff36cf1aef63ddd0d9a8aba460d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6d9340b91d818885b552cb31eb4ca7b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_synth.html#ae6d9340b91d818885b552cb31eb4ca7b">NMPEMemberChannels</a> (bool upperZone) const</td></tr>
+<tr class="separator:ae6d9340b91d818885b552cb31eb4ca7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a57d033c29de4e358cb5c9f96e63bb179"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_synth.html#a57d033c29de4e358cb5c9f96e63bb179">SetPitchBendRange</a> (int pitchBendRange)</td></tr>
 <tr class="memdesc:a57d033c29de4e358cb5c9f96e63bb179"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the pitch bend range for non-MPE mode.  <a href="class_midi_synth.html#a57d033c29de4e358cb5c9f96e63bb179">More...</a><br /></td></tr>
 <tr class="separator:a57d033c29de4e358cb5c9f96e63bb179"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -230,7 +238,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00144">144</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00165">165</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -271,9 +279,39 @@ Static Public Attributes</h2></td></tr>
 <p>adds a <a class="el" href="class_synth_voice.html">SynthVoice</a> to this <a class="el" href="class_midi_synth.html" title="A monophonic/polyphonic synthesiser base class which can be supplied with a custom voice.">MidiSynth</a>, taking ownership of the object. </p>
 <p >A note is only played by the voices in its zone, so with MPE a note in the upper zone needs voices added to zone 1 (the lower zone, and non-MPE notes, use zone 0). </p>
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00139">139</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00160">160</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_voice_allocator_8cpp_source.html#l00054">VoiceAllocator::AddVoice()</a>.</p>
+
+</div>
+</div>
+<a id="a211041a3b6099896bb96513e22cba5de" name="a211041a3b6099896bb96513e22cba5de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a211041a3b6099896bb96513e22cba5de">&#9670;&#160;</a></span>ExitMPE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MidiSynth::ExitMPE </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove both MPE zones, which returns the synth to basic MIDI mode. </p>
+<p >This releases the notes that are sounding. Call it on the audio thread, or when audio is not being processed. </p>
+
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00077">77</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -301,7 +339,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00126">126</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00147">147</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -329,7 +367,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00121">121</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00142">142</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -356,7 +394,73 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00068">68</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p>Enter MPE mode with a lower zone that uses all 15 member channels, as if an MPE Configuration Message had been received. </p>
+<p >Like such a message, this releases the notes that are sounding. Call it on the audio thread, or when audio is not being processed. </p>
+
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00070">70</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+
+</div>
+</div>
+<a id="aaa0f4ff36cf1aef63ddd0d9a8aba460d" name="aaa0f4ff36cf1aef63ddd0d9a8aba460d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa0f4ff36cf1aef63ddd0d9a8aba460d">&#9670;&#160;</a></span>IsMPEMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MidiSynth::IsMPEMode </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd><code>true</code> if the synth is in MPE mode, i.e. it has at least one MPE zone </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00084">84</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+
+</div>
+</div>
+<a id="ae6d9340b91d818885b552cb31eb4ca7b" name="ae6d9340b91d818885b552cb31eb4ca7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6d9340b91d818885b552cb31eb4ca7b">&#9670;&#160;</a></span>NMPEMemberChannels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int MidiSynth::NMPEMemberChannels </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>upperZone</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">upperZone</td><td><code>true</code> for the upper zone, <code>false</code> for the lower zone </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of member channels in the zone, which is 0 if there is no such zone </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00088">88</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -383,7 +487,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00132">132</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00153">153</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -444,7 +548,7 @@ Static Public Attributes</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the synth is silent </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8cpp_source.html#l00488">488</a> of file <a class="el" href="_midi_synth_8cpp_source.html">MidiSynth.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8cpp_source.html#l00492">492</a> of file <a class="el" href="_midi_synth_8cpp_source.html">MidiSynth.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="_voice_allocator_8h_source.html#l00127">VoiceAllocator::AddEvent()</a>, <a class="el" href="class_synth_voice.html#a96f96e8a0c34444a06ebf0a445707ebd">SynthVoice::GetBusy()</a>, and <a class="el" href="_voice_allocator_8cpp_source.html#l00205">VoiceAllocator::ProcessEvents()</a>.</p>
 
@@ -501,7 +605,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00092">92</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00113">113</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -529,7 +633,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00116">116</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00137">137</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -565,7 +669,7 @@ Static Public Attributes</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00101">101</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00122">122</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -593,7 +697,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00111">111</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00132">132</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -621,7 +725,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00106">106</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00127">127</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -651,7 +755,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Set the pitch bend range for non-MPE mode. </p>
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00074">74</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00095">95</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -679,7 +783,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00087">87</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8h_source.html#l00108">108</a> of file <a class="el" href="_midi_synth_8h_source.html">MidiSynth.h</a>.</p>
 
 </div>
 </div>
@@ -709,7 +813,7 @@ Static Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_midi_synth_8cpp_source.html#l00577">577</a> of file <a class="el" href="_midi_synth_8cpp_source.html">MidiSynth.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_midi_synth_8cpp_source.html#l00581">581</a> of file <a class="el" href="_midi_synth_8cpp_source.html">MidiSynth.cpp</a>.</p>
 
 </div>
 </div>

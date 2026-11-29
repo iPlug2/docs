@@ -17,5 +17,6 @@ var searchData=
   ['endinformhostofparamchangefromui_14',['EndInformHostOfParamChangeFromUI',['../class_i_editor_delegate.html#a36eeb4c645a684ceae07edbe7685fbd0',1,'IEditorDelegate']]],
   ['endlayer_15',['EndLayer',['../class_i_graphics.html#afa3df570340043f22b8a8d625f36a6e5',1,'IGraphics']]],
   ['ensuredefaultpreset_16',['EnsureDefaultPreset',['../class_i_plugin_base.html#a685b904cbb4b4905cf502a922ee11a55',1,'IPluginBase']]],
-  ['evaluatejavascript_17',['EvaluateJavaScript',['../class_i_web_view.html#a1dfa5e4ab31ffe603decf350bfd89c24',1,'IWebView']]]
+  ['evaluatejavascript_17',['EvaluateJavaScript',['../class_i_web_view.html#a1dfa5e4ab31ffe603decf350bfd89c24',1,'IWebView']]],
+  ['exitmpe_18',['ExitMPE',['../class_midi_synth.html#a211041a3b6099896bb96513e22cba5de',1,'MidiSynth']]]
 ];
