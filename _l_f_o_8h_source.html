@@ -243,7 +243,7 @@ $(function() {
 <div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>  </div>
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>  <span class="keywordtype">void</span> SetQNScalarFromDivision(<span class="keywordtype">int</span> division)</div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  {</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    mQNScalar = <a class="code hl_function" href="class_l_f_o.html#a8b85d3ba4274b549328c99ce6f6139fe">GetQNScalar</a>(<span class="keyword">static_cast&lt;</span>ETempoDivison<span class="keyword">&gt;</span>(<a class="code hl_function" href="group___i_plug_utilities.html#ga027ce10e55fc63bbe14430bb99ac9042">Clip</a>(division, 0, (<span class="keywordtype">int</span>) kNumDivisions)));</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    mQNScalar = <a class="code hl_function" href="class_l_f_o.html#a8b85d3ba4274b549328c99ce6f6139fe">GetQNScalar</a>(<span class="keyword">static_cast&lt;</span>ETempoDivison<span class="keyword">&gt;</span>(<a class="code hl_function" href="group___i_plug_utilities.html#ga027ce10e55fc63bbe14430bb99ac9042">Clip</a>(division, 0, kNumDivisions - 1)));</div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  }</div>
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  </div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>  <span class="keywordtype">void</span> SetRateMode(<span class="keywordtype">bool</span> sync)</div>
