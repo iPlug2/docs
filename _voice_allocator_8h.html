@@ -204,9 +204,9 @@ mZone</td>
       </table>
 </div><div class="memdoc">
 <div class="textblock"><p >A <a class="el" href="_voice_allocator_8h.html#struct_voice_input_event" title="A VoiceInputEvent describes a change in input to be applied to one more more voices.">VoiceInputEvent</a> describes a change in input to be applied to one more more voices. </p>
-<p >mAddress specifies which voices should receive the change. mAction is the type of property change. mControllerNumber is the controller number to change if mAction is kController. mValue is the new value associated with the change. mSampleOffset is the number of samples into a processing buffer at which the change should occur. </p>
+<p >mAddress specifies which voices should receive the change. mAction is the type of property change. mControllerNumber is the controller number to change if mAction is kController. mValue is the new value associated with the change. mSampleOffset is the number of samples into a processing buffer at which the change should occur. mImmediate makes a pitch bend, pressure or timbre change happen at mSampleOffset without the control glide, for the voices that the last note on started and not for those matching mAddress. It is used to give a new note the values of its channel. </p>
 
-<p class="definition">Definition at line <a class="el" href="_voice_allocator_8h_source.html#l00072">72</a> of file <a class="el" href="_voice_allocator_8h_source.html">VoiceAllocator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_voice_allocator_8h_source.html#l00074">74</a> of file <a class="el" href="_voice_allocator_8h_source.html">VoiceAllocator.h</a>.</p>
 </div><table class="fieldtable">
 <tr><th colspan="3">Class Members</th></tr>
 <tr><td class="fieldtype">
@@ -225,6 +225,12 @@ mAddress</td>
 <a id="a7b787c0b447a0aafc75c9cc4aeec23ab" name="a7b787c0b447a0aafc75c9cc4aeec23ab"></a>int</td>
 <td class="fieldname">
 mControllerNumber</td>
+<td class="fielddoc">
+</td></tr>
+<tr><td class="fieldtype">
+<a id="a4756c79227c6f9239dfc383a438d99dd" name="a4756c79227c6f9239dfc383a438d99dd"></a>bool</td>
+<td class="fieldname">
+mImmediate</td>
 <td class="fielddoc">
 </td></tr>
 <tr><td class="fieldtype">
