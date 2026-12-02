@@ -103,250 +103,301 @@ $(function() {
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="preprocessor">#include &lt;limits&gt;</span></div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &lt;optional&gt;</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;wdltypes.h&quot;</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;wdlstring.h&quot;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_platform_8h.html">IPlugPlatform.h</a>&quot;</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_constants_8h.html">IPlugConstants.h</a>&quot;</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_a_p_p_8h.html">IPlugAPP.h</a>&quot;</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#include &quot;config.h&quot;</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#ifdef OS_WIN</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">  #include &lt;WindowsX.h&gt;</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">  #include &lt;commctrl.h&gt;</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">  #include &lt;shlobj.h&gt;</span></div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;Default Device&quot;</span></div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;Default Device&quot;</span></div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">#elif defined(OS_MAC)</span></div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="preprocessor">  #include &quot;IPlugSWELL.h&quot;</span></div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">  #define SLEEP( milliseconds ) usleep( (unsigned long) (milliseconds * 1000.0) )</span></div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;Built-in Input&quot;</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;Built-in Output&quot;</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="preprocessor">#elif defined(OS_LINUX)</span></div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="preprocessor">  #include &quot;IPlugSWELL.h&quot;</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="preprocessor">  #define SLEEP(milliseconds) usleep((unsigned long)(milliseconds * 1000.0))</span></div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;default&quot;</span></div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;default&quot;</span></div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="preprocessor">#include &quot;RtAudio.h&quot;</span></div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="preprocessor">#include &quot;RtMidi.h&quot;</span></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="preprocessor">#define OFF_TEXT &quot;off&quot;</span></div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="keyword">extern</span> HWND gHWND;</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">extern</span> HINSTANCE gHINSTANCE;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="preprocessor">#ifdef OS_LINUX</span></div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="preprocessor">#define WM_USER_OPENWINDOW (WM_USER + 1)</span></div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="keyword">extern</span> <span class="keywordtype">int</span> gStandaloneExitStatus;</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keyword">extern</span> <span class="keywordtype">bool</span> gStandaloneCloseRequested;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>BEGIN_IPLUG_NAMESPACE</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="keyword">const</span> <span class="keywordtype">int</span> kNumBufferSizeOptions = 11;</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="keyword">const</span> std::string kBufferSizeOptions[kNumBufferSizeOptions] = {<span class="stringliteral">&quot;32&quot;</span>, <span class="stringliteral">&quot;64&quot;</span>, <span class="stringliteral">&quot;96&quot;</span>, <span class="stringliteral">&quot;128&quot;</span>, <span class="stringliteral">&quot;192&quot;</span>, <span class="stringliteral">&quot;256&quot;</span>, <span class="stringliteral">&quot;512&quot;</span>, <span class="stringliteral">&quot;1024&quot;</span>, <span class="stringliteral">&quot;2048&quot;</span>, <span class="stringliteral">&quot;4096&quot;</span>, <span class="stringliteral">&quot;8192&quot;</span> };</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceDS = 0; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceCoreAudio = 0; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceAlsa = 0;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceASIO = 1; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceJack = 1;</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="keyword">extern</span> UINT gSCROLLMSG;</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>;</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html">   91</a></span><span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>{</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  </div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="struct_i_plug_a_p_p_host_1_1_app_state.html">   96</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a></div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  {</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    WDL_String mAudioInDev;</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    WDL_String mAudioOutDev;</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    WDL_String mMidiInDev;</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    WDL_String mMidiOutDev;</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    uint32_t mAudioDriverType;</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    uint32_t mAudioSR;</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    uint32_t mBufferSize;</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    uint32_t mMidiInChan;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    uint32_t mMidiOutChan;</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    uint32_t mAudioInChanL;</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    uint32_t mAudioInChanR;</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    uint32_t mAudioOutChanL;</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    uint32_t mAudioOutChanR;</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    </div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>()</div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    : mAudioInDev(DEFAULT_INPUT_DEV)</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    , mAudioOutDev(DEFAULT_OUTPUT_DEV)</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    , mMidiInDev(OFF_TEXT)</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    , mMidiOutDev(OFF_TEXT)</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    , mAudioDriverType(0) <span class="comment">// DirectSound / CoreAudio by default</span></div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    , mBufferSize(512)</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    , mAudioSR(44100)</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    , mMidiInChan(0)</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    , mMidiOutChan(0)</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    </div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    , mAudioInChanL(1)</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    , mAudioInChanR(2)</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    , mAudioOutChanL(1)</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    , mAudioOutChanR(2)</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    {</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    }</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    </div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a> (<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp; obj)</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    : mAudioInDev(obj.mAudioInDev.Get())</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    , mAudioOutDev(obj.mAudioOutDev.Get())</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    , mMidiInDev(obj.mMidiInDev.Get())</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    , mMidiOutDev(obj.mMidiOutDev.Get())</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    , mAudioDriverType(obj.mAudioDriverType)</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    , mBufferSize(obj.mBufferSize)</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    , mAudioSR(obj.mAudioSR)</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    , mMidiInChan(obj.mMidiInChan)</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    , mMidiOutChan(obj.mMidiOutChan)</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    </div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    , mAudioInChanL(obj.mAudioInChanL)</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    , mAudioInChanR(obj.mAudioInChanR)</div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    , mAudioOutChanL(obj.mAudioOutChanL)</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    , mAudioOutChanR(obj.mAudioOutChanR)</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    {</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    }</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    </div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <span class="keywordtype">bool</span> operator==(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp; rhs)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>      <span class="keywordflow">return</span> (rhs.mAudioDriverType == mAudioDriverType &amp;&amp;</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>              rhs.mBufferSize == mBufferSize &amp;&amp;</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>              rhs.mAudioSR == mAudioSR &amp;&amp;</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>              rhs.mMidiInChan == mMidiInChan &amp;&amp;</div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>              rhs.mMidiOutChan == mMidiOutChan &amp;&amp;</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>              (std::string_view(rhs.mAudioInDev.Get()) == mAudioInDev.Get()) &amp;&amp;</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>              (std::string_view(rhs.mAudioOutDev.Get()) == mAudioOutDev.Get()) &amp;&amp;</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>              (std::string_view(rhs.mMidiInDev.Get()) == mMidiInDev.Get()) &amp;&amp;</div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>              (std::string_view(rhs.mMidiOutDev.Get()) == mMidiOutDev.Get()) &amp;&amp;</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>              rhs.mAudioInChanL == mAudioInChanL &amp;&amp;</div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>              rhs.mAudioInChanR == mAudioInChanR &amp;&amp;</div>
-<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>              rhs.mAudioOutChanL == mAudioOutChanL &amp;&amp;</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>              rhs.mAudioOutChanR == mAudioOutChanR</div>
-<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>      );</div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    }</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keywordtype">bool</span> operator!=(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp; rhs)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> !operator==(rhs); }</div>
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  };</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  </div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  <span class="keyword">static</span> <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>* Create();</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  <span class="keyword">static</span> std::unique_ptr&lt;IPlugAPPHost&gt; sInstance;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &lt;atomic&gt;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;wdltypes.h&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;wdlstring.h&quot;</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_platform_8h.html">IPlugPlatform.h</a>&quot;</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_constants_8h.html">IPlugConstants.h</a>&quot;</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">#include &quot;<a class="code" href="_i_plug_a_p_p_8h.html">IPlugAPP.h</a>&quot;</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#include &quot;config.h&quot;</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">#ifdef OS_WIN</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">  #include &lt;WindowsX.h&gt;</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">  #include &lt;commctrl.h&gt;</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="preprocessor">  #include &lt;shlobj.h&gt;</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;Default Device&quot;</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;Default Device&quot;</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="preprocessor">#elif defined(OS_MAC)</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">  #include &quot;IPlugSWELL.h&quot;</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span><span class="preprocessor">  #define SLEEP( milliseconds ) usleep( (unsigned long) (milliseconds * 1000.0) )</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;Built-in Input&quot;</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;Built-in Output&quot;</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="preprocessor">#elif defined(OS_LINUX)</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="preprocessor">  #include &quot;IPlugSWELL.h&quot;</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span><span class="preprocessor">  #define SLEEP(milliseconds) usleep((unsigned long)(milliseconds * 1000.0))</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="preprocessor">  #define DEFAULT_INPUT_DEV &quot;default&quot;</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span><span class="preprocessor">  #define DEFAULT_OUTPUT_DEV &quot;default&quot;</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span><span class="preprocessor">#include &quot;RtAudio.h&quot;</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="preprocessor">#include &quot;RtMidi.h&quot;</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="preprocessor">#define OFF_TEXT &quot;off&quot;</span></div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">extern</span> HWND gHWND;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="keyword">extern</span> HINSTANCE gHINSTANCE;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="preprocessor">#ifdef OS_LINUX</span></div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="preprocessor">#define WM_USER_OPENWINDOW (WM_USER + 1)</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keyword">extern</span> <span class="keywordtype">int</span> gStandaloneExitStatus;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">extern</span> <span class="keywordtype">bool</span> gStandaloneCloseRequested;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>BEGIN_IPLUG_NAMESPACE</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="keyword">const</span> <span class="keywordtype">int</span> kNumBufferSizeOptions = 11;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="keyword">const</span> std::string kBufferSizeOptions[kNumBufferSizeOptions] = {<span class="stringliteral">&quot;32&quot;</span>, <span class="stringliteral">&quot;64&quot;</span>, <span class="stringliteral">&quot;96&quot;</span>, <span class="stringliteral">&quot;128&quot;</span>, <span class="stringliteral">&quot;192&quot;</span>, <span class="stringliteral">&quot;256&quot;</span>, <span class="stringliteral">&quot;512&quot;</span>, <span class="stringliteral">&quot;1024&quot;</span>, <span class="stringliteral">&quot;2048&quot;</span>, <span class="stringliteral">&quot;4096&quot;</span>, <span class="stringliteral">&quot;8192&quot;</span> };</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceDS = 0; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceCoreAudio = 0; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceAlsa = 0;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceASIO = 1; <span class="keyword">const</span> <span class="keywordtype">int</span> kDeviceJack = 1;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="keyword">extern</span> UINT gSCROLLMSG;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html">   92</a></span><span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>{</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="struct_i_plug_a_p_p_host_1_1_app_state.html">   97</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  {</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    WDL_String mAudioInDev;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    WDL_String mAudioOutDev;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    WDL_String mMidiInDev;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    WDL_String mMidiOutDev;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    uint32_t mAudioDriverType;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    uint32_t mAudioSR;</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    uint32_t mBufferSize;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    uint32_t mMidiInChan;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    uint32_t mMidiOutChan;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f">  110</a></span>    std::vector&lt;int&gt; <a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f">mInputMap</a>;</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e">  113</a></span>    std::vector&lt;int&gt; <a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e">mOutputMap</a>;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>()</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    : mAudioInDev(DEFAULT_INPUT_DEV)</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    , mAudioOutDev(DEFAULT_OUTPUT_DEV)</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    , mMidiInDev(OFF_TEXT)</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    , mMidiOutDev(OFF_TEXT)</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    , mAudioDriverType(0) <span class="comment">// DirectSound / CoreAudio by default</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    , mAudioSR(44100)</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    , mBufferSize(512)</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    , mMidiInChan(0)</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    , mMidiOutChan(0)</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    {</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    }</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp;) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp; operator=(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp;) = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span> </div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keywordtype">bool</span> operator==(<span class="keyword">const</span> <a class="code hl_struct" href="struct_i_plug_a_p_p_host_1_1_app_state.html">AppState</a>&amp; rhs)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>      <span class="keywordflow">return</span> (rhs.mAudioDriverType == mAudioDriverType &amp;&amp;</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>              rhs.mBufferSize == mBufferSize &amp;&amp;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>              rhs.mAudioSR == mAudioSR &amp;&amp;</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>              rhs.mMidiInChan == mMidiInChan &amp;&amp;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>              rhs.mMidiOutChan == mMidiOutChan &amp;&amp;</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>              (std::string_view(rhs.mAudioInDev.Get()) == mAudioInDev.Get()) &amp;&amp;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>              (std::string_view(rhs.mAudioOutDev.Get()) == mAudioOutDev.Get()) &amp;&amp;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>              (std::string_view(rhs.mMidiInDev.Get()) == mMidiInDev.Get()) &amp;&amp;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>              (std::string_view(rhs.mMidiOutDev.Get()) == mMidiOutDev.Get()) &amp;&amp;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>              rhs.<a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f">mInputMap</a> == <a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f">mInputMap</a> &amp;&amp;</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>              rhs.<a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e">mOutputMap</a> == <a class="code hl_variable" href="struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e">mOutputMap</a></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>      );</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    }</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keywordtype">bool</span> operator!=(<span class="keyword">const</span> AppState&amp; rhs)<span class="keyword"> const </span>{ <span class="keywordflow">return</span> !operator==(rhs); }</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  };</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>  </div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>  <span class="keyword">static</span> <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>* Create();</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>  <span class="keyword">static</span> std::unique_ptr&lt;IPlugAPPHost&gt; sInstance;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">  153</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">SetScreenshotPath</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* path) { mScreenshotPath.Set(path); }</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span> </div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">  157</a></span>  <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">GetScreenshotPath</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mScreenshotPath.Get(); }</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">  161</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">IsScreenshotMode</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mScreenshotPath.GetLength() &gt; 0; }</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">  165</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">SetNoIO</a>(<span class="keywordtype">bool</span> noIO) { mNoIO = noIO; }</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">  169</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">IsNoIO</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mNoIO; }</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">  173</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">SetScreenshotPath</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* path) { mScreenshotPath.Set(path); }</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span> </div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">  177</a></span>  <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">GetScreenshotPath</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mScreenshotPath.Get(); }</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">  181</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">IsScreenshotMode</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mScreenshotPath.GetLength() &gt; 0; }</div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">  185</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">SetNoIO</a>(<span class="keywordtype">bool</span> noIO) { mNoIO = noIO; }</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span> </div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">  189</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">IsNoIO</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> mNoIO; }</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span> </div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  <span class="keywordtype">void</span> PopulateSampleRateList(HWND hwndDlg, RtAudio::DeviceInfo* pInputDevInfo, RtAudio::DeviceInfo* pOutputDevInfo);</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>  <span class="keywordtype">void</span> PopulateAudioInputList(HWND hwndDlg, RtAudio::DeviceInfo* pInfo);</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  <span class="keywordtype">void</span> PopulateAudioOutputList(HWND hwndDlg, RtAudio::DeviceInfo* pInfo);</div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>  <span class="keywordtype">void</span> PopulateDriverSpecificControls(HWND hwndDlg);</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  <span class="keywordtype">void</span> PopulateAudioDialogs(HWND hwndDlg);</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  <span class="keywordtype">bool</span> PopulateMidiDialogs(HWND hwndDlg);</div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  <span class="keywordtype">void</span> PopulatePreferencesDialog(HWND hwndDlg);</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  </div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>();</div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">~IPlugAPPHost</a>();</div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>  </div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  <span class="keywordtype">bool</span> OpenWindow(HWND pParent);</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  <span class="keywordtype">void</span> CloseWindow();</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span> </div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span><span class="preprocessor">#ifdef OS_LINUX</span></div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  <span class="keyword">static</span> <span class="keywordtype">float</span> ResolveLinuxScreenScale(HWND pWnd);</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span> </div>
-<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  <span class="keywordtype">bool</span> Init();</div>
-<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  <span class="keywordtype">bool</span> InitState();</div>
-<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>  <span class="keywordtype">void</span> UpdateINI();</div>
-<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>  </div>
-<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  std::string <a class="code hl_function" href="class_i_plug_a_p_p_host.html#adaa5663261d9726346c933bf9f022f3c">GetAudioDeviceName</a>(uint32_t deviceID) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  </div>
-<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>  std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_i_plug_a_p_p_host.html#ac06b108e90e11fc5106ffb2243d0c243">GetAudioDeviceID</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* name) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>  </div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>  <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a47c0983df4cdb914580941840da70501">GetMIDIPortNumber</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keyword">const</span> <span class="keywordtype">char</span>* name) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>  </div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>  <span class="keywordtype">void</span> ProbeAudioIO();</div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>  <span class="keywordtype">void</span> ProbeMidiIO();</div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>  <span class="keywordtype">bool</span> InitMidi();</div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>  <span class="keywordtype">void</span> CloseAudio();</div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>  <span class="keywordtype">bool</span> InitAudio(uint32_t inId, uint32_t outId, uint32_t sr, uint32_t iovs);</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>  <span class="keywordtype">bool</span> AudioSettingsInStateAreEqual(AppState&amp; os, AppState&amp; ns);</div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>  <span class="keywordtype">bool</span> MIDISettingsInStateAreEqual(AppState&amp; os, AppState&amp; ns);</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span> </div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>  <span class="keywordtype">bool</span> TryToChangeAudioDriverType();</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>  <span class="keywordtype">bool</span> TryToChangeAudio();</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>  <span class="keywordtype">bool</span> SelectMIDIDevice(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keyword">const</span> <span class="keywordtype">char</span>* portName);</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>  </div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>  <span class="keyword">static</span> <span class="keywordtype">int</span> AudioCallback(<span class="keywordtype">void</span>* pOutputBuffer, <span class="keywordtype">void</span>* pInputBuffer, uint32_t nFrames, <span class="keywordtype">double</span> streamTime, RtAudioStreamStatus status, <span class="keywordtype">void</span>* pUserData);</div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> MIDICallback(<span class="keywordtype">double</span> deltatime, std::vector&lt;uint8_t&gt;* pMsg, <span class="keywordtype">void</span>* pUserData);</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> ErrorCallback(RtAudioErrorType type, <span class="keyword">const</span> std::string&amp; errorText);</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span> </div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>  <span class="keyword">static</span> WDL_DLGRET PreferencesDlgProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>  <span class="keyword">static</span> WDL_DLGRET MainDlgProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);</div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span> </div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>  <a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>* GetPlug() { <span class="keywordflow">return</span> mIPlug.get(); }</div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>  std::unique_ptr&lt;IPlugAPP&gt; mIPlug = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>  std::unique_ptr&lt;RtAudio&gt; mDAC = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>  std::unique_ptr&lt;RtMidiIn&gt; mMidiIn = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>  std::unique_ptr&lt;RtMidiOut&gt; mMidiOut = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>  <span class="keywordtype">int</span> mMidiOutChannel = -1;</div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>  <span class="keywordtype">int</span> mMidiInChannel = -1;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>  <span class="keywordtype">void</span> PopulateSampleRateList(HWND hwndDlg, RtAudio::DeviceInfo* pInputDevInfo, RtAudio::DeviceInfo* pOutputDevInfo);</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keywordtype">void</span> PopulateAudioInputList(HWND hwndDlg, RtAudio::DeviceInfo* pInfo);</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>  <span class="keywordtype">void</span> PopulateAudioOutputList(HWND hwndDlg, RtAudio::DeviceInfo* pInfo);</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a55c7225fa274d4e0aea34b42cb4d8eff">PopulateDriverSpecificControls</a>(HWND hwndDlg, <span class="keywordtype">bool</span> keepMissingDevices = <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>  <span class="keywordtype">void</span> PopulateAudioDialogs(HWND hwndDlg);</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  <span class="keywordtype">bool</span> PopulateMidiDialogs(HWND hwndDlg);</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  <span class="keywordtype">void</span> PopulatePreferencesDialog(HWND hwndDlg);</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  </div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>();</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">~IPlugAPPHost</a>();</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>  </div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>  <span class="keywordtype">bool</span> OpenWindow(HWND pParent);</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>  <span class="keywordtype">void</span> CloseWindow();</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span> </div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="preprocessor">#ifdef OS_LINUX</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  <span class="keyword">static</span> <span class="keywordtype">float</span> ResolveLinuxScreenScale(HWND pWnd);</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span> </div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  <span class="keywordtype">bool</span> Init();</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  <span class="keywordtype">bool</span> InitState();</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  <span class="keywordtype">void</span> UpdateINI();</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  </div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  std::string <a class="code hl_function" href="class_i_plug_a_p_p_host.html#adaa5663261d9726346c933bf9f022f3c">GetAudioDeviceName</a>(uint32_t deviceID) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>  </div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  std::optional&lt;uint32_t&gt; <a class="code hl_function" href="class_i_plug_a_p_p_host.html#ac06b108e90e11fc5106ffb2243d0c243">GetAudioDeviceID</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* name) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  </div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a47c0983df4cdb914580941840da70501">GetMIDIPortNumber</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keyword">const</span> <span class="keywordtype">char</span>* name) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  </div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  <span class="keywordtype">void</span> ProbeAudioIO();</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  <span class="keywordtype">void</span> ProbeMidiIO();</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>  <span class="keywordtype">bool</span> InitMidi();</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>  <span class="keywordtype">void</span> CloseAudio();</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>  <span class="keywordtype">bool</span> InitAudio(uint32_t inId, uint32_t outId, uint32_t sr, uint32_t iovs);</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>  <span class="keywordtype">bool</span> AudioSettingsInStateAreEqual(AppState&amp; os, AppState&amp; ns);</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>  <span class="keywordtype">bool</span> MIDISettingsInStateAreEqual(AppState&amp; os, AppState&amp; ns);</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  <span class="keywordtype">bool</span> TryToChangeAudioDriverType();</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span> </div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">TryToChangeAudio</a>(<span class="keywordtype">bool</span> interactive = <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span> </div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a255e5182bb91c3137a856731c473ac05">SelectMIDIDevice</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keyword">const</span> <span class="keywordtype">char</span>* portName);</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span> </div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>  std::vector&lt;int&gt; <a class="code hl_function" href="class_i_plug_a_p_p_host.html#afe0c153702ca6b32e87c0e0c72660f9c">DefaultChannelMap</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keywordtype">int</span> nPlugChans, <span class="keywordtype">int</span> nDeviceChans) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span> </div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a9e745e45ef3471204d0e5a0b014b49df">ValidateChannelMap</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, std::vector&lt;int&gt;&amp; map, <span class="keywordtype">int</span> nDeviceChans) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span> </div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#aacb3fbddf78d29341396ca3fc653a464">SetLiveChannelMap</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keyword">const</span> std::vector&lt;int&gt;&amp; map);</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span> </div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a61c9bfc99dc9ec5746b9f278f7270866">  249</a></span>  <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a61c9bfc99dc9ec5746b9f278f7270866">GetLiveRoute</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keywordtype">int</span> plugChan)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span><span class="keyword">  </span>{</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; routes = direction == ERoute::kInput ? mInputRoutes : mOutputRoutes;</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="keywordflow">return</span> plugChan &lt; static_cast&lt;int&gt;(routes.size()) ? routes[plugChan].load(std::memory_order_relaxed) : -1;</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>  }</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span> </div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#afc5422657abb48908226bf140b912d0d">  256</a></span>  <span class="keywordtype">float</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#afc5422657abb48908226bf140b912d0d">GetAndResetPeak</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, <span class="keywordtype">int</span> plugChan)</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>  {</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    <span class="keyword">auto</span>&amp; peaks = direction == ERoute::kInput ? mInputPeaks : mOutputPeaks;</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>    <span class="keywordflow">return</span> plugChan &lt; static_cast&lt;int&gt;(peaks.size()) ? peaks[plugChan].exchange(0.f, std::memory_order_relaxed) : 0.f;</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>  }</div>
 <div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span> </div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>  AppState mState;</div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>  AppState mTempState;</div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>  AppState mActiveState;</div>
-<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>  </div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>  <span class="keywordtype">double</span> mSampleRate = 44100.;</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>  uint32_t mSamplesElapsed = 0;</div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>  uint32_t mVecWait = 0;</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>  uint32_t mBufferSize = 512;</div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>  uint32_t mBufIndex = 0; <span class="comment">// index for signal vector, loops from 0 to mSigVS</span></div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>  <span class="keywordtype">bool</span> mExiting = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>  <span class="keywordtype">bool</span> mAudioEnding = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>  <span class="keywordtype">bool</span> mAudioDone = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>  <span class="keywordtype">bool</span> mNoIO = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#afb8ce061c5b77877a8653dc93f4cfa71">  263</a></span>  <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="class_i_plug_a_p_p_host.html#afb8ce061c5b77877a8653dc93f4cfa71">GetPreferredInputDevName</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span><span class="keyword">  </span>{</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span><span class="preprocessor">#ifdef OS_WIN</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <span class="keywordflow">if</span> (mState.mAudioDriverType == kDeviceASIO)</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      <span class="keywordflow">return</span> mState.mAudioOutDev.Get();</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    <span class="keywordflow">return</span> mState.mAudioInDev.Get();</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>  }</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span> </div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>  <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#ad750a83468c3b0b2399a50c71965f03e">GetNStreamChannels</a>(<a class="code hl_enumeration" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span> </div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#ada767439ae4845b5427b6b3f0a647021">StateDevicesAreActive</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span> </div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>  std::optional&lt;uint32_t&gt; mDefaultInputDev;</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>  std::optional&lt;uint32_t&gt; mDefaultOutputDev;</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    </div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>  WDL_String mINIPath;</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>  WDL_String mScreenshotPath;</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span> </div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>  std::vector&lt;uint32_t&gt; mAudioInputDevIDs;</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>  std::vector&lt;uint32_t&gt; mAudioOutputDevIDs;</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>  std::vector&lt;std::string&gt; mMidiInputDevNames;</div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>  std::vector&lt;std::string&gt; mMidiOutputDevNames;</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>  </div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>  WDL_PtrList&lt;double&gt; mInputBufPtrs;</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>  WDL_PtrList&lt;double&gt; mOutputBufPtrs;</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  </div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>  <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>;</div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>};</div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span> </div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>END_IPLUG_NAMESPACE</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno"><a class="line" href="class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017">  279</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017">NotifyDevicesChanged</a>() { mAudioDevicesChanged = <span class="keyword">true</span>; mMidiDevicesChanged = <span class="keyword">true</span>; }</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span> </div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>  <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_a_p_p_host.html#a8f5fa206a092200e3db925f6b78e49ae">CheckDevices</a>();</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>  </div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>  <span class="keyword">static</span> <span class="keywordtype">int</span> AudioCallback(<span class="keywordtype">void</span>* pOutputBuffer, <span class="keywordtype">void</span>* pInputBuffer, uint32_t nFrames, <span class="keywordtype">double</span> streamTime, RtAudioStreamStatus status, <span class="keywordtype">void</span>* pUserData);</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> MIDICallback(<span class="keywordtype">double</span> deltatime, std::vector&lt;uint8_t&gt;* pMsg, <span class="keywordtype">void</span>* pUserData);</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> ErrorCallback(RtAudioErrorType type, <span class="keyword">const</span> std::string&amp; errorText);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span> </div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>  <span class="keyword">static</span> WDL_DLGRET PreferencesDlgProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>  <span class="keyword">static</span> WDL_DLGRET MainDlgProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>  <span class="keyword">static</span> WDL_DLGRET RoutingPanelProc(HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam);</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span> </div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  <a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>* GetPlug() { <span class="keywordflow">return</span> mIPlug.get(); }</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>  std::unique_ptr&lt;IPlugAPP&gt; mIPlug = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>  std::unique_ptr&lt;RtAudio&gt; mDAC = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  std::unique_ptr&lt;RtMidiIn&gt; mMidiIn = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>  std::unique_ptr&lt;RtMidiOut&gt; mMidiOut = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  <span class="keywordtype">int</span> mMidiOutChannel = -1;</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  <span class="keywordtype">int</span> mMidiInChannel = -1;</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span> </div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>  AppState mState;</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>  AppState mTempState;</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>  AppState mActiveState;</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>  </div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>  <span class="keywordtype">double</span> mSampleRate = 44100.;</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>  uint32_t mSamplesElapsed = 0;</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>  uint32_t mVecWait = 0;</div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>  uint32_t mBufferSize = 512;</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>  uint32_t mBufIndex = 0; <span class="comment">// index for signal vector, loops from 0 to mSigVS</span></div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>  <span class="keywordtype">bool</span> mExiting = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>  <span class="keywordtype">bool</span> mAudioEnding = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>  <span class="keywordtype">bool</span> mAudioDone = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>  <span class="keywordtype">bool</span> mNoIO = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span> </div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>  std::optional&lt;uint32_t&gt; mDefaultInputDev;</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>  std::optional&lt;uint32_t&gt; mDefaultOutputDev;</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    </div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>  WDL_String mINIPath;</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>  WDL_String mScreenshotPath;</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span> </div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>  std::vector&lt;uint32_t&gt; mAudioInputDevIDs;</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>  std::vector&lt;uint32_t&gt; mAudioOutputDevIDs;</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>  std::vector&lt;std::string&gt; mMidiInputDevNames;</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>  std::vector&lt;std::string&gt; mMidiOutputDevNames;</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span> </div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>  std::string mOpenMidiInDev;</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>  std::string mOpenMidiOutDev;</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span> </div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>  WDL_PtrList&lt;double&gt; mInputBufPtrs;</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>  WDL_PtrList&lt;double&gt; mOutputBufPtrs;</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span> </div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>  std::vector&lt;std::atomic&lt;int&gt;&gt; mInputRoutes;</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>  std::vector&lt;std::atomic&lt;int&gt;&gt; mOutputRoutes;</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span> </div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  std::vector&lt;std::atomic&lt;float&gt;&gt; mInputPeaks;</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  std::vector&lt;std::atomic&lt;float&gt;&gt; mOutputPeaks;</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span> </div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>  std::atomic&lt;bool&gt; mAudioDevicesChanged {<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>  std::atomic&lt;bool&gt; mMidiDevicesChanged {<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>  std::atomic&lt;bool&gt; mAudioDeviceLost {<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>  std::atomic&lt;bool&gt; mSendAllNotesOff {<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span> </div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>  std::string mMidiDeviceSignature;</div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>  std::optional&lt;std::string&gt; mAudioDeviceSignature; <span class="comment">// empty until the first poll</span></div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span><span class="comment"></span>  uint32_t mDeviceRescanTime = 0;</div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>  <span class="keywordtype">bool</span> mDeviceRescanPending = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>  <span class="keywordtype">bool</span> mWantAudio = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>  HWND mPrefsDlg = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>  </div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>  <span class="keyword">friend</span> <span class="keyword">class </span><a class="code hl_class" href="class_i_plug_a_p_p.html">IPlugAPP</a>;</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>};</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span> </div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>END_IPLUG_NAMESPACE</div>
 <div class="ttc" id="a_i_plug_a_p_p_8h_html"><div class="ttname"><a href="_i_plug_a_p_p_8h.html">IPlugAPP.h</a></div></div>
 <div class="ttc" id="a_i_plug_constants_8h_html"><div class="ttname"><a href="_i_plug_constants_8h.html">IPlugConstants.h</a></div><div class="ttdoc">IPlug Constant definitions, Types, magic numbers.</div></div>
 <div class="ttc" id="a_i_plug_platform_8h_html"><div class="ttname"><a href="_i_plug_platform_8h.html">IPlugPlatform.h</a></div><div class="ttdoc">Include to get consistently named preprocessor macros for different platforms and logging functionali...</div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html"><div class="ttname"><a href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div><div class="ttdoc">A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00091">IPlugAPP_host.h:92</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a20fb9894a8ec85babe919d793dd97528"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">IPlugAPPHost::SetScreenshotPath</a></div><div class="ttdeci">void SetScreenshotPath(const char *path)</div><div class="ttdoc">Set screenshot path for CLI screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00173">IPlugAPP_host.h:173</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a47c0983df4cdb914580941840da70501"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a47c0983df4cdb914580941840da70501">IPlugAPPHost::GetMIDIPortNumber</a></div><div class="ttdeci">int GetMIDIPortNumber(ERoute direction, const char *name) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00403">IPlugAPP_host.cpp:403</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a4c10e9a8f2865ff20fc3a47998483177"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">IPlugAPPHost::GetScreenshotPath</a></div><div class="ttdeci">const char * GetScreenshotPath() const</div><div class="ttdoc">Get screenshot path (empty if not in screenshot mode)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00177">IPlugAPP_host.h:177</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a7bc6130d416dfa335145ab743029127f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">IPlugAPPHost::SetNoIO</a></div><div class="ttdeci">void SetNoIO(bool noIO)</div><div class="ttdoc">Set no-I/O mode (disables audio and MIDI initialization)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00185">IPlugAPP_host.h:185</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_aa06bafe9d9fc57acc90c7844c3fa42f4"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">IPlugAPPHost::IsNoIO</a></div><div class="ttdeci">bool IsNoIO() const</div><div class="ttdoc">Check if I/O is disabled.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00189">IPlugAPP_host.h:189</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_ac06b108e90e11fc5106ffb2243d0c243"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#ac06b108e90e11fc5106ffb2243d0c243">IPlugAPPHost::GetAudioDeviceID</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; GetAudioDeviceID(const char *name) const</div><div class="ttdoc">Returns the a validated audio device ID linked to a particular name.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00379">IPlugAPP_host.cpp:379</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_adaa5663261d9726346c933bf9f022f3c"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#adaa5663261d9726346c933bf9f022f3c">IPlugAPPHost::GetAudioDeviceName</a></div><div class="ttdeci">std::string GetAudioDeviceName(uint32_t deviceID) const</div><div class="ttdoc">Returns the name of the audio device with a given RTAudio device ID.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00363">IPlugAPP_host.cpp:363</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_af3e01a486f2a380926e8e351ecf3f31f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">IPlugAPPHost::IsScreenshotMode</a></div><div class="ttdeci">bool IsScreenshotMode() const</div><div class="ttdoc">Check if in screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00181">IPlugAPP_host.h:181</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html"><div class="ttname"><a href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div><div class="ttdoc">A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00092">IPlugAPP_host.h:93</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a20fb9894a8ec85babe919d793dd97528"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">IPlugAPPHost::SetScreenshotPath</a></div><div class="ttdeci">void SetScreenshotPath(const char *path)</div><div class="ttdoc">Set screenshot path for CLI screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00153">IPlugAPP_host.h:153</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a255e5182bb91c3137a856731c473ac05"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a255e5182bb91c3137a856731c473ac05">IPlugAPPHost::SelectMIDIDevice</a></div><div class="ttdeci">bool SelectMIDIDevice(ERoute direction, const char *portName)</div><div class="ttdoc">Opens a MIDI port by name.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00705">IPlugAPP_host.cpp:705</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a47c0983df4cdb914580941840da70501"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a47c0983df4cdb914580941840da70501">IPlugAPPHost::GetMIDIPortNumber</a></div><div class="ttdeci">int GetMIDIPortNumber(ERoute direction, const char *name) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00472">IPlugAPP_host.cpp:472</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a4c10e9a8f2865ff20fc3a47998483177"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a4c10e9a8f2865ff20fc3a47998483177">IPlugAPPHost::GetScreenshotPath</a></div><div class="ttdeci">const char * GetScreenshotPath() const</div><div class="ttdoc">Get screenshot path (empty if not in screenshot mode)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00157">IPlugAPP_host.h:157</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a52d9e804fd232bf0487aa5dbeab744b3"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">IPlugAPPHost::TryToChangeAudio</a></div><div class="ttdeci">bool TryToChangeAudio(bool interactive=true)</div><div class="ttdoc">Starts audio with the devices in mState.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00660">IPlugAPP_host.cpp:660</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a55c7225fa274d4e0aea34b42cb4d8eff"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a55c7225fa274d4e0aea34b42cb4d8eff">IPlugAPPHost::PopulateDriverSpecificControls</a></div><div class="ttdeci">void PopulateDriverSpecificControls(HWND hwndDlg, bool keepMissingDevices=false)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__dialog_8cpp_source.html#l00661">IPlugAPP_dialog.cpp:661</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a61c9bfc99dc9ec5746b9f278f7270866"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a61c9bfc99dc9ec5746b9f278f7270866">IPlugAPPHost::GetLiveRoute</a></div><div class="ttdeci">int GetLiveRoute(ERoute direction, int plugChan) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00249">IPlugAPP_host.h:249</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a6c46db977b0773a0d71e3ceec7caf017"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017">IPlugAPPHost::NotifyDevicesChanged</a></div><div class="ttdeci">void NotifyDevicesChanged()</div><div class="ttdoc">Called when the OS reports that audio or MIDI devices were added or removed.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00279">IPlugAPP_host.h:279</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a7bc6130d416dfa335145ab743029127f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">IPlugAPPHost::SetNoIO</a></div><div class="ttdeci">void SetNoIO(bool noIO)</div><div class="ttdoc">Set no-I/O mode (disables audio and MIDI initialization)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00165">IPlugAPP_host.h:165</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a8f5fa206a092200e3db925f6b78e49ae"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a8f5fa206a092200e3db925f6b78e49ae">IPlugAPPHost::CheckDevices</a></div><div class="ttdeci">void CheckDevices()</div><div class="ttdoc">Called periodically on the main thread (see MainDlgProc).</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01255">IPlugAPP_host.cpp:1255</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a9e745e45ef3471204d0e5a0b014b49df"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a9e745e45ef3471204d0e5a0b014b49df">IPlugAPPHost::ValidateChannelMap</a></div><div class="ttdeci">void ValidateChannelMap(ERoute direction, std::vector&lt; int &gt; &amp;map, int nDeviceChans) const</div><div class="ttdoc">Makes a routing map valid for the plug-in and a device with nDeviceChans channels,...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01156">IPlugAPP_host.cpp:1156</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_aa06bafe9d9fc57acc90c7844c3fa42f4"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#aa06bafe9d9fc57acc90c7844c3fa42f4">IPlugAPPHost::IsNoIO</a></div><div class="ttdeci">bool IsNoIO() const</div><div class="ttdoc">Check if I/O is disabled.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00169">IPlugAPP_host.h:169</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_aacb3fbddf78d29341396ca3fc653a464"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#aacb3fbddf78d29341396ca3fc653a464">IPlugAPPHost::SetLiveChannelMap</a></div><div class="ttdeci">void SetLiveChannelMap(ERoute direction, const std::vector&lt; int &gt; &amp;map)</div><div class="ttdoc">Applies a routing map to the running stream without restarting it.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01166">IPlugAPP_host.cpp:1166</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_ac06b108e90e11fc5106ffb2243d0c243"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#ac06b108e90e11fc5106ffb2243d0c243">IPlugAPPHost::GetAudioDeviceID</a></div><div class="ttdeci">std::optional&lt; uint32_t &gt; GetAudioDeviceID(const char *name) const</div><div class="ttdoc">Returns the a validated audio device ID linked to a particular name.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00448">IPlugAPP_host.cpp:448</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_ad750a83468c3b0b2399a50c71965f03e"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#ad750a83468c3b0b2399a50c71965f03e">IPlugAPPHost::GetNStreamChannels</a></div><div class="ttdeci">int GetNStreamChannels(ERoute direction) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01180">IPlugAPP_host.cpp:1180</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_ada767439ae4845b5427b6b3f0a647021"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#ada767439ae4845b5427b6b3f0a647021">IPlugAPPHost::StateDevicesAreActive</a></div><div class="ttdeci">bool StateDevicesAreActive() const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01185">IPlugAPP_host.cpp:1185</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_adaa5663261d9726346c933bf9f022f3c"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#adaa5663261d9726346c933bf9f022f3c">IPlugAPPHost::GetAudioDeviceName</a></div><div class="ttdeci">std::string GetAudioDeviceName(uint32_t deviceID) const</div><div class="ttdoc">Returns the name of the audio device with a given RTAudio device ID.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00434">IPlugAPP_host.cpp:434</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_af3e01a486f2a380926e8e351ecf3f31f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">IPlugAPPHost::IsScreenshotMode</a></div><div class="ttdeci">bool IsScreenshotMode() const</div><div class="ttdoc">Check if in screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00161">IPlugAPP_host.h:161</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_afb8ce061c5b77877a8653dc93f4cfa71"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#afb8ce061c5b77877a8653dc93f4cfa71">IPlugAPPHost::GetPreferredInputDevName</a></div><div class="ttdeci">const char * GetPreferredInputDevName() const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00263">IPlugAPP_host.h:263</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_afc5422657abb48908226bf140b912d0d"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#afc5422657abb48908226bf140b912d0d">IPlugAPPHost::GetAndResetPeak</a></div><div class="ttdeci">float GetAndResetPeak(ERoute direction, int plugChan)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00256">IPlugAPP_host.h:256</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_afe0c153702ca6b32e87c0e0c72660f9c"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#afe0c153702ca6b32e87c0e0c72660f9c">IPlugAPPHost::DefaultChannelMap</a></div><div class="ttdeci">std::vector&lt; int &gt; DefaultChannelMap(ERoute direction, int nPlugChans, int nDeviceChans) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l01137">IPlugAPP_host.cpp:1137</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_html"><div class="ttname"><a href="class_i_plug_a_p_p.html">IPlugAPP</a></div><div class="ttdoc">Standalone application base class for an IPlug plug-in.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p_8h_source.html#l00035">IPlugAPP.h:37</a></div></div>
 <div class="ttc" id="agroup___i_plug_constants_html_ga2d2950b86093091e6a4fcf3fa7c6732a"><div class="ttname"><a href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a></div><div class="ttdeci">ERoute</div><div class="ttdoc">Used to identify whether a bus/channel connection is an input or an output.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_constants_8h_source.html#l00169">IPlugConstants.h:170</a></div></div>
-<div class="ttc" id="astruct_i_plug_a_p_p_host_1_1_app_state_html"><div class="ttname"><a href="struct_i_plug_a_p_p_host_1_1_app_state.html">IPlugAPPHost::AppState</a></div><div class="ttdoc">Used to manage changes to app I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00096">IPlugAPP_host.h:97</a></div></div>
+<div class="ttc" id="astruct_i_plug_a_p_p_host_1_1_app_state_html"><div class="ttname"><a href="struct_i_plug_a_p_p_host_1_1_app_state.html">IPlugAPPHost::AppState</a></div><div class="ttdoc">Used to manage changes to app I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00097">IPlugAPP_host.h:98</a></div></div>
+<div class="ttc" id="astruct_i_plug_a_p_p_host_1_1_app_state_html_a888010cd8c8da5a1cba8f2065175359e"><div class="ttname"><a href="struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e">IPlugAPPHost::AppState::mOutputMap</a></div><div class="ttdeci">std::vector&lt; int &gt; mOutputMap</div><div class="ttdoc">Per plug-in output channel: the 1-based device output channel it plays on, or 0 for none.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00113">IPlugAPP_host.h:113</a></div></div>
+<div class="ttc" id="astruct_i_plug_a_p_p_host_1_1_app_state_html_aa830f7a03fc7a571bce456dabe62bf5f"><div class="ttname"><a href="struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f">IPlugAPPHost::AppState::mInputMap</a></div><div class="ttdeci">std::vector&lt; int &gt; mInputMap</div><div class="ttdoc">Per plug-in input channel: the 1-based device input channel that feeds it, or 0 for none.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00110">IPlugAPP_host.h:110</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

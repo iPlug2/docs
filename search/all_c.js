@@ -12,12 +12,13 @@ var searchData=
   ['nmpememberchannels_9',['NMPEMemberChannels',['../class_midi_synth.html#ae6d9340b91d818885b552cb31eb4ca7b',1,'MidiSynth']]],
   ['noisegate_10',['NoiseGate',['../class_noise_gate.html',1,'']]],
   ['noisegate_2eh_11',['NoiseGate.h',['../_noise_gate_8h.html',1,'']]],
-  ['normalizedtovalue_12',['NormalizedToValue',['../struct_i_param_1_1_shape.html#a05133d1fbd4f2389aa2ca3e85576b2d6',1,'IParam::Shape::NormalizedToValue()'],['../struct_i_param_1_1_shape_linear.html#a91bfb5192d98ee94cb6d261dfffb7e39',1,'IParam::ShapeLinear::NormalizedToValue()'],['../struct_i_param_1_1_shape_pow_curve.html#ad4718bb24af2031347fda19365fca935',1,'IParam::ShapePowCurve::NormalizedToValue()'],['../struct_i_param_1_1_shape_exp.html#a7e8d85077319d54d6f937be3a53ac520',1,'IParam::ShapeExp::NormalizedToValue()']]],
+  ['normalizedtovalue_12',['NormalizedToValue',['../struct_i_param_1_1_shape.html#a05133d1fbd4f2389aa2ca3e85576b2d6',1,'IParam::Shape::NormalizedToValue()'],['../struct_i_param_1_1_shape_exp.html#a7e8d85077319d54d6f937be3a53ac520',1,'IParam::ShapeExp::NormalizedToValue()'],['../struct_i_param_1_1_shape_pow_curve.html#ad4718bb24af2031347fda19365fca935',1,'IParam::ShapePowCurve::NormalizedToValue()'],['../struct_i_param_1_1_shape_linear.html#a91bfb5192d98ee94cb6d261dfffb7e39',1,'IParam::ShapeLinear::NormalizedToValue()']]],
   ['notenumber_13',['NoteNumber',['../struct_i_midi_msg.html#adc037a9a3ede8a0ff25c352814c0bf3f',1,'IMidiMsg']]],
-  ['noutchansconnected_14',['NOutChansConnected',['../class_i_plug_processor.html#a3a81ec2ca88a2df6b8237560748a86f8',1,'IPlugProcessor']]],
-  ['nparamgroups_15',['NParamGroups',['../class_i_plugin_base.html#af3ac628a82155f8fc396a663ea4c8336',1,'IPluginBase']]],
-  ['nparams_16',['NParams',['../class_i_editor_delegate.html#a093f1d5c684bfe5e1a43081adb360933',1,'IEditorDelegate']]],
-  ['npresets_17',['NPresets',['../class_i_plugin_base.html#aed12d103d1c786391d515b1da093113e',1,'IPluginBase']]],
-  ['nstops_18',['NStops',['../struct_i_pattern.html#a2b61c9e1945ad938a6bc566a68d96348',1,'IPattern']]],
-  ['nvals_19',['NVals',['../class_i_control.html#aeaddaffd7a530a015b6992fb9aef13db',1,'IControl']]]
+  ['notifydeviceschanged_14',['NotifyDevicesChanged',['../class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017',1,'IPlugAPPHost']]],
+  ['noutchansconnected_15',['NOutChansConnected',['../class_i_plug_processor.html#a3a81ec2ca88a2df6b8237560748a86f8',1,'IPlugProcessor']]],
+  ['nparamgroups_16',['NParamGroups',['../class_i_plugin_base.html#af3ac628a82155f8fc396a663ea4c8336',1,'IPluginBase']]],
+  ['nparams_17',['NParams',['../class_i_editor_delegate.html#a093f1d5c684bfe5e1a43081adb360933',1,'IEditorDelegate']]],
+  ['npresets_18',['NPresets',['../class_i_plugin_base.html#aed12d103d1c786391d515b1da093113e',1,'IPluginBase']]],
+  ['nstops_19',['NStops',['../struct_i_pattern.html#a2b61c9e1945ad938a6bc566a68d96348',1,'IPattern']]],
+  ['nvals_20',['NVals',['../class_i_control.html#aeaddaffd7a530a015b6992fb9aef13db',1,'IControl']]]
 ];

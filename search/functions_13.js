@@ -1,9 +1,10 @@
 var searchData=
 [
-  ['valignto_0',['VAlignTo',['../struct_i_r_e_c_t.html#a65fcc349ac670a381563dc97e47df5fa',1,'IRECT']]],
-  ['value_1',['Value',['../class_i_param.html#ae10065765d66c36c96bbe5a3bfb5c3a1',1,'IParam']]],
-  ['valuetonormalized_2',['ValueToNormalized',['../struct_i_param_1_1_shape.html#a58e5545683605dcb5bc4b0b819a2769a',1,'IParam::Shape::ValueToNormalized()'],['../struct_i_param_1_1_shape_linear.html#a5c9051d3da907d16c5b92a0254d1c982',1,'IParam::ShapeLinear::ValueToNormalized()'],['../struct_i_param_1_1_shape_pow_curve.html#a901053b2a19e398e3bbd9920663cc4bc',1,'IParam::ShapePowCurve::ValueToNormalized()'],['../struct_i_param_1_1_shape_exp.html#a9044a36459b4ff199f5b435dd95c46bf',1,'IParam::ShapeExp::ValueToNormalized()']]],
-  ['velocity_3',['Velocity',['../struct_i_midi_msg.html#a48a0722d5b146477adc69df59bb2c217',1,'IMidiMsg']]],
-  ['vpad_4',['VPad',['../struct_i_r_e_c_t.html#a1880a60e2931ad6609b98965a8bc2fdf',1,'IRECT']]],
-  ['vst3presetspath_5',['VST3PresetsPath',['../_i_plug_paths_8h.html#a6083eab93c92e02063862624d2d27934',1,'IPlugPaths.h']]]
+  ['validatechannelmap_0',['ValidateChannelMap',['../class_i_plug_a_p_p_host.html#a9e745e45ef3471204d0e5a0b014b49df',1,'IPlugAPPHost']]],
+  ['valignto_1',['VAlignTo',['../struct_i_r_e_c_t.html#a65fcc349ac670a381563dc97e47df5fa',1,'IRECT']]],
+  ['value_2',['Value',['../class_i_param.html#ae10065765d66c36c96bbe5a3bfb5c3a1',1,'IParam']]],
+  ['valuetonormalized_3',['ValueToNormalized',['../struct_i_param_1_1_shape.html#a58e5545683605dcb5bc4b0b819a2769a',1,'IParam::Shape::ValueToNormalized()'],['../struct_i_param_1_1_shape_linear.html#a5c9051d3da907d16c5b92a0254d1c982',1,'IParam::ShapeLinear::ValueToNormalized()'],['../struct_i_param_1_1_shape_pow_curve.html#a901053b2a19e398e3bbd9920663cc4bc',1,'IParam::ShapePowCurve::ValueToNormalized()'],['../struct_i_param_1_1_shape_exp.html#a9044a36459b4ff199f5b435dd95c46bf',1,'IParam::ShapeExp::ValueToNormalized()']]],
+  ['velocity_4',['Velocity',['../struct_i_midi_msg.html#a48a0722d5b146477adc69df59bb2c217',1,'IMidiMsg']]],
+  ['vpad_5',['VPad',['../struct_i_r_e_c_t.html#a1880a60e2931ad6609b98965a8bc2fdf',1,'IRECT']]],
+  ['vst3presetspath_6',['VST3PresetsPath',['../_i_plug_paths_8h.html#a6083eab93c92e02063862624d2d27934',1,'IPlugPaths.h']]]
 ];

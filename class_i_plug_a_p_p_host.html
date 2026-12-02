@@ -123,8 +123,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a8957dd253c519e5e7b02a0fae69572f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27d1af8c8a0b50ebe4368ea0dcbf79d2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a27d1af8c8a0b50ebe4368ea0dcbf79d2">PopulateAudioOutputList</a> (HWND hwndDlg, RtAudio::DeviceInfo *pInfo)</td></tr>
 <tr class="separator:a27d1af8c8a0b50ebe4368ea0dcbf79d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a303a5e3c65bb9c5da8b112c743f8e2c9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a303a5e3c65bb9c5da8b112c743f8e2c9">PopulateDriverSpecificControls</a> (HWND hwndDlg)</td></tr>
-<tr class="separator:a303a5e3c65bb9c5da8b112c743f8e2c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55c7225fa274d4e0aea34b42cb4d8eff"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a55c7225fa274d4e0aea34b42cb4d8eff">PopulateDriverSpecificControls</a> (HWND hwndDlg, bool keepMissingDevices=false)</td></tr>
+<tr class="separator:a55c7225fa274d4e0aea34b42cb4d8eff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aceec9f74e0c7b707adda5ee80fb09f40"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#aceec9f74e0c7b707adda5ee80fb09f40">PopulateAudioDialogs</a> (HWND hwndDlg)</td></tr>
 <tr class="separator:aceec9f74e0c7b707adda5ee80fb09f40"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae848bc7f05ed69064c2b4a92b1010ee7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#ae848bc7f05ed69064c2b4a92b1010ee7">PopulateMidiDialogs</a> (HWND hwndDlg)</td></tr>
@@ -166,10 +166,36 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>PopulatePreferencesDi
 <tr class="separator:a8219e94a1602ffd8a5be304de57a4aad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af51619865918903658c24cb3b0bbb168"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#af51619865918903658c24cb3b0bbb168">TryToChangeAudioDriverType</a> ()</td></tr>
 <tr class="separator:af51619865918903658c24cb3b0bbb168"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2b615b5a8201064e7fb24fa68d533eea"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a2b615b5a8201064e7fb24fa68d533eea">TryToChangeAudio</a> ()</td></tr>
-<tr class="separator:a2b615b5a8201064e7fb24fa68d533eea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52d9e804fd232bf0487aa5dbeab744b3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">TryToChangeAudio</a> (bool interactive=true)</td></tr>
+<tr class="memdesc:a52d9e804fd232bf0487aa5dbeab744b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts audio with the devices in mState.  <a href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">More...</a><br /></td></tr>
+<tr class="separator:a52d9e804fd232bf0487aa5dbeab744b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a255e5182bb91c3137a856731c473ac05"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a255e5182bb91c3137a856731c473ac05">SelectMIDIDevice</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, const char *portName)</td></tr>
+<tr class="memdesc:a255e5182bb91c3137a856731c473ac05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens a MIDI port by name.  <a href="class_i_plug_a_p_p_host.html#a255e5182bb91c3137a856731c473ac05">More...</a><br /></td></tr>
 <tr class="separator:a255e5182bb91c3137a856731c473ac05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe0c153702ca6b32e87c0e0c72660f9c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#afe0c153702ca6b32e87c0e0c72660f9c">DefaultChannelMap</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, int nPlugChans, int nDeviceChans) const</td></tr>
+<tr class="separator:afe0c153702ca6b32e87c0e0c72660f9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e745e45ef3471204d0e5a0b014b49df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a9e745e45ef3471204d0e5a0b014b49df">ValidateChannelMap</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, std::vector&lt; int &gt; &amp;map, int nDeviceChans) const</td></tr>
+<tr class="memdesc:a9e745e45ef3471204d0e5a0b014b49df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Makes a routing map valid for the plug-in and a device with nDeviceChans channels, resetting it to the default if it is the wrong size or uses channels the device doesn't have.  <a href="class_i_plug_a_p_p_host.html#a9e745e45ef3471204d0e5a0b014b49df">More...</a><br /></td></tr>
+<tr class="separator:a9e745e45ef3471204d0e5a0b014b49df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aacb3fbddf78d29341396ca3fc653a464"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#aacb3fbddf78d29341396ca3fc653a464">SetLiveChannelMap</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, const std::vector&lt; int &gt; &amp;map)</td></tr>
+<tr class="memdesc:aacb3fbddf78d29341396ca3fc653a464"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies a routing map to the running stream without restarting it.  <a href="class_i_plug_a_p_p_host.html#aacb3fbddf78d29341396ca3fc653a464">More...</a><br /></td></tr>
+<tr class="separator:aacb3fbddf78d29341396ca3fc653a464"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61c9bfc99dc9ec5746b9f278f7270866"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a61c9bfc99dc9ec5746b9f278f7270866">GetLiveRoute</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, int plugChan) const</td></tr>
+<tr class="separator:a61c9bfc99dc9ec5746b9f278f7270866"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc5422657abb48908226bf140b912d0d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#afc5422657abb48908226bf140b912d0d">GetAndResetPeak</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction, int plugChan)</td></tr>
+<tr class="separator:afc5422657abb48908226bf140b912d0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb8ce061c5b77877a8653dc93f4cfa71"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#afb8ce061c5b77877a8653dc93f4cfa71">GetPreferredInputDevName</a> () const</td></tr>
+<tr class="separator:afb8ce061c5b77877a8653dc93f4cfa71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad750a83468c3b0b2399a50c71965f03e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#ad750a83468c3b0b2399a50c71965f03e">GetNStreamChannels</a> (<a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a> direction) const</td></tr>
+<tr class="separator:ad750a83468c3b0b2399a50c71965f03e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada767439ae4845b5427b6b3f0a647021"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#ada767439ae4845b5427b6b3f0a647021">StateDevicesAreActive</a> () const</td></tr>
+<tr class="separator:ada767439ae4845b5427b6b3f0a647021"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c46db977b0773a0d71e3ceec7caf017"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017">NotifyDevicesChanged</a> ()</td></tr>
+<tr class="memdesc:a6c46db977b0773a0d71e3ceec7caf017"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when the OS reports that audio or MIDI devices were added or removed.  <a href="class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017">More...</a><br /></td></tr>
+<tr class="separator:a6c46db977b0773a0d71e3ceec7caf017"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f5fa206a092200e3db925f6b78e49ae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a8f5fa206a092200e3db925f6b78e49ae">CheckDevices</a> ()</td></tr>
+<tr class="memdesc:a8f5fa206a092200e3db925f6b78e49ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called periodically on the main thread (see MainDlgProc).  <a href="class_i_plug_a_p_p_host.html#a8f5fa206a092200e3db925f6b78e49ae">More...</a><br /></td></tr>
+<tr class="separator:a8f5fa206a092200e3db925f6b78e49ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4d209c9b7f73c3c57b90baaf5a8e7964"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_i_plug_a_p_p.html">IPlugAPP</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a4d209c9b7f73c3c57b90baaf5a8e7964">GetPlug</a> ()</td></tr>
 <tr class="separator:a4d209c9b7f73c3c57b90baaf5a8e7964"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -187,6 +213,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a8f1fafee5b6f65aa4dcf4e0c16271a13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8117d35823c03c1f15c947997bf0ac34"><td class="memItemLeft" align="right" valign="top">static WDL_DLGRET&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a8117d35823c03c1f15c947997bf0ac34">MainDlgProc</a> (HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam)</td></tr>
 <tr class="separator:a8117d35823c03c1f15c947997bf0ac34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78fef11816b255d555395b7cf654d2c6"><td class="memItemLeft" align="right" valign="top">static WDL_DLGRET&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_p_p_host.html#a78fef11816b255d555395b7cf654d2c6">RoutingPanelProc</a> (HWND hwndDlg, UINT uMsg, WPARAM wParam, LPARAM lParam)</td></tr>
+<tr class="separator:a78fef11816b255d555395b7cf654d2c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -201,7 +229,7 @@ Friends</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p >A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O. </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00091">91</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00092">92</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a1b60ffdc7320b0ef9fbdf0f3d7d42556" name="a1b60ffdc7320b0ef9fbdf0f3d7d42556"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1b60ffdc7320b0ef9fbdf0f3d7d42556">&#9670;&#160;</a></span>IPlugAPPHost()</h2>
@@ -218,7 +246,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00067">67</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00110">110</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -237,7 +265,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00072">72</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00123">123</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -300,7 +328,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00941">941</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00951">951</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -330,7 +358,31 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00522">522</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00594">594</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a8f5fa206a092200e3db925f6b78e49ae" name="a8f5fa206a092200e3db925f6b78e49ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f5fa206a092200e3db925f6b78e49ae">&#9670;&#160;</a></span>CheckDevices()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugAPPHost::CheckDevices </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called periodically on the main thread (see MainDlgProc). </p>
+<p >Rescans audio and MIDI devices when they change, recovers if the audio device was disconnected, and reopens preferred devices when they return </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">1255</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00448">GetAudioDeviceID()</a>, <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00263">GetPreferredInputDevName()</a>, <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00161">IsScreenshotMode()</a>, <a class="el" href="_i_plug_processor_8h_source.html#l00186">IPlugProcessor::MaxNChannels()</a>, <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00661">PopulateDriverSpecificControls()</a>, <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00705">SelectMIDIDevice()</a>, and <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00660">TryToChangeAudio()</a>.</p>
 
 </div>
 </div>
@@ -349,7 +401,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00761">761</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00744">744</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -368,7 +420,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00202">202</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00264">264</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -395,7 +447,46 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00086">86</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00142">142</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="afe0c153702ca6b32e87c0e0c72660f9c" name="afe0c153702ca6b32e87c0e0c72660f9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe0c153702ca6b32e87c0e0c72660f9c">&#9670;&#160;</a></span>DefaultChannelMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; int &gt; IPlugAPPHost::DefaultChannelMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nPlugChans</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nDeviceChans</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The default routing for a plug-in with nPlugChans channels on a device with nDeviceChans: plug-in channel n -&gt; device channel n. A mono input device feeds every plug-in input. Instruments have no inputs routed by default </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01137">1137</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01156">ValidateChannelMap()</a>.</p>
 
 </div>
 </div>
@@ -433,7 +524,46 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01077">1077</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01127">1127</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="afc5422657abb48908226bf140b912d0d" name="afc5422657abb48908226bf140b912d0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc5422657abb48908226bf140b912d0d">&#9670;&#160;</a></span>GetAndResetPeak()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IPlugAPPHost::GetAndResetPeak </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>plugChan</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The peak level of a plug-in channel since the last call, and resets it. Called on the main thread </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00256">256</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -462,9 +592,11 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The ID RTAudio has given the audio device if found </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00379">379</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00448">448</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00363">GetAudioDeviceName()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00434">GetAudioDeviceName()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>, and <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00660">TryToChangeAudio()</a>.</p>
 
 </div>
 </div>
@@ -493,9 +625,48 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The device name. Core Audio device names are truncated. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00363">363</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00434">434</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00379">GetAudioDeviceID()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00448">GetAudioDeviceID()</a>, and <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00661">PopulateDriverSpecificControls()</a>.</p>
+
+</div>
+</div>
+<a id="a61c9bfc99dc9ec5746b9f278f7270866" name="a61c9bfc99dc9ec5746b9f278f7270866"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61c9bfc99dc9ec5746b9f278f7270866">&#9670;&#160;</a></span>GetLiveRoute()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int IPlugAPPHost::GetLiveRoute </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>plugChan</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The device channel (0-based) feeding/fed by a plug-in channel, or -1 if not routed. Realtime safe </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00249">249</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -533,7 +704,30 @@ Friends</h2></td></tr>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>An integer specifying the output port number, where 0 means any </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00403">403</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00472">472</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00705">SelectMIDIDevice()</a>.</p>
+
+</div>
+</div>
+<a id="ad750a83468c3b0b2399a50c71965f03e" name="ad750a83468c3b0b2399a50c71965f03e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad750a83468c3b0b2399a50c71965f03e">&#9670;&#160;</a></span>GetNStreamChannels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int IPlugAPPHost::GetNStreamChannels </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The number of device channels open in the stream, from the device's first channel </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01180">1180</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -560,7 +754,37 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00253">253</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00293">293</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+
+</div>
+</div>
+<a id="afb8ce061c5b77877a8653dc93f4cfa71" name="afb8ce061c5b77877a8653dc93f4cfa71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb8ce061c5b77877a8653dc93f4cfa71">&#9670;&#160;</a></span>GetPreferredInputDevName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * IPlugAPPHost::GetPreferredInputDevName </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The name of the input device to use. ASIO has one device, so it's the output device </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00263">263</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>, <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01185">StateDevicesAreActive()</a>, and <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00660">TryToChangeAudio()</a>.</p>
 
 </div>
 </div>
@@ -590,7 +814,7 @@ Friends</h2></td></tr>
 <p>Get screenshot path (empty if not in screenshot mode) </p>
 <dl class="section return"><dt>Returns</dt><dd>The screenshot path or empty string </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00177">177</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00157">157</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -609,7 +833,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00092">92</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00148">148</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -651,7 +875,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00781">781</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00764">764</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -670,7 +894,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00887">887</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00897">897</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -689,7 +913,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00207">207</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00269">269</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -719,7 +943,7 @@ Friends</h2></td></tr>
 <p>Check if I/O is disabled. </p>
 <dl class="section return"><dt>Returns</dt><dd>true if audio and MIDI I/O is disabled </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00189">189</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00169">169</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -749,7 +973,9 @@ Friends</h2></td></tr>
 <p>Check if in screenshot mode. </p>
 <dl class="section return"><dt>Returns</dt><dd>true if a screenshot should be taken and app should exit </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00181">181</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00161">161</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>, and <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00660">TryToChangeAudio()</a>.</p>
 
 </div>
 </div>
@@ -799,7 +1025,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00695">695</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l01184">1184</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -843,7 +1069,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01045">1045</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01095">1095</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -873,7 +1099,36 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00538">538</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00607">607</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a6c46db977b0773a0d71e3ceec7caf017" name="a6c46db977b0773a0d71e3ceec7caf017"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c46db977b0773a0d71e3ceec7caf017">&#9670;&#160;</a></span>NotifyDevicesChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugAPPHost::NotifyDevicesChanged </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when the OS reports that audio or MIDI devices were added or removed. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00279">279</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -893,7 +1148,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00162">162</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00224">224</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -913,7 +1168,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00283">283</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00794">794</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -943,7 +1198,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00177">177</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00646">646</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -973,12 +1228,12 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00183">183</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00653">653</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
-<a id="a303a5e3c65bb9c5da8b112c743f8e2c9" name="a303a5e3c65bb9c5da8b112c743f8e2c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a303a5e3c65bb9c5da8b112c743f8e2c9">&#9670;&#160;</a></span>PopulateDriverSpecificControls()</h2>
+<a id="a55c7225fa274d4e0aea34b42cb4d8eff" name="a55c7225fa274d4e0aea34b42cb4d8eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55c7225fa274d4e0aea34b42cb4d8eff">&#9670;&#160;</a></span>PopulateDriverSpecificControls()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -987,13 +1242,33 @@ Friends</h2></td></tr>
           <td class="memname">void IPlugAPPHost::PopulateDriverSpecificControls </td>
           <td>(</td>
           <td class="paramtype">HWND&#160;</td>
-          <td class="paramname"><em>hwndDlg</em></td><td>)</td>
+          <td class="paramname"><em>hwndDlg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>keepMissingDevices</em> = <code>false</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">keepMissingDevices</td><td>If the selected devices aren't connected, keep them selected along with their routing, rather than selecting others </td></tr>
+  </table>
+  </dd>
+</dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00190">190</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00661">661</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00434">GetAudioDeviceName()</a>, <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00110">IPlugAPPHost::AppState::mInputMap</a>, and <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00113">IPlugAPPHost::AppState::mOutputMap</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>.</p>
 
 </div>
 </div>
@@ -1013,7 +1288,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00313">313</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00824">824</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -1049,7 +1324,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00086">86</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00599">599</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -1099,7 +1374,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00407">407</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00907">907</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -1118,7 +1393,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00443">443</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00512">512</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -1137,7 +1412,57 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00487">487</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00556">556</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a78fef11816b255d555395b7cf654d2c6" name="a78fef11816b255d555395b7cf654d2c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78fef11816b255d555395b7cf654d2c6">&#9670;&#160;</a></span>RoutingPanelProc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">WDL_DLGRET IPlugAPPHost::RoutingPanelProc </td>
+          <td>(</td>
+          <td class="paramtype">HWND&#160;</td>
+          <td class="paramname"><em>hwndDlg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UINT&#160;</td>
+          <td class="paramname"><em>uMsg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">WPARAM&#160;</td>
+          <td class="paramname"><em>wParam</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">LPARAM&#160;</td>
+          <td class="paramname"><em>lParam</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html#l00479">479</a> of file <a class="el" href="_i_plug_a_p_p__dialog_8cpp_source.html">IPlugAPP_dialog.cpp</a>.</p>
 
 </div>
 </div>
@@ -1167,7 +1492,49 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00663">663</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p>Opens a MIDI port by name. </p>
+<p >If the port isn't connected it is left closed, but stays the preferred port in mState and is opened when it is connected (see CheckDevices) </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00705">705</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00472">GetMIDIPortNumber()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>.</p>
+
+</div>
+</div>
+<a id="aacb3fbddf78d29341396ca3fc653a464" name="aacb3fbddf78d29341396ca3fc653a464"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacb3fbddf78d29341396ca3fc653a464">&#9670;&#160;</a></span>SetLiveChannelMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugAPPHost::SetLiveChannelMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; int &gt; &amp;&#160;</td>
+          <td class="paramname"><em>map</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Applies a routing map to the running stream without restarting it. </p>
+<p >Every device channel is open (see InitAudio), so any map is valid while the stream runs </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01166">1166</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00110">IPlugAPPHost::AppState::mInputMap</a>, and <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00113">IPlugAPPHost::AppState::mOutputMap</a>.</p>
 
 </div>
 </div>
@@ -1203,7 +1570,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00185">185</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00165">165</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -1239,12 +1606,34 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00173">173</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00153">153</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
-<a id="a2b615b5a8201064e7fb24fa68d533eea" name="a2b615b5a8201064e7fb24fa68d533eea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2b615b5a8201064e7fb24fa68d533eea">&#9670;&#160;</a></span>TryToChangeAudio()</h2>
+<a id="ada767439ae4845b5427b6b3f0a647021" name="ada767439ae4845b5427b6b3f0a647021"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada767439ae4845b5427b6b3f0a647021">&#9670;&#160;</a></span>StateDevicesAreActive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IPlugAPPHost::StateDevicesAreActive </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>true if the stream is open with the devices selected in mState, so routing changes can be heard immediately </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01185">1185</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00263">GetPreferredInputDevName()</a>.</p>
+
+</div>
+</div>
+<a id="a52d9e804fd232bf0487aa5dbeab744b3" name="a52d9e804fd232bf0487aa5dbeab744b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52d9e804fd232bf0487aa5dbeab744b3">&#9670;&#160;</a></span>TryToChangeAudio()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1252,13 +1641,27 @@ Friends</h2></td></tr>
         <tr>
           <td class="memname">bool IPlugAPPHost::TryToChangeAudio </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>interactive</em> = <code>true</code></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00591">591</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p>Starts audio with the devices in mState. </p>
+<p >If one of them isn't connected the system default is used instead, without changing mState, so that the preferred device is used again when it returns </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">interactive</td><td>If true, a message box is shown when no usable device is found </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>true if the stream started </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00660">660</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00448">GetAudioDeviceID()</a>, <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00263">GetPreferredInputDevName()</a>, and <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00161">IsScreenshotMode()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01255">CheckDevices()</a>.</p>
 
 </div>
 </div>
@@ -1277,7 +1680,7 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00548">548</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00617">617</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
 
 </div>
 </div>
@@ -1296,7 +1699,47 @@ Friends</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00325">325</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l00404">404</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a9e745e45ef3471204d0e5a0b014b49df" name="a9e745e45ef3471204d0e5a0b014b49df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e745e45ef3471204d0e5a0b014b49df">&#9670;&#160;</a></span>ValidateChannelMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugAPPHost::ValidateChannelMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_plug_constants.html#ga2d2950b86093091e6a4fcf3fa7c6732a">ERoute</a>&#160;</td>
+          <td class="paramname"><em>direction</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; int &gt; &amp;&#160;</td>
+          <td class="paramname"><em>map</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nDeviceChans</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Makes a routing map valid for the plug-in and a device with nDeviceChans channels, resetting it to the default if it is the wrong size or uses channels the device doesn't have. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01156">1156</a> of file <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html">IPlugAPP_host.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_a_p_p__host_8cpp_source.html#l01137">DefaultChannelMap()</a>.</p>
 
 </div>
 </div>
@@ -1321,7 +1764,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00294">294</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00364">364</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>
@@ -1346,7 +1789,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00169">169</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_a_p_p__host_8h_source.html#l00149">149</a> of file <a class="el" href="_i_plug_a_p_p__host_8h_source.html">IPlugAPP_host.h</a>.</p>
 
 </div>
 </div>

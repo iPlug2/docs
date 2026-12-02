@@ -246,60 +246,91 @@ $(function() {
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
 <div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="keywordtype">void</span> IPlugAPP::AppProcess(<span class="keywordtype">double</span>** inputs, <span class="keywordtype">double</span>** outputs, <span class="keywordtype">int</span> nFrames)</div>
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>{</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>  SetChannelConnections(ERoute::kInput, 0, <a class="code hl_function" href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">MaxNChannels</a>(ERoute::kInput), !<a class="code hl_function" href="class_i_plug_processor.html#a46595836779cd88926cc878bc1ef7afd">IsInstrument</a>()); <span class="comment">//TODO: go elsewhere - enable inputs</span></div>
-<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>  SetChannelConnections(ERoute::kOutput, 0, <a class="code hl_function" href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">MaxNChannels</a>(ERoute::kOutput), <span class="keyword">true</span>); <span class="comment">//TODO: go elsewhere</span></div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>  AttachBuffers(ERoute::kInput, 0, <a class="code hl_function" href="class_i_plug_processor.html#a860d6224d83fad1d479c9ae2fd3c201e">NChannelsConnected</a>(ERoute::kInput), inputs, <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>  AttachBuffers(ERoute::kOutput, 0, <a class="code hl_function" href="class_i_plug_processor.html#a860d6224d83fad1d479c9ae2fd3c201e">NChannelsConnected</a>(ERoute::kOutput), outputs, <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  </div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  <span class="keywordflow">if</span> (mMidiMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a4c5b15deb7b4da604e9ab11b63e9ac1d">ElementsAvailable</a>())</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>  <span class="comment">// Inputs the user hasn&#39;t routed a device channel to are null, and disconnected, so that the plug-in</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>  <span class="comment">// can tell (IsChannelConnected). Their buffers are zeroed. Outputs are always connected</span></div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> nInputs = <a class="code hl_function" href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">MaxNChannels</a>(ERoute::kInput);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>  <span class="keywordtype">bool</span> allInputsConnected = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; nInputs; i++)</div>
 <div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  {</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg;</div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    </div>
-<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    <span class="keywordflow">while</span> (mMidiMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a42e7a0a531e7576c56791165476dfbad">Pop</a>(msg))</div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    {</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>      <a class="code hl_function" href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">ProcessMidiMsg</a>(msg);</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>      mMidiMsgsFromProcessor.Push(msg); <span class="comment">// queue incoming MIDI for UI</span></div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    }</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>  }</div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  </div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  <span class="keywordflow">if</span> (mSysExMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a4c5b15deb7b4da604e9ab11b63e9ac1d">ElementsAvailable</a>())</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  {</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    <a class="code hl_struct" href="struct_sys_ex_data.html">SysExData</a> data;</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    </div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    <span class="keywordflow">while</span> (mSysExMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a42e7a0a531e7576c56791165476dfbad">Pop</a>(data))</div>
-<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    {</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>      <a class="code hl_struct" href="struct_i_sys_ex.html">ISysEx</a> msg { data.mOffset, data.mData, data.mSize };</div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>      <a class="code hl_function" href="class_i_plug_processor.html#ab4da24a1f38a56c267306b3b983a803b">ProcessSysEx</a>(msg);</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>      mSysExDataFromProcessor.Push(data); <span class="comment">// queue incoming Sysex for UI</span></div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    }</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>  }</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>  </div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>  <span class="keywordflow">if</span> (mMidiMsgsFromEditor.ElementsAvailable())</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  {</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg;</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span> </div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <span class="keywordflow">while</span> (mMidiMsgsFromEditor.Pop(msg))</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    {</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>      <a class="code hl_function" href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">ProcessMidiMsg</a>(msg);</div>
-<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    }</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>  }</div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span> </div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <span class="comment">//Do not handle Sysex messages here - SendSysexMsgFromUI overridden</span></div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span> </div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  ENTER_PARAMS_MUTEX</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  ProcessBuffers(0.0, <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>  LEAVE_PARAMS_MUTEX</div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>}</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> connected = inputs[i] != <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    allInputsConnected &amp;= connected;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    <span class="keywordflow">if</span> (<a class="code hl_function" href="class_i_plug_processor.html#a8984adbd4cbd494b5ee857fd669b5318">IsChannelConnected</a>(ERoute::kInput, i) != connected)</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>      SetChannelConnections(ERoute::kInput, i, 1, connected);</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>  }</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>  <span class="keywordflow">if</span> (!allInputsConnected)</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    ZeroScratchBuffers();</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; nInputs; i++)</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  {</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <span class="keywordflow">if</span> (inputs[i])</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>      AttachBuffers(ERoute::kInput, i, 1, &amp;inputs[i], <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>  }</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>  SetChannelConnections(ERoute::kOutput, 0, <a class="code hl_function" href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">MaxNChannels</a>(ERoute::kOutput), <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>  AttachBuffers(ERoute::kOutput, 0, <a class="code hl_function" href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">MaxNChannels</a>(ERoute::kOutput), outputs, <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span> </div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>  <span class="comment">// A MIDI input was closed or disconnected: stop notes it started</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>  <span class="keywordflow">if</span> (mAppHost-&gt;mSendAllNotesOff.exchange(<span class="keyword">false</span>))</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>  {</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> chan = 0; chan &lt; 16; chan++)</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    {</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>      <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg;</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>      msg.<a class="code hl_function" href="struct_i_midi_msg.html#a51bd1d70539fa11c5b358d5a78bf9646">MakeControlChangeMsg</a>(IMidiMsg::kAllNotesOff, 0., chan);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>      <a class="code hl_function" href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">ProcessMidiMsg</a>(msg);</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    }</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  }</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  <span class="keywordflow">if</span> (mMidiMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a4c5b15deb7b4da604e9ab11b63e9ac1d">ElementsAvailable</a>())</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  {</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg;</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    </div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keywordflow">while</span> (mMidiMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a42e7a0a531e7576c56791165476dfbad">Pop</a>(msg))</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    {</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>      <a class="code hl_function" href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">ProcessMidiMsg</a>(msg);</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>      mMidiMsgsFromProcessor.Push(msg); <span class="comment">// queue incoming MIDI for UI</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    }</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  }</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  </div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  <span class="keywordflow">if</span> (mSysExMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a4c5b15deb7b4da604e9ab11b63e9ac1d">ElementsAvailable</a>())</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  {</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <a class="code hl_struct" href="struct_sys_ex_data.html">SysExData</a> data;</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    </div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>    <span class="keywordflow">while</span> (mSysExMsgsFromCallback.<a class="code hl_function" href="class_i_plug_queue.html#a42e7a0a531e7576c56791165476dfbad">Pop</a>(data))</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    {</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>      <a class="code hl_struct" href="struct_i_sys_ex.html">ISysEx</a> msg { data.mOffset, data.mData, data.mSize };</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>      <a class="code hl_function" href="class_i_plug_processor.html#ab4da24a1f38a56c267306b3b983a803b">ProcessSysEx</a>(msg);</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>      mSysExDataFromProcessor.Push(data); <span class="comment">// queue incoming Sysex for UI</span></div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    }</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>  }</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>  </div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>  <span class="keywordflow">if</span> (mMidiMsgsFromEditor.ElementsAvailable())</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>  {</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg;</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span> </div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    <span class="keywordflow">while</span> (mMidiMsgsFromEditor.Pop(msg))</div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    {</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>      <a class="code hl_function" href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">ProcessMidiMsg</a>(msg);</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    }</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>  }</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span> </div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>  <span class="comment">//Do not handle Sysex messages here - SendSysexMsgFromUI overridden</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span> </div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>  ENTER_PARAMS_MUTEX</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>  ProcessBuffers(0.0, <a class="code hl_function" href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">GetBlockSize</a>());</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>  LEAVE_PARAMS_MUTEX</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>}</div>
 <div class="ttc" id="a_i_plug_a_p_p_8h_html"><div class="ttname"><a href="_i_plug_a_p_p_8h.html">IPlugAPP.h</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_i_base_html"><div class="ttname"><a href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a></div><div class="ttdoc">The base class of an IPlug plug-in, which interacts with the different plug-in APIs.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_i_base_8h_source.html#l00042">IPlugAPIBase.h:43</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html"><div class="ttname"><a href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div><div class="ttdoc">A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00091">IPlugAPP_host.h:92</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html"><div class="ttname"><a href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div><div class="ttdoc">A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00092">IPlugAPP_host.h:93</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_html_a0afb62394c388ecd7654be6378c0c1f0"><div class="ttname"><a href="class_i_plug_a_p_p.html#a0afb62394c388ecd7654be6378c0c1f0">IPlugAPP::SendSysEx</a></div><div class="ttdeci">bool SendSysEx(const ISysEx &amp;msg) override</div><div class="ttdoc">Send a single MIDI System Exclusive (SysEx) message // TODO: info about what thread should this be ca...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p_8cpp_source.html#l00136">IPlugAPP.cpp:136</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_html_a215e72927e405b3cf2c02ff06ed39209"><div class="ttname"><a href="class_i_plug_a_p_p.html#a215e72927e405b3cf2c02ff06ed39209">IPlugAPP::SendMidiMsg</a></div><div class="ttdeci">bool SendMidiMsg(const IMidiMsg &amp;msg) override</div><div class="ttdoc">Send a single MIDI message // TODO: info about what thread should this be called on or not called on!</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p_8cpp_source.html#l00112">IPlugAPP.cpp:112</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_html_a8bf854849bfa0eaa365b4e665548cd80"><div class="ttname"><a href="class_i_plug_a_p_p.html#a8bf854849bfa0eaa365b4e665548cd80">IPlugAPP::EditorResize</a></div><div class="ttdeci">bool EditorResize(int viewWidth, int viewHeight) override</div><div class="ttdoc">Implementations call into the APIs resize hooks returns a bool to indicate whether the DAW or plugin ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p_8cpp_source.html#l00061">IPlugAPP.cpp:61</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html"><div class="ttname"><a href="class_i_plug_processor.html">IPlugProcessor</a></div><div class="ttdoc">The base class for IPlug Audio Processing.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00041">IPlugProcessor.h:42</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html_a3118afd2386fc7244ad4f7eeefcbb9b4"><div class="ttname"><a href="class_i_plug_processor.html#a3118afd2386fc7244ad4f7eeefcbb9b4">IPlugProcessor::ProcessMidiMsg</a></div><div class="ttdeci">virtual void ProcessMidiMsg(const IMidiMsg &amp;msg)</div><div class="ttdoc">Override this method to handle incoming MIDI messages.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8cpp_source.html#l00091">IPlugProcessor.cpp:91</a></div></div>
-<div class="ttc" id="aclass_i_plug_processor_html_a46595836779cd88926cc878bc1ef7afd"><div class="ttname"><a href="class_i_plug_processor.html#a46595836779cd88926cc878bc1ef7afd">IPlugProcessor::IsInstrument</a></div><div class="ttdeci">bool IsInstrument() const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00218">IPlugProcessor.h:218</a></div></div>
-<div class="ttc" id="aclass_i_plug_processor_html_a860d6224d83fad1d479c9ae2fd3c201e"><div class="ttname"><a href="class_i_plug_processor.html#a860d6224d83fad1d479c9ae2fd3c201e">IPlugProcessor::NChannelsConnected</a></div><div class="ttdeci">int NChannelsConnected(ERoute direction) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8cpp_source.html#l00233">IPlugProcessor.cpp:233</a></div></div>
+<div class="ttc" id="aclass_i_plug_processor_html_a8984adbd4cbd494b5ee857fd669b5318"><div class="ttname"><a href="class_i_plug_processor.html#a8984adbd4cbd494b5ee857fd669b5318">IPlugProcessor::IsChannelConnected</a></div><div class="ttdeci">bool IsChannelConnected(ERoute direction, int chIdx) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00191">IPlugProcessor.h:191</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html_a8da311b9dc1af92e7b291a8596039b20"><div class="ttname"><a href="class_i_plug_processor.html#a8da311b9dc1af92e7b291a8596039b20">IPlugProcessor::GetBlockSize</a></div><div class="ttdeci">int GetBlockSize() const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00112">IPlugProcessor.h:112</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html_ab4da24a1f38a56c267306b3b983a803b"><div class="ttname"><a href="class_i_plug_processor.html#ab4da24a1f38a56c267306b3b983a803b">IPlugProcessor::ProcessSysEx</a></div><div class="ttdeci">virtual void ProcessSysEx(const ISysEx &amp;msg)</div><div class="ttdoc">Override this method to handle incoming MIDI System Exclusive (SysEx) messages.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00080">IPlugProcessor.h:80</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html_acb0943c20c855b881cfbaaa291d5e776"><div class="ttname"><a href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">IPlugProcessor::MaxNChannels</a></div><div class="ttdeci">int MaxNChannels(ERoute direction) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00186">IPlugProcessor.h:186</a></div></div>
@@ -307,6 +338,7 @@ $(function() {
 <div class="ttc" id="aclass_i_plug_queue_html_a42e7a0a531e7576c56791165476dfbad"><div class="ttname"><a href="class_i_plug_queue.html#a42e7a0a531e7576c56791165476dfbad">IPlugQueue::Pop</a></div><div class="ttdeci">bool Pop(T &amp;item)</div><div class="ttdoc">Removes and retrieves an item from the queue.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_queue_8h_source.html#l00074">IPlugQueue.h:74</a></div></div>
 <div class="ttc" id="aclass_i_plug_queue_html_a4c5b15deb7b4da604e9ab11b63e9ac1d"><div class="ttname"><a href="class_i_plug_queue.html#a4c5b15deb7b4da604e9ab11b63e9ac1d">IPlugQueue::ElementsAvailable</a></div><div class="ttdeci">size_t ElementsAvailable() const</div><div class="ttdoc">Returns the number of elements currently in the queue.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_queue_8h_source.html#l00106">IPlugQueue.h:106</a></div></div>
 <div class="ttc" id="astruct_i_midi_msg_html"><div class="ttname"><a href="struct_i_midi_msg.html">IMidiMsg</a></div><div class="ttdoc">Encapsulates a MIDI message and provides helper functions.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_midi_8h_source.html#l00030">IPlugMidi.h:31</a></div></div>
+<div class="ttc" id="astruct_i_midi_msg_html_a51bd1d70539fa11c5b358d5a78bf9646"><div class="ttname"><a href="struct_i_midi_msg.html#a51bd1d70539fa11c5b358d5a78bf9646">IMidiMsg::MakeControlChangeMsg</a></div><div class="ttdeci">void MakeControlChangeMsg(EControlChangeMsg idx, double value, int channel=0, int offset=0)</div><div class="ttdoc">Create a CC message.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_midi_8h_source.html#l00186">IPlugMidi.h:186</a></div></div>
 <div class="ttc" id="astruct_i_sys_ex_html"><div class="ttname"><a href="struct_i_sys_ex.html">ISysEx</a></div><div class="ttdoc">A struct for dealing with SysEx messages.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_midi_8h_source.html#l00538">IPlugMidi.h:539</a></div></div>
 <div class="ttc" id="astruct_sys_ex_data_html"><div class="ttname"><a href="struct_sys_ex_data.html">SysExData</a></div><div class="ttdoc">This structure is used when queueing Sysex messages.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_structs_8h_source.html#l00044">IPlugStructs.h:45</a></div></div>
 <div class="ttc" id="astruct_timer_html"><div class="ttname"><a href="struct_timer.html">Timer</a></div><div class="ttdoc">Base class for timer.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_timer_8h_source.html#l00042">IPlugTimer.h:43</a></div></div>

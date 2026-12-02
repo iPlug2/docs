@@ -29,12 +29,14 @@ var searchData=
   ['midisynth_26',['MidiSynth',['../class_midi_synth.html',1,'']]],
   ['midisynth_2eh_27',['MidiSynth.h',['../_midi_synth_8h.html',1,'']]],
   ['midvpad_28',['MidVPad',['../struct_i_r_e_c_t.html#a7a682efd4cd97489e3b9aa1ab1cef0f4',1,'IRECT']]],
-  ['mmouseisover_29',['mMouseIsOver',['../class_i_control.html#a3696450db56287d1fe69191856759004',1,'IControl']]],
-  ['modifycurrentpreset_30',['ModifyCurrentPreset',['../class_i_plugin_base.html#a6156ddabd91f844046efcb278f702454',1,'IPluginBase']]],
-  ['mouseoverenabled_31',['MouseOverEnabled',['../class_i_graphics.html#ade11d88ae76579124d51421ffe65039a',1,'IGraphics']]],
-  ['movemousecursor_32',['MoveMouseCursor',['../class_i_graphics.html#a2202799550a398f712f9319df844c847',1,'IGraphics']]],
-  ['msgtags_33',['MsgTags',['../class_i_v_bar_graph_spectrum_analyzer_control.html#a9e5302dbd51a10309f02295b865b5f26',1,'IVBarGraphSpectrumAnalyzerControl']]],
-  ['mtimeinfo_34',['mTimeInfo',['../class_i_plug_processor.html#a906e0289e8c91899bc39cae4755dc4ed',1,'IPlugProcessor']]],
-  ['multitouchenabled_35',['MultiTouchEnabled',['../class_i_graphics.html#a449053912b022f873d5461ce058b5a3a',1,'IGraphics']]],
-  ['mw_36',['MW',['../struct_i_r_e_c_t.html#ae7ab9b583d33dab5f0da516a9f3a2b17',1,'IRECT']]]
+  ['minputmap_29',['mInputMap',['../struct_i_plug_a_p_p_host_1_1_app_state.html#aa830f7a03fc7a571bce456dabe62bf5f',1,'IPlugAPPHost::AppState']]],
+  ['mmouseisover_30',['mMouseIsOver',['../class_i_control.html#a3696450db56287d1fe69191856759004',1,'IControl']]],
+  ['modifycurrentpreset_31',['ModifyCurrentPreset',['../class_i_plugin_base.html#a6156ddabd91f844046efcb278f702454',1,'IPluginBase']]],
+  ['mouseoverenabled_32',['MouseOverEnabled',['../class_i_graphics.html#ade11d88ae76579124d51421ffe65039a',1,'IGraphics']]],
+  ['moutputmap_33',['mOutputMap',['../struct_i_plug_a_p_p_host_1_1_app_state.html#a888010cd8c8da5a1cba8f2065175359e',1,'IPlugAPPHost::AppState']]],
+  ['movemousecursor_34',['MoveMouseCursor',['../class_i_graphics.html#a2202799550a398f712f9319df844c847',1,'IGraphics']]],
+  ['msgtags_35',['MsgTags',['../class_i_v_bar_graph_spectrum_analyzer_control.html#a9e5302dbd51a10309f02295b865b5f26',1,'IVBarGraphSpectrumAnalyzerControl']]],
+  ['mtimeinfo_36',['mTimeInfo',['../class_i_plug_processor.html#a906e0289e8c91899bc39cae4755dc4ed',1,'IPlugProcessor']]],
+  ['multitouchenabled_37',['MultiTouchEnabled',['../class_i_graphics.html#a449053912b022f873d5461ce058b5a3a',1,'IGraphics']]],
+  ['mw_38',['MW',['../struct_i_r_e_c_t.html#ae7ab9b583d33dab5f0da516a9f3a2b17',1,'IRECT']]]
 ];

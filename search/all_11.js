@@ -76,5 +76,6 @@ var searchData=
   ['transmitdata_73',['TransmitData',['../class_i_sender.html#ad61c80e910d77b335ee04174949355e6',1,'ISender']]],
   ['transmitdatatocontrolswithtags_74',['TransmitDataToControlsWithTags',['../class_i_sender.html#a969329ff6714cfa7ed8429702146f499',1,'ISender']]],
   ['trigger_75',['Trigger',['../class_synth_voice.html#a5b5451f7956d2aefdb75de29ee537bae',1,'SynthVoice']]],
-  ['type_76',['Type',['../class_i_param.html#a0da7d128af78c9fddbc386a3695d3191',1,'IParam']]]
+  ['trytochangeaudio_76',['TryToChangeAudio',['../class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3',1,'IPlugAPPHost']]],
+  ['type_77',['Type',['../class_i_param.html#a0da7d128af78c9fddbc386a3695d3191',1,'IParam']]]
 ];
