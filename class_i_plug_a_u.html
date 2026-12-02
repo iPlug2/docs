@@ -124,7 +124,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a27e83f46ae08cf37d055260ad4f238c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, called by the UI (etc) when the plug-in initiates a program/preset change (not applicable to all APIs)  <a href="class_i_plug_a_u.html#a27e83f46ae08cf37d055260ad4f238c0">More...</a><br /></td></tr>
 <tr class="separator:a27e83f46ae08cf37d055260ad4f238c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2f6a1ca55150f75bd666793cd4a3a60d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_u.html#a2f6a1ca55150f75bd666793cd4a3a60d">InformHostOfParameterDetailsChange</a> () override</td></tr>
-<tr class="memdesc:a2f6a1ca55150f75bd666793cd4a3a60d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs)  <a href="class_i_plug_a_u.html#a2f6a1ca55150f75bd666793cd4a3a60d">More...</a><br /></td></tr>
+<tr class="memdesc:a2f6a1ca55150f75bd666793cd4a3a60d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class.  <a href="class_i_plug_a_u.html#a2f6a1ca55150f75bd666793cd4a3a60d">More...</a><br /></td></tr>
 <tr class="separator:a2f6a1ca55150f75bd666793cd4a3a60d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abbe86b0e398d5cd2b7b9e23be352d08e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_a_u.html#abbe86b0e398d5cd2b7b9e23be352d08e">GetTrackName</a> (WDL_String &amp;str) override</td></tr>
 <tr class="memdesc:abbe86b0e398d5cd2b7b9e23be352d08e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the name of the track that the plug-in is inserted on.  <a href="class_i_plug_a_u.html#abbe86b0e398d5cd2b7b9e23be352d08e">More...</a><br /></td></tr>
@@ -305,7 +305,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a99c7e1b9558c95d5604f1f8db192a5da inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the parameter group name as a particular index.  <a href="class_i_plugin_base.html#a99c7e1b9558c95d5604f1f8db192a5da">More...</a><br /></td></tr>
 <tr class="separator:a99c7e1b9558c95d5604f1f8db192a5da inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">InformHostOfParameterDetailsChange</a> ()</td></tr>
-<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs)  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
+<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class.  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
 <tr class="separator:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6152bb9fadfa77519e5737803773ff91 inherit pub_methods_class_i_plugin_base"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a6152bb9fadfa77519e5737803773ff91">DoesStateChunks</a> () const</td></tr>
 <tr class="separator:a6152bb9fadfa77519e5737803773ff91 inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1079,7 +1079,8 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs) </p>
+<p>Implemented by the API class. </p>
+<p >Call this on the main thread after re-initializing parameters (names, groups, units, ranges, defaults or display texts), so that the host re-reads them. Supported by VST3, CLAP (ranges/defaults/flags are rescanned after the host restarts the plug-in), AUv2 and VST2 (display update only). Not supported by AAX and AUv3. The number of parameters can't change. In VST3 the host is also told to re-read the parameter values, since re-initializing a parameter can change its normalized value. </p>
 
 <p>Reimplemented from <a class="el" href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">IPluginBase</a>.</p>
 

@@ -146,6 +146,9 @@ Public Attributes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:afcc51e1d2ee3a9dd5e048f91fa490369"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">UpdateParameterDetails</a> (<a class="el" href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a> *pPlug, Steinberg::Vst::IComponentHandler *pHandler)</td></tr>
+<tr class="memdesc:afcc51e1d2ee3a9dd5e048f91fa490369"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refreshes the VST3 parameter infos and values from the IParams and tells the host to re-read them.  <a href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">More...</a><br /></td></tr>
+<tr class="separator:afcc51e1d2ee3a9dd5e048f91fa490369"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeb1b4baeec311b25e0714e8214c7b4b6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller_base.html#aeb1b4baeec311b25e0714e8214c7b4b6">SetVST3ParamNormalized</a> (Steinberg::Vst::ParamID tag, Steinberg::Vst::ParamValue value)</td></tr>
 <tr class="separator:aeb1b4baeec311b25e0714e8214c7b4b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -483,7 +486,50 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00350">350</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00367">367</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+
+</div>
+</div>
+<a id="afcc51e1d2ee3a9dd5e048f91fa490369" name="afcc51e1d2ee3a9dd5e048f91fa490369"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcc51e1d2ee3a9dd5e048f91fa490369">&#9670;&#160;</a></span>UpdateParameterDetails()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugVST3ControllerBase::UpdateParameterDetails </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a> *&#160;</td>
+          <td class="paramname"><em>pPlug</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Steinberg::Vst::IComponentHandler *&#160;</td>
+          <td class="paramname"><em>pHandler</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Refreshes the VST3 parameter infos and values from the IParams and tells the host to re-read them. </p>
+<p >Call on the main thread after re-initializing parameters </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00352">352</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_v_s_t3_8cpp_source.html#l00317">IPlugVST3::InformHostOfParameterDetailsChange()</a>, and <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00117">IPlugVST3Controller::InformHostOfParameterDetailsChange()</a>.</p>
 
 </div>
 </div>
@@ -538,7 +584,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00363">363</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00380">380</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -554,7 +600,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00371">371</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00388">388</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -570,7 +616,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00370">370</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00387">387</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -586,7 +632,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00366">366</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00383">383</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -602,7 +648,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00367">367</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00384">384</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -618,7 +664,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00369">369</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00386">386</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -634,7 +680,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00368">368</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00385">385</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>
@@ -650,7 +696,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00362">362</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00379">379</a> of file <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html">IPlugVST3_ControllerBase.h</a>.</p>
 
 </div>
 </div>

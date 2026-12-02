@@ -165,7 +165,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a99c7e1b9558c95d5604f1f8db192a5da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the parameter group name as a particular index.  <a href="class_i_plugin_base.html#a99c7e1b9558c95d5604f1f8db192a5da">More...</a><br /></td></tr>
 <tr class="separator:a99c7e1b9558c95d5604f1f8db192a5da"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5f4c63ae52fb7563fb79905c8c735966"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">InformHostOfParameterDetailsChange</a> ()</td></tr>
-<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs)  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
+<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class.  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
 <tr class="separator:a5f4c63ae52fb7563fb79905c8c735966"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6152bb9fadfa77519e5737803773ff91"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a6152bb9fadfa77519e5737803773ff91">DoesStateChunks</a> () const</td></tr>
 <tr class="separator:a6152bb9fadfa77519e5737803773ff91"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -643,7 +643,7 @@ Friends</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00209">209</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00212">212</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00214">IByteChunk::Clear()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00208">IByteChunk::PutChunk()</a>.</p>
 
@@ -769,7 +769,7 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if the plug-in has been set up to do state chunks, via config.h </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00130">130</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00133">133</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">LoadBankFromFXB()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">LoadPresetFromFXP()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00725">SaveBankAsFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00652">SavePresetAsFXP()</a>.</p>
 
@@ -812,7 +812,7 @@ Friends</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00584">584</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_parameter_8h_source.html#l00350">IParam::Bool()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00354">IParam::Int()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00432">IParam::Type()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_parameter_8h_source.html#l00350">IParam::Bool()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00354">IParam::Int()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00432">IParam::Type()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
 
 </div>
 </div>
@@ -842,7 +842,7 @@ Friends</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00541">541</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_parameter_8h_source.html#l00350">IParam::Bool()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00354">IParam::Int()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00432">IParam::Type()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_parameter_8h_source.html#l00350">IParam::Bool()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00354">IParam::Int()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00432">IParam::Type()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
 
 </div>
 </div>
@@ -872,7 +872,7 @@ Friends</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00627">627</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
 
 </div>
 </div>
@@ -1194,7 +1194,7 @@ Friends</h2></td></tr>
 <p>Get the index of the current, active preset. </p>
 <dl class="section return"><dt>Returns</dt><dd>The index of the current preset </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">167</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">170</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00584">DumpMakePresetFromNamedParamsSrc()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00541">DumpMakePresetSrc()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00627">DumpPresetBlob()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">LoadPresetFromFXP()</a>, <a class="el" href="_i_v_preset_manager_controls_8h_source.html#l00077">IVBakedPresetManagerControl::OnAttached()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00725">SaveBankAsFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00652">SavePresetAsFXP()</a>.</p>
 
@@ -1226,7 +1226,7 @@ Friends</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00064">64</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00068">GetHostStr()</a>, and <a class="el" href="_i_plug_v_s_t2_8cpp_source.html#l00272">IPlugVST2::HostSpecificInit()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00068">GetHostStr()</a>, and <a class="el" href="_i_plug_v_s_t2_8cpp_source.html#l00278">IPlugVST2::HostSpecificInit()</a>.</p>
 
 </div>
 </div>
@@ -1573,7 +1573,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p>Get a ptr to a factory preset @ param idx The index number of the preset you are referring to. </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00180">180</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00183">183</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -1730,7 +1730,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00099">99</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_plug_a_a_x_8cpp_source.html#l00580">IPlugAAX::EditorResize()</a>, <a class="el" href="_i_plug_c_l_a_p_8cpp_source.html#l00113">IPlugCLAP::EditorResize()</a>, <a class="el" href="_i_plug_v_s_t2_8cpp_source.html#l00199">IPlugVST2::EditorResize()</a>, <a class="el" href="_i_plug_v_s_t3_8cpp_source.html#l00323">IPlugVST3::EditorResize()</a>, and <a class="el" href="_i_plug_v_s_t3___controller_8cpp_source.html#l00160">IPlugVST3Controller::EditorResize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_plug_a_a_x_8cpp_source.html#l00580">IPlugAAX::EditorResize()</a>, <a class="el" href="_i_plug_c_l_a_p_8cpp_source.html#l00113">IPlugCLAP::EditorResize()</a>, <a class="el" href="_i_plug_v_s_t2_8cpp_source.html#l00205">IPlugVST2::EditorResize()</a>, <a class="el" href="_i_plug_v_s_t3_8cpp_source.html#l00322">IPlugVST3::EditorResize()</a>, and <a class="el" href="_i_plug_v_s_t3___controller_8cpp_source.html#l00160">IPlugVST3Controller::EditorResize()</a>.</p>
 
 </div>
 </div>
@@ -1757,11 +1757,14 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p>Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs) </p>
+<p>Implemented by the API class. </p>
+<p >Call this on the main thread after re-initializing parameters (names, groups, units, ranges, defaults or display texts), so that the host re-reads them. Supported by VST3, CLAP (ranges/defaults/flags are rescanned after the host restarts the plug-in), AUv2 and VST2 (display update only). Not supported by AAX and AUv3. The number of parameters can't change. In VST3 the host is also told to re-read the parameter values, since re-initializing a parameter can change its normalized value. </p>
 
-<p>Reimplemented in <a class="el" href="class_i_plug_a_u.html#a2f6a1ca55150f75bd666793cd4a3a60d">IPlugAU</a>, and <a class="el" href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">IPlugVST3</a>.</p>
+<p>Reimplemented in <a class="el" href="class_i_plug_a_u.html#a2f6a1ca55150f75bd666793cd4a3a60d">IPlugAU</a>, <a class="el" href="class_i_plug_c_l_a_p.html#a55cd98fdbf3fd19925a7935d9b323398">IPlugCLAP</a>, <a class="el" href="class_i_plug_v_s_t2.html#a9f7dfa7b87f1ee259c49614231829459">IPlugVST2</a>, <a class="el" href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">IPlugVST3</a>, and <a class="el" href="class_i_plug_v_s_t3_controller.html#aefe98112eb95d01e98f35cb1b48941fc">IPlugVST3Controller</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00126">126</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00129">129</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_plug_faust_8cpp_source.html#l00356">IPlugFaust::InformHostIfParamsChanged()</a>.</p>
 
 </div>
 </div>
@@ -1792,7 +1795,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p>Reimplemented in <a class="el" href="class_i_plug_a_a_x.html#af85d60f2ecb28f9d5c867293edb9b6ac">IPlugAAX</a>, <a class="el" href="class_i_plug_a_p_p.html#abdcef0ce032a0c77aad14f9b9aee1e5b">IPlugAPP</a>, <a class="el" href="class_i_plug_a_u.html#a27e83f46ae08cf37d055260ad4f238c0">IPlugAU</a>, <a class="el" href="class_i_plug_a_uv3.html#af596d1f0c964968eb16dd9db0a161311">IPlugAUv3</a>, <a class="el" href="class_i_plug_v_s_t2.html#af7d8b9d8e5cd2d81e8b7840f6b9abbb6">IPlugVST2</a>, <a class="el" href="class_i_plug_v_s_t3.html#ab9dc0c501ac88be53fdb24930eb2c2bc">IPlugVST3</a>, and <a class="el" href="class_i_plug_v_s_t3_controller.html#acd5596a08259cf4789f737dca0a04a74">IPlugVST3Controller</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00174">174</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00177">177</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">LoadBankFromFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">LoadPresetFromFXP()</a>.</p>
 
@@ -1948,7 +1951,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">930</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00130">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00160">IByteChunk::GetBytes()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00132">IByteChunk::GetIPlugVerFromChunk()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00174">InformHostOfPresetChange()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00474">ModifyCurrentPreset()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00229">IByteChunk::Resize()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00513">UnserializePresets()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00133">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00160">IByteChunk::GetBytes()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00132">IByteChunk::GetIPlugVerFromChunk()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00177">InformHostOfPresetChange()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00474">ModifyCurrentPreset()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00229">IByteChunk::Resize()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00513">UnserializePresets()</a>.</p>
 
 </div>
 </div>
@@ -1979,7 +1982,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">830</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00130">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00160">IByteChunk::GetBytes()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00132">IByteChunk::GetIPlugVerFromChunk()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00174">InformHostOfPresetChange()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00474">ModifyCurrentPreset()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00229">IByteChunk::Resize()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00153">UnserializeState()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00133">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00160">IByteChunk::GetBytes()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00132">IByteChunk::GetIPlugVerFromChunk()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00177">InformHostOfPresetChange()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00474">ModifyCurrentPreset()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00229">IByteChunk::Resize()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00156">UnserializeState()</a>.</p>
 
 </div>
 </div>
@@ -2020,7 +2023,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00281">281</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00395">EnsureDefaultPreset()</a>.</p>
 
@@ -2230,7 +2233,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00474">474</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00214">IByteChunk::Clear()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00214">IByteChunk::Clear()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">LoadBankFromFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">LoadPresetFromFXP()</a>.</p>
 
@@ -2292,9 +2295,9 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 <p>Gets the number of factory presets. </p>
 <p >NOTE: some hosts don't like 0 presets, so even if you don't support factory presets, this method should return 1 </p><dl class="section return"><dt>Returns</dt><dd>The number of factory presets </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00189">189</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00192">192</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_v_preset_manager_controls_8h_source.html#l00077">IVBakedPresetManagerControl::OnAttached()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00725">SaveBankAsFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00171">SetCurrentPresetIdx()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_v_preset_manager_controls_8h_source.html#l00077">IVBakedPresetManagerControl::OnAttached()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00725">SaveBankAsFXB()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00174">SetCurrentPresetIdx()</a>.</p>
 
 </div>
 </div>
@@ -2323,7 +2326,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p>[VST2 only] Called when the preset name is changed by the host </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00260">260</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00263">263</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>.</p>
 
@@ -2528,7 +2531,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">419</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00260">OnPresetsModified()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00153">UnserializeState()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00263">OnPresetsModified()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00156">UnserializeState()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">LoadBankFromFXB()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00830">LoadPresetFromFXP()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00448">RestorePreset()</a>, and <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00513">UnserializePresets()</a>.</p>
 
@@ -2561,7 +2564,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00725">725</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00130">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00034">GetPluginVersion()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00119">IByteChunk::InitChunkWithIPlugVer()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00189">NPresets()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00170">IByteChunk::Put()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00147">IByteChunk::PutBytes()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00492">SerializePresets()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00133">DoesStateChunks()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00034">GetPluginVersion()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00119">IByteChunk::InitChunkWithIPlugVer()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00192">NPresets()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00170">IByteChunk::Put()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00147">IByteChunk::PutBytes()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00492">SerializePresets()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
 
 </div>
 </div>
@@ -2592,7 +2595,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00652">652</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00130">DoesStateChunks()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00167">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00034">GetPluginVersion()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00119">IByteChunk::InitChunkWithIPlugVer()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00170">IByteChunk::Put()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00147">IByteChunk::PutBytes()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00133">DoesStateChunks()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00170">GetCurrentPresetIdx()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00242">IByteChunk::GetData()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00034">GetPluginVersion()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00465">GetPresetName()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00058">GetUniqueID()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00119">IByteChunk::InitChunkWithIPlugVer()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00170">IByteChunk::Put()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00147">IByteChunk::PutBytes()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>, and <a class="el" href="_i_plug_structs_8h_source.html#l00221">IByteChunk::Size()</a>.</p>
 
 </div>
 </div>
@@ -2625,7 +2628,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="reference">References <a class="el" href="_i_plug_parameter_8cpp_source.html#l00319">IParam::GetName()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00170">IByteChunk::Put()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>.</p>
 
 </div>
 </div>
@@ -2696,7 +2699,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if serialization was successful </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">146</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">149</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00109">SerializeParams()</a>.</p>
 
@@ -2737,7 +2740,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </dl>
 <dl class="section return"><dt>Returns</dt><dd><code>true</code> if serialization was successful </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00158">158</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00161">161</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -2773,9 +2776,9 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00171">171</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00174">174</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00189">NPresets()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_plugin_base_8h_source.html#l00192">NPresets()</a>.</p>
 
 </div>
 </div>
@@ -2819,7 +2822,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_parameter_8cpp_source.html#l00319">IParam::GetName()</a>, <a class="el" href="_i_plug_parameter_8h_source.html#l00310">IParam::Set()</a>, and <a class="el" href="_i_plug_parameter_8h_source.html#l00346">IParam::Value()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00153">UnserializeState()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8h_source.html#l00156">UnserializeState()</a>.</p>
 
 </div>
 </div>
@@ -2862,7 +2865,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00513">513</a> of file <a class="el" href="_i_plug_plugin_base_8cpp_source.html">IPlugPluginBase.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00214">IByteChunk::Clear()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00200">IByteChunk::GetStr()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00146">SerializeState()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00153">UnserializeState()</a>.</p>
+<p class="reference">References <a class="el" href="_i_plug_structs_8h_source.html#l00214">IByteChunk::Clear()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00181">IByteChunk::Get()</a>, <a class="el" href="_i_plug_structs_8h_source.html#l00200">IByteChunk::GetStr()</a>, <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00419">RestorePreset()</a>, <a class="el" href="_i_plug_plugin_base_8h_source.html#l00149">SerializeState()</a>, and <a class="el" href="_i_plug_plugin_base_8h_source.html#l00156">UnserializeState()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00930">LoadBankFromFXB()</a>.</p>
 
@@ -2912,7 +2915,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The new chunk position (endPos) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00153">153</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00156">156</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_plug_plugin_base_8cpp_source.html#l00124">UnserializeParams()</a>.</p>
 
@@ -2963,7 +2966,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The new chunk position (endPos) </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00163">163</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00166">166</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -2988,7 +2991,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00388">388</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00391">391</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3012,7 +3015,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00397">397</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00400">400</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3036,7 +3039,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00387">387</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00390">390</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3060,7 +3063,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00393">393</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00396">396</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3084,7 +3087,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00394">394</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00397">397</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3108,7 +3111,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00389">389</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00392">392</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3132,7 +3135,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00390">390</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00393">393</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3156,7 +3159,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00391">391</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00394">394</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3180,7 +3183,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00392">392</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00395">395</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3204,7 +3207,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00396">396</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00399">399</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>
@@ -3228,7 +3231,7 @@ If <code>TRACER_BUILD</code> is defined, <code>T</code> is appended to the versi
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00395">395</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_plugin_base_8h_source.html#l00398">398</a> of file <a class="el" href="_i_plug_plugin_base_8h_source.html">IPlugPluginBase.h</a>.</p>
 
 </div>
 </div>

@@ -6,10 +6,10 @@ var indexSectionsWithContent =
   3: "ceilmnrstv",
   4: "abcdefghiklmnoprstuvw~",
   5: "aikm",
-  6: "dip",
+  6: "cdip",
   7: "em",
   8: "k",
-  9: "a",
+  9: "af",
   10: "i",
   11: "abcdit"
 };

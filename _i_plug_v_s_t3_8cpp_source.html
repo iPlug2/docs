@@ -403,57 +403,56 @@ $(function() {
 <div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span> </div>
 <div class="line"><a id="l00317" name="l00317"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">  317</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">IPlugVST3::InformHostOfParameterDetailsChange</a>()</div>
 <div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>{</div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>  FUnknownPtr&lt;IComponentHandler&gt; handler(componentHandler);</div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>  handler-&gt;restartComponent(kParamTitlesChanged);</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>}</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span> </div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">  323</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">IPlugVST3::EditorResize</a>(<span class="keywordtype">int</span> viewWidth, <span class="keywordtype">int</span> viewHeight)</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>{</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>  <span class="keywordflow">if</span> (<a class="code hl_function" href="class_i_plugin_base.html#a41c4ed6296384b212698af666a8f5f89">HasUI</a>())</div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>  {</div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    <span class="keywordflow">if</span> (viewWidth != GetEditorWidth() || viewHeight != GetEditorHeight())</div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>      mView-&gt;Resize(viewWidth, viewHeight);</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span> </div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>    SetEditorSize(viewWidth, viewHeight);</div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>  }</div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>  </div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>}</div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span> </div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span><span class="preprocessor">#pragma mark IEditorDelegate overrides</span></div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span> </div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">  338</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">IPlugVST3::DirtyParametersFromUI</a>()</div>
-<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>{</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; NParams(); i++)</div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>    IPlugVST3ControllerBase::SetVST3ParamNormalized(i, GetParam(i)-&gt;GetNormalized());</div>
-<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>  </div>
-<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  startGroupEdit();</div>
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <a class="code hl_function" href="class_i_plug_a_p_i_base.html#ac05cab24d0faf1241650139b0d209213">IPlugAPIBase::DirtyParametersFromUI</a>();</div>
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  finishGroupEdit();</div>
-<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>}</div>
-<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span> </div>
-<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span><span class="keywordtype">void</span> IPlugVST3::SendParameterValueFromUI(<span class="keywordtype">int</span> paramIdx, <span class="keywordtype">double</span> normalisedValue)</div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>{</div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>  IPlugVST3ControllerBase::SetVST3ParamNormalized(paramIdx, normalisedValue);</div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>  IPlugAPIBase::SendParameterValueFromUI(paramIdx, normalisedValue);</div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>}</div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span> </div>
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">  354</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">IPlugVST3::SetLatency</a>(<span class="keywordtype">int</span> latency)</div>
-<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>{</div>
-<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>  <span class="comment">// N.B. set the latency even if the handler is not yet set</span></div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>  </div>
-<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>  <a class="code hl_function" href="class_i_plug_processor.html#a3c5c2a1b80ba384c50a2bb4888b63461">IPlugProcessor::SetLatency</a>(latency);</div>
-<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span> </div>
-<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>  <span class="keywordflow">if</span> (componentHandler)</div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>  {</div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    FUnknownPtr&lt;IComponentHandler&gt; handler(componentHandler);</div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span> </div>
-<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>    <span class="keywordflow">if</span> (handler)</div>
-<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>    {</div>
-<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>      handler-&gt;restartComponent(kLatencyChanged);</div>
-<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>    }</div>
-<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>  }</div>
-<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>}</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>  <a class="code hl_function" href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">IPlugVST3ControllerBase::UpdateParameterDetails</a>(<span class="keyword">this</span>, componentHandler);</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>}</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span> </div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">  322</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">IPlugVST3::EditorResize</a>(<span class="keywordtype">int</span> viewWidth, <span class="keywordtype">int</span> viewHeight)</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>{</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>  <span class="keywordflow">if</span> (<a class="code hl_function" href="class_i_plugin_base.html#a41c4ed6296384b212698af666a8f5f89">HasUI</a>())</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>  {</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>    <span class="keywordflow">if</span> (viewWidth != GetEditorWidth() || viewHeight != GetEditorHeight())</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>      mView-&gt;Resize(viewWidth, viewHeight);</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span> </div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    SetEditorSize(viewWidth, viewHeight);</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>  }</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>  </div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>  <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>}</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span> </div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span><span class="preprocessor">#pragma mark IEditorDelegate overrides</span></div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span> </div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">  337</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">IPlugVST3::DirtyParametersFromUI</a>()</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>{</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; NParams(); i++)</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    IPlugVST3ControllerBase::SetVST3ParamNormalized(i, GetParam(i)-&gt;GetNormalized());</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>  </div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>  startGroupEdit();</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>  <a class="code hl_function" href="class_i_plug_a_p_i_base.html#ac05cab24d0faf1241650139b0d209213">IPlugAPIBase::DirtyParametersFromUI</a>();</div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  finishGroupEdit();</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>}</div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span> </div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span><span class="keywordtype">void</span> IPlugVST3::SendParameterValueFromUI(<span class="keywordtype">int</span> paramIdx, <span class="keywordtype">double</span> normalisedValue)</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>{</div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>  IPlugVST3ControllerBase::SetVST3ParamNormalized(paramIdx, normalisedValue);</div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>  IPlugAPIBase::SendParameterValueFromUI(paramIdx, normalisedValue);</div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>}</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span> </div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno"><a class="line" href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">  353</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">IPlugVST3::SetLatency</a>(<span class="keywordtype">int</span> latency)</div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>{</div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>  <span class="comment">// N.B. set the latency even if the handler is not yet set</span></div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>  </div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>  <a class="code hl_function" href="class_i_plug_processor.html#a3c5c2a1b80ba384c50a2bb4888b63461">IPlugProcessor::SetLatency</a>(latency);</div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span> </div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>  <span class="keywordflow">if</span> (componentHandler)</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>  {</div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>    FUnknownPtr&lt;IComponentHandler&gt; handler(componentHandler);</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span> </div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    <span class="keywordflow">if</span> (handler)</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>    {</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>      handler-&gt;restartComponent(kLatencyChanged);</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    }</div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>  }</div>
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>}</div>
 <div class="ttc" id="a_i_plug_a_r_a_8h_html_aabd5163171deeba4d38c20d06b897620"><div class="ttname"><a href="_i_plug_a_r_a_8h.html#aabd5163171deeba4d38c20d06b897620">GetIPlugARAFactory</a></div><div class="ttdeci">BEGIN_IPLUG_NAMESPACE const ARA::ARAFactory * GetIPlugARAFactory()</div><div class="ttdoc">Get the ARAFactory for this plug-in binary.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_r_a__include__in__plug__src_8h_source.html#l00095">IPlugARA_include_in_plug_src.h:95</a></div></div>
 <div class="ttc" id="a_i_plug_v_s_t3_8h_html"><div class="ttname"><a href="_i_plug_v_s_t3_8h.html">IPlugVST3.h</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_i_base_html"><div class="ttname"><a href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a></div><div class="ttdoc">The base class of an IPlug plug-in, which interacts with the different plug-in APIs.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_i_base_8h_source.html#l00042">IPlugAPIBase.h:43</a></div></div>
@@ -467,13 +466,14 @@ $(function() {
 <div class="ttc" id="aclass_i_plug_processor_html_acb0943c20c855b881cfbaaa291d5e776"><div class="ttname"><a href="class_i_plug_processor.html#acb0943c20c855b881cfbaaa291d5e776">IPlugProcessor::MaxNChannels</a></div><div class="ttdeci">int MaxNChannels(ERoute direction) const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00186">IPlugProcessor.h:186</a></div></div>
 <div class="ttc" id="aclass_i_plug_processor_html_ae2fc42ddaa7c979c61ed2f6247296cf4"><div class="ttname"><a href="class_i_plug_processor.html#ae2fc42ddaa7c979c61ed2f6247296cf4">IPlugProcessor::OnActivate</a></div><div class="ttdeci">virtual void OnActivate(bool active)</div><div class="ttdoc">Override OnActivate() which should be called by the API class when a plug-in is &quot;switched on&quot; by the ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_processor_8h_source.html#l00089">IPlugProcessor.h:89</a></div></div>
 <div class="ttc" id="aclass_i_plug_v_s_t3_controller_base_html"><div class="ttname"><a href="class_i_plug_v_s_t3_controller_base.html">IPlugVST3ControllerBase</a></div><div class="ttdoc">Shared VST3 controller code.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3___controller_base_8h_source.html#l00026">IPlugVST3_ControllerBase.h:27</a></div></div>
-<div class="ttc" id="aclass_i_plug_v_s_t3_html_a0c735db735f4d8fcdcc3a6a6ac9aaa82"><div class="ttname"><a href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">IPlugVST3::InformHostOfParameterDetailsChange</a></div><div class="ttdeci">void InformHostOfParameterDetailsChange() override</div><div class="ttdoc">Implemented by the API class, call this if you update parameter labels and hopefully the host should ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00317">IPlugVST3.cpp:317</a></div></div>
-<div class="ttc" id="aclass_i_plug_v_s_t3_html_a240d891b8258b019d6e9a2a313f0be1c"><div class="ttname"><a href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">IPlugVST3::SetLatency</a></div><div class="ttdeci">void SetLatency(int samples) override</div><div class="ttdoc">Call this if the latency of your plug-in changes after initialization (perhaps from OnReset() ) This ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00354">IPlugVST3.cpp:354</a></div></div>
+<div class="ttc" id="aclass_i_plug_v_s_t3_controller_base_html_afcc51e1d2ee3a9dd5e048f91fa490369"><div class="ttname"><a href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">IPlugVST3ControllerBase::UpdateParameterDetails</a></div><div class="ttdeci">void UpdateParameterDetails(IPlugAPIBase *pPlug, Steinberg::Vst::IComponentHandler *pHandler)</div><div class="ttdoc">Refreshes the VST3 parameter infos and values from the IParams and tells the host to re-read them.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3___controller_base_8h_source.html#l00352">IPlugVST3_ControllerBase.h:352</a></div></div>
+<div class="ttc" id="aclass_i_plug_v_s_t3_html_a0c735db735f4d8fcdcc3a6a6ac9aaa82"><div class="ttname"><a href="class_i_plug_v_s_t3.html#a0c735db735f4d8fcdcc3a6a6ac9aaa82">IPlugVST3::InformHostOfParameterDetailsChange</a></div><div class="ttdeci">void InformHostOfParameterDetailsChange() override</div><div class="ttdoc">Implemented by the API class.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00317">IPlugVST3.cpp:317</a></div></div>
+<div class="ttc" id="aclass_i_plug_v_s_t3_html_a240d891b8258b019d6e9a2a313f0be1c"><div class="ttname"><a href="class_i_plug_v_s_t3.html#a240d891b8258b019d6e9a2a313f0be1c">IPlugVST3::SetLatency</a></div><div class="ttdeci">void SetLatency(int samples) override</div><div class="ttdoc">Call this if the latency of your plug-in changes after initialization (perhaps from OnReset() ) This ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00353">IPlugVST3.cpp:353</a></div></div>
 <div class="ttc" id="aclass_i_plug_v_s_t3_html_a99191f0713bc5acc0724788ec4bb09ad"><div class="ttname"><a href="class_i_plug_v_s_t3.html#a99191f0713bc5acc0724788ec4bb09ad">IPlugVST3::BeginInformHostOfParamChange</a></div><div class="ttdeci">void BeginInformHostOfParamChange(int idx) override</div><div class="ttdoc">Implemented by the API class, called by the UI (or by a delegate) at the beginning of a parameter cha...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00299">IPlugVST3.cpp:299</a></div></div>
 <div class="ttc" id="aclass_i_plug_v_s_t3_html_aae1236a10b296ca1aa635dc5c0eade3a"><div class="ttname"><a href="class_i_plug_v_s_t3.html#aae1236a10b296ca1aa635dc5c0eade3a">IPlugVST3::InformHostOfParamChange</a></div><div class="ttdeci">void InformHostOfParamChange(int idx, double normalizedValue) override</div><div class="ttdoc">Implemented by the API class, called by the UI via SetParameterValue() with the value of a parameter ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00305">IPlugVST3.cpp:305</a></div></div>
 <div class="ttc" id="aclass_i_plug_v_s_t3_html_ae13117a73aaf80b3c714c75b4f4a6397"><div class="ttname"><a href="class_i_plug_v_s_t3.html#ae13117a73aaf80b3c714c75b4f4a6397">IPlugVST3::EndInformHostOfParamChange</a></div><div class="ttdeci">void EndInformHostOfParamChange(int idx) override</div><div class="ttdoc">Implemented by the API class, called by the UI (or by a delegate) at the end of a parameter change ge...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00311">IPlugVST3.cpp:311</a></div></div>
-<div class="ttc" id="aclass_i_plug_v_s_t3_html_ae6a021e620ded92accf5f9e73efa8dbf"><div class="ttname"><a href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">IPlugVST3::EditorResize</a></div><div class="ttdeci">bool EditorResize(int viewWidth, int viewHeight) override</div><div class="ttdoc">Implementations call into the APIs resize hooks returns a bool to indicate whether the DAW or plugin ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00323">IPlugVST3.cpp:323</a></div></div>
-<div class="ttc" id="aclass_i_plug_v_s_t3_html_af5a58d12b5da5a4a7328911144f0e7c1"><div class="ttname"><a href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">IPlugVST3::DirtyParametersFromUI</a></div><div class="ttdeci">void DirtyParametersFromUI() override</div><div class="ttdoc">In a distributed VST3 or WAM plugin, if you modify the parameters on the UI side (e....</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00338">IPlugVST3.cpp:338</a></div></div>
+<div class="ttc" id="aclass_i_plug_v_s_t3_html_ae6a021e620ded92accf5f9e73efa8dbf"><div class="ttname"><a href="class_i_plug_v_s_t3.html#ae6a021e620ded92accf5f9e73efa8dbf">IPlugVST3::EditorResize</a></div><div class="ttdeci">bool EditorResize(int viewWidth, int viewHeight) override</div><div class="ttdoc">Implementations call into the APIs resize hooks returns a bool to indicate whether the DAW or plugin ...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00322">IPlugVST3.cpp:322</a></div></div>
+<div class="ttc" id="aclass_i_plug_v_s_t3_html_af5a58d12b5da5a4a7328911144f0e7c1"><div class="ttname"><a href="class_i_plug_v_s_t3.html#af5a58d12b5da5a4a7328911144f0e7c1">IPlugVST3::DirtyParametersFromUI</a></div><div class="ttdeci">void DirtyParametersFromUI() override</div><div class="ttdoc">In a distributed VST3 or WAM plugin, if you modify the parameters on the UI side (e....</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3_8cpp_source.html#l00337">IPlugVST3.cpp:337</a></div></div>
 <div class="ttc" id="aclass_i_plug_v_s_t3_processor_base_html"><div class="ttname"><a href="class_i_plug_v_s_t3_processor_base.html">IPlugVST3ProcessorBase</a></div><div class="ttdoc">Shared VST3 processor code.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_v_s_t3___processor_base_8h_source.html#l00035">IPlugVST3_ProcessorBase.h:36</a></div></div>
 <div class="ttc" id="aclass_i_plugin_base_html_a41c4ed6296384b212698af666a8f5f89"><div class="ttname"><a href="class_i_plugin_base.html#a41c4ed6296384b212698af666a8f5f89">IPluginBase::HasUI</a></div><div class="ttdeci">bool HasUI() const</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_plugin_base_8h_source.html#l00099">IPlugPluginBase.h:99</a></div></div>
 </div><!-- fragment --></div><!-- contents -->

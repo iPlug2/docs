@@ -7,5 +7,6 @@ var searchData=
   ['blendweight_4',['BlendWeight',['../group___i_graphics_structs.html#gad3789b954df5c92ab742a855dc095c71',1,'IGraphicsStructs.h']]],
   ['bool_5',['Bool',['../class_i_param.html#aa9ed6c429ec406d6704dd52026f292b6',1,'IParam']]],
   ['bounds_6',['Bounds',['../class_i_r_e_c_t_list.html#a07ad9451d0545a045063ac0470a05fde',1,'IRECTList::Bounds()'],['../class_i_layer.html#a913cc5e66119beb3293d99bfb019b0f6',1,'ILayer::Bounds()']]],
-  ['bundleresourcepath_7',['BundleResourcePath',['../_i_plug_paths_8h.html#af14eac4a6241279b7096931f567f4af0',1,'IPlugPaths.h']]]
+  ['buildui_7',['BuildUI',['../class_i_plug_faust.html#a5b7a5008f85e0aca5ae41fb50a8b43c4',1,'IPlugFaust']]],
+  ['bundleresourcepath_8',['BundleResourcePath',['../_i_plug_paths_8h.html#af14eac4a6241279b7096931f567f4af0',1,'IPlugPaths.h']]]
 ];

@@ -1,0 +1,7 @@
+<map id="IGraphicsFaustUI::ButtonControl" name="IGraphicsFaustUI::ButtonControl">
+<area shape="rect" id="node1" title="A momentary button, for Faust&#39;s button()" alt="" coords="57,225,227,265"/>
+<area shape="rect" id="node2" href="$class_i_v_button_control.html" title="A vector button/momentary switch control." alt="" coords="85,152,199,177"/>
+<area shape="rect" id="node3" href="$class_i_button_control_base.html" title="A base class for buttons/momentary switches &#45; cannot be linked to parameters." alt="" coords="5,79,140,104"/>
+<area shape="rect" id="node4" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="39,5,106,31"/>
+<area shape="rect" id="node5" href="$class_i_vector_base.html" title="A base interface to be combined with IControl for vectorial controls &quot;IVControls&quot;,..." alt="" coords="164,79,259,104"/>
+</map>

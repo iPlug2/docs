@@ -1,0 +1,6 @@
+<map id="IPlugFaust" name="IPlugFaust">
+<area shape="rect" id="node1" title="IPlugFaust is the base class for hosting a Faust DSP inside an iPlug2 plug&#45;in." alt="" coords="26,79,111,104"/>
+<area shape="rect" id="node4" href="$class_faust_gen.html" title="FaustGen compiles Faust code at runtime using the libfaust interpreter backend, so that the DSP can b..." alt="" coords="29,152,108,177"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,5,44,31"/>
+<area shape="rect" id="node3" title=" " alt="" coords="68,5,160,31"/>
+</map>

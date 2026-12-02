@@ -1,0 +1,5 @@
+<map id="IGraphicsFaustUI::ValueDisplayControl" name="IGraphicsFaustUI::ValueDisplayControl">
+<area shape="rect" id="node1" title="Displays a bargraph&#39;s value as text, for [style:numerical]." alt="" coords="5,79,212,119"/>
+<area shape="rect" id="node2" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="23,5,90,31"/>
+<area shape="rect" id="node3" href="$class_i_vector_base.html" title="A base interface to be combined with IControl for vectorial controls &quot;IVControls&quot;,..." alt="" coords="115,5,209,31"/>
+</map>

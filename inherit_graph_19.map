@@ -1,3 +1,126 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$struct_i_blend.html" title="Used to manage composite/blend operations, independent of draw class/platform." alt="" coords="5,5,64,31"/>
+<area shape="rect" id="node1" href="$class_i_bitmap_base.html" title="A base interface to be combined with IControl for bitmap&#45;based controls &quot;IBControls&quot;,..." alt="" coords="259,783,356,808"/>
+<area shape="rect" id="node2" href="$class_i_b_button_control.html" title="A bitmap button/momentary switch control." alt="" coords="509,1288,623,1313"/>
+<area shape="rect" id="node3" href="$class_i_b_knob_control.html" title="A bitmap knob/dial control that draws a frame from a stacked bitmap." alt="" coords="513,647,619,672"/>
+<area shape="rect" id="node5" href="$class_i_b_slider_control.html" title="A bitmap slider/fader control." alt="" coords="511,203,621,228"/>
+<area shape="rect" id="node6" href="$class_i_b_switch_control.html" title="A bitmap switch control." alt="" coords="508,844,624,869"/>
+<area shape="rect" id="node7" href="$class_i_b_text_control.html" title="A control to display text using a monospace bitmap font." alt="" coords="515,795,617,820"/>
+<area shape="rect" id="node8" href="$class_i_bitmap_control.html" title="A basic control to draw a bitmap, or one frame of a stacked bitmap depending on the current value." alt="" coords="512,696,620,721"/>
+<area shape="rect" id="node4" href="$class_i_b_knob_rotater_control.html" title="A bitmap knob/dial control that rotates an image." alt="" coords="753,647,901,672"/>
+<area shape="rect" id="node9" href="$class_i_b_meter_control.html" title="A bitmap meter control, that can be used for VUMeters." alt="" coords="773,696,882,721"/>
+<area shape="rect" id="node10" href="$class_test_mask_control.html" title="Control to display the size of a region." alt="" coords="767,745,888,771"/>
+<area shape="rect" id="node11" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="53,1961,119,1987"/>
+<area shape="rect" id="node12" href="$class_g_f_x_label_control.html" title="Control to display the graphics backend." alt="" coords="246,2557,369,2583"/>
+<area shape="rect" id="node13" href="$class_i_bubble_control.html" title="A special control to draw contextual info as a slider etc is moved If used in the main IControl stack..." alt="" coords="254,2607,361,2632"/>
+<area shape="rect" id="node14" href="$class_i_button_control_base.html" title="A base class for buttons/momentary switches &#45; cannot be linked to parameters." alt="" coords="240,1161,375,1187"/>
+<area shape="rect" id="node18" href="$class_i_color_picker_control.html" title="A control for choosing a color." alt="" coords="240,2656,375,2681"/>
+<area shape="rect" id="node19" href="$class_i_container_base.html" title="IContainerBase allows a control to nest sub controls and it clips the drawing of those subcontrols In..." alt="" coords="252,2259,363,2284"/>
+<area shape="rect" id="node33" href="$class_i_corner_resizer_control.html" title="A control for resizing the plug&#45;in window by clicking and dragging in the bottom right&#45;hand corner Th..." alt="" coords="233,2757,381,2783"/>
+<area shape="rect" id="node34" href="$class_i_f_p_s_display_control.html" title="Performance display meter, based on code from NanoVG This is a special control that lives outside the..." alt="" coords="499,2456,633,2481"/>
+<area shape="rect" id="node35" href="$class_i_graphics_faust_u_i_1_1_value_display_control.html" title="Displays a bargraph&#39;s value as text, for [style:numerical]." alt="" coords="463,2506,669,2546"/>
+<area shape="rect" id="node36" href="$class_i_graphics_live_edit.html" title="A control to enable live modification of control layout in an IGraphics context in debug builds This ..." alt="" coords="245,2859,370,2884"/>
+<area shape="rect" id="node37" href="$class_i_knob_control_base.html" title="A base class for knob/dial controls, to handle mouse action and Sender." alt="" coords="244,523,371,548"/>
+<area shape="rect" id="node48" href="$class_i_l_e_d_control.html" title="Glowing LED control." alt="" coords="261,2960,353,2985"/>
+<area shape="rect" id="node49" href="$class_i_lambda_control.html" title="A control that can be specialised with a lambda function, for quick experiments without making a cust..." alt="" coords="250,3009,365,3035"/>
+<area shape="rect" id="node50" href="$class_i_platform_view_control.html" title="A control that let&#39;s you embed a HWND, UIView or NSView inside an IGraphics UI." alt="" coords="235,179,380,204"/>
+<area shape="rect" id="node51" href="$class_i_popup_menu_control.html" title="A base control for a pop&#45;up menu/drop&#45;down list that stays within the bounds of the IGraphics context..." alt="" coords="239,3059,375,3084"/>
+<area shape="rect" id="node52" href="$class_i_s_v_g_control.html" title="A basic control to draw an SVG image to the screen." alt="" coords="260,3108,355,3133"/>
+<area shape="rect" id="node53" href="$class_i_shader_control.html" title="This control allows you to draw to the UI via a shader written using the Skia shading language,..." alt="" coords="253,3157,361,3183"/>
+<area shape="rect" id="node54" href="$class_i_sk_lottie_control.html" title="A control that hosts a Lottie animation, via Skia&#39;s Skottie module https://skia.org/user/modules/skot..." alt="" coords="249,424,365,449"/>
+<area shape="rect" id="node55" href="$class_i_sk_paragraph_control.html" title="A control that demonstrates how to draw rich text using SkParagraph." alt="" coords="236,473,379,499"/>
+<area shape="rect" id="node56" href="$class_i_slider_control_base.html" title="A base class for slider/fader controls, to handle mouse action and Sender." alt="" coords="242,228,373,253"/>
+<area shape="rect" id="node60" href="$class_i_switch_control_base.html" title="A base class for switch controls." alt="" coords="239,1112,376,1137"/>
+<area shape="rect" id="node68" href="$class_i_text_control.html" title="A basic control to display some text." alt="" coords="261,1013,353,1039"/>
+<area shape="rect" id="node78" href="$class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics." alt="" coords="247,1063,368,1088"/>
+<area shape="rect" id="node79" href="$class_i_v_bar_graph_spectrum_analyzer_control.html" title="Vectorial bar graph spectrum analyzer control with segmented LEDs." alt="" coords="448,2570,684,2610"/>
+<area shape="rect" id="node80" href="$class_i_v_color_swatch_control.html" title="A control to show a color swatch of up to 9 colors." alt="" coords="491,2635,641,2660"/>
+<area shape="rect" id="node81" href="$class_i_v_display_control.html" title="A control to display a rolling graphics of historical values." alt="" coords="507,1633,625,1659"/>
+<area shape="rect" id="node82" href="$class_i_v_keyboard_control.html" title="Vectorial keyboard control." alt="" coords="242,1211,373,1236"/>
+<area shape="rect" id="node83" href="$class_i_v_plot_control.html" title="A vector plot to display functions and waveforms." alt="" coords="517,1683,615,1708"/>
+<area shape="rect" id="node84" href="$class_i_v_scope_control.html" title="Vectorial multi&#45;channel capable oscilloscope control." alt="" coords="478,1733,654,1773"/>
+<area shape="rect" id="node85" href="$class_i_v_spectrum_analyzer_control.html" title="Vectorial multi&#45;channel capable spectrum analyzer controlDerived from work by Alex Harker and Matthew..." alt="" coords="469,1797,663,1837"/>
+<area shape="rect" id="node86" href="$class_i_v_track_control_base.html" title="A base class for mult&#45;strip/track controls, such as multi&#45;sliders, meters Track refers to the channel..." alt="" coords="497,1861,635,1887"/>
+<area shape="rect" id="node97" href="$class_i_v_x_y_pad_control.html" title="A vector XY Pad slider control." alt="" coords="507,1960,625,1985"/>
+<area shape="rect" id="node98" href="$class_i_web_view_control.html" title="A control that allows the embedding of HTML UI inside an IGraphics context using a platform&#45;native we..." alt="" coords="246,3256,369,3281"/>
+<area shape="rect" id="node99" href="$class_test_animation_control.html" title="Control to test animation." alt="" coords="234,1464,381,1489"/>
+<area shape="rect" id="node100" href="$class_test_bezier_control.html" title="Control to test drawing bezier curves." alt="" coords="245,1565,370,1591"/>
+<area shape="rect" id="node101" href="$class_test_color_control.html" title="Control to colors." alt="" coords="248,1615,367,1640"/>
+<area shape="rect" id="node102" href="$class_test_cursor_control.html" title="Control to test changing the platform cursor." alt="" coords="244,1664,371,1689"/>
+<area shape="rect" id="node103" href="$class_test_custom_shader_control.html" title="Control to test IGraphicsNanoVG with Metal Shaders." alt="" coords="220,1713,395,1739"/>
+<area shape="rect" id="node104" href="$class_test_drag_and_drop_control.html" title="Control to test dropping single and multiple files." alt="" coords="224,1763,391,1788"/>
+<area shape="rect" id="node105" href="$class_test_draw_context_control.html" title="Control to test obtaining a drawing API (NanoVG, Skia, Canvas) context and using that API within an I..." alt="" coords="226,1812,389,1837"/>
+<area shape="rect" id="node106" href="$class_test_drop_shadow_control.html" title="Control to test layer drop shadows." alt="" coords="226,1861,389,1887"/>
+<area shape="rect" id="node107" href="$class_test_flex_box_control.html" title="Control to test IGraphicsFlexBox." alt="" coords="240,1911,375,1936"/>
+<area shape="rect" id="node108" href="$class_test_font_control.html" title="Control to test drawing fonts." alt="" coords="250,2012,365,2037"/>
+<area shape="rect" id="node109" href="$class_test_image_control.html" title="Control to test drawing bitmaps." alt="" coords="245,2111,370,2136"/>
+<area shape="rect" id="node110" href="$class_test_keyboard_control.html" title="Control to test keyboard input." alt="" coords="236,2160,379,2185"/>
+<area shape="rect" id="node111" href="$class_test_m_p_s_control.html" title="Control to test IGraphicsNanoVG with Metal Performance Shaders." alt="" coords="248,2209,367,2235"/>
+<area shape="rect" id="node112" href="$class_test_m_t_control.html" title="Control to test multi touch." alt="" coords="253,3207,361,3232"/>
+<area shape="rect" id="node113" href="$class_test_s_v_g_control.html" title="Control to test drawing SVGs." alt="" coords="249,2308,366,2333"/>
+<area shape="rect" id="node114" href="$class_test_shadow_gradient_control.html" title="Control to test drawing shadows with gradients." alt="" coords="215,2357,400,2383"/>
+<area shape="rect" id="node115" href="$class_test_size_control.html" title="Control to display the size of a region." alt="" coords="250,2407,365,2432"/>
+<area shape="rect" id="node116" href="$class_test_text_control.html" title="Control to test drawing text." alt="" coords="250,2456,365,2481"/>
+<area shape="rect" id="node15" href="$class_i_s_v_g_button_control.html" title="A vector button/momentary switch control which shows an SVG image." alt="" coords="499,1584,633,1609"/>
+<area shape="rect" id="node16" href="$class_i_v_button_control.html" title="A vector button/momentary switch control." alt="" coords="509,1911,623,1936"/>
+<area shape="rect" id="node17" href="$class_i_graphics_faust_u_i_1_1_button_control.html" title="A momentary button, for Faust&#39;s button()" alt="" coords="743,2018,912,2058"/>
+<area shape="rect" id="node20" href="$class_i_dir_browse_control_base.html" title="An abstract IControl base class that you can inherit from in order to make a control that pops up a m..." alt="" coords="487,2684,645,2709"/>
+<area shape="rect" id="node23" href="$class_i_graphics_faust_u_i_1_1_box_control.html" title=" " alt="" coords="469,2111,663,2136"/>
+<area shape="rect" id="node24" href="$class_i_panel_control.html" title="A basic control to fill a rectangle with a color or gradient." alt="" coords="516,2733,616,2759"/>
+<area shape="rect" id="node26" href="$class_i_v_baked_preset_manager_control.html" title="A &quot;meta control&quot; for a &quot;preset manager&quot; for &quot;baked in&quot; factory presets It adds several child buttons." alt="" coords="465,2209,667,2235"/>
+<area shape="rect" id="node27" href="$class_i_v_group_control.html" title="A control to draw a rectangle around a named IControl group." alt="" coords="511,2259,621,2284"/>
+<area shape="rect" id="node28" href="$class_i_v_menu_button_control.html" title="A vector button that pops up a menu." alt="" coords="493,2308,639,2333"/>
+<area shape="rect" id="node29" href="$class_i_v_number_box_control.html" title="A &quot;meta control&quot; for a number box with an Inc/Dec button It adds several child buttons if buttons = t..." alt="" coords="494,2357,638,2383"/>
+<area shape="rect" id="node30" href="$class_i_v_panel_control.html" title="A panel control which can be styled with emboss etc." alt="" coords="511,2061,621,2087"/>
+<area shape="rect" id="node31" href="$class_i_v_tab_page.html" title="A control used as the base class for a tabbed page of subcontrols." alt="" coords="523,2160,609,2185"/>
+<area shape="rect" id="node32" href="$class_i_v_tabbed_pages_control.html" title="A control to manage tabbed pages of sub controls Basic usage example:" alt="" coords="488,2407,644,2432"/>
+<area shape="rect" id="node21" href="$class_i_v_disk_preset_manager_control.html" title="A &quot;meta control&quot; for a &quot;preset manager&quot; for disk&#45;based preset files It adds several child buttons." alt="" coords="732,2359,923,2384"/>
+<area shape="rect" id="node22" href="$class_test_dir_browse_control.html" title="Control to test IDirBrowseControlBase." alt="" coords="753,2684,902,2709"/>
+<area shape="rect" id="node25" href="$class_i_about_box_control.html" title="A &quot;meta control&quot; which you can attach child controls to display an about box, or preferences panel Wh..." alt="" coords="766,2733,889,2759"/>
+<area shape="rect" id="node38" href="$class_i_s_v_g_knob_control.html" title="A vector knob/dial control which rotates an SVG image." alt="" coords="503,499,629,524"/>
+<area shape="rect" id="node39" href="$class_i_v_knob_control.html" title="A vector knob control drawn using graphics primitives." alt="" coords="513,745,619,771"/>
+<area shape="rect" id="node40" href="$class_test_arc_control.html" title="Control to test drawing arcs." alt="" coords="511,548,621,573"/>
+<area shape="rect" id="node41" href="$class_test_blend_control.html" title="Control to test blend methods." alt="" coords="505,597,627,623"/>
+<area shape="rect" id="node42" href="$class_test_gradient_control.html" title="Control to test drawing gradients with path based drawing backends." alt="" coords="497,104,635,129"/>
+<area shape="rect" id="node43" href="$class_test_layer_control.html" title="Control to test IGraphics layers." alt="" coords="505,153,627,179"/>
+<area shape="rect" id="node44" href="$class_test_multi_path_control.html" title="Control to test drawing paths in path&#45;based drawing backends." alt="" coords="494,301,638,327"/>
+<area shape="rect" id="node45" href="$class_test_poly_control.html" title="Control to test drawing polygons." alt="" coords="509,351,623,376"/>
+<area shape="rect" id="node46" href="$class_test_text_orientation_control.html" title="Control to test drawing text with orientation." alt="" coords="477,400,655,425"/>
+<area shape="rect" id="node47" href="$class_test_text_size_control.html" title="Control to test drawing text with varying size." alt="" coords="497,449,635,475"/>
+<area shape="rect" id="node57" href="$class_i_s_v_g_slider_control.html" title="A Slider control with and SVG for track and handle." alt="" coords="502,55,630,80"/>
+<area shape="rect" id="node58" href="$class_i_v_slider_control.html" title="A vector slider control." alt="" coords="511,252,621,277"/>
+<area shape="rect" id="node59" href="$class_i_wheel_control.html" title="Vectorial &quot;wheel&quot; control for pitchbender/modwheel." alt="" coords="515,5,617,31"/>
+<area shape="rect" id="node61" href="$class_i_s_v_g_switch_control.html" title="A vector switch control which shows one of multiple SVG states." alt="" coords="499,1387,633,1412"/>
+<area shape="rect" id="node62" href="$class_i_s_v_g_toggle_control.html" title="A vector toggle switch control which shows an SVG image." alt="" coords="499,1436,633,1461"/>
+<area shape="rect" id="node63" href="$class_i_v_switch_control.html" title="A vector switch control." alt="" coords="508,1485,624,1511"/>
+<area shape="rect" id="node66" href="$class_i_v_tab_switch_control.html" title="A vector &quot;tab&quot; multi switch control." alt="" coords="497,1535,635,1560"/>
+<area shape="rect" id="node64" href="$class_i_v_slide_switch_control.html" title="A switch with a slide animation when clicked." alt="" coords="755,1485,900,1511"/>
+<area shape="rect" id="node65" href="$class_i_v_toggle_control.html" title="A vector toggle control." alt="" coords="770,1436,885,1461"/>
+<area shape="rect" id="node67" href="$class_i_v_radio_button_control.html" title="A vector &quot;radio buttons&quot; switch control." alt="" coords="754,1535,901,1560"/>
+<area shape="rect" id="node69" href="$class_i_caption_control.html" title="A control to display the textual representation of a parameter." alt="" coords="511,1041,621,1067"/>
+<area shape="rect" id="node70" href="$class_i_editable_text_control.html" title="A basic control to display some editable text." alt="" coords="497,1091,635,1116"/>
+<area shape="rect" id="node71" href="$class_i_multi_line_text_control.html" title="A basic control to display some text that needs to span multiple lines." alt="" coords="493,1140,639,1165"/>
+<area shape="rect" id="node72" href="$class_i_r_t_text_control.html" title="A control to display some text in the UI, driven by values in the RT audio thread." alt="" coords="469,1189,663,1215"/>
+<area shape="rect" id="node73" href="$class_i_text_toggle_control.html" title="A control to toggle between two text strings on click." alt="" coords="501,1239,631,1264"/>
+<area shape="rect" id="node74" href="$class_i_u_r_l_control.html" title="A control to show a clickable URL, that changes color after clicking." alt="" coords="519,893,613,919"/>
+<area shape="rect" id="node75" href="$class_i_v_label_control.html" title="A vector label control that can display text with a shadow." alt="" coords="512,1337,620,1363"/>
+<area shape="rect" id="node76" href="$class_place_holder.html" title="A control to use as a placeholder during development." alt="" coords="519,943,613,968"/>
+<area shape="rect" id="node77" href="$class_test_gestures_control.html" title="Control to test multi gesture recognizers." alt="" coords="495,992,637,1017"/>
+<area shape="rect" id="node87" href="$class_i_v_meter_control.html" title=" " alt="" coords="738,1968,917,1993"/>
+<area shape="rect" id="node89" href="$class_i_v_meter_control.html" title=" " alt="" coords="758,1705,897,1731"/>
+<area shape="rect" id="node90" href="$class_i_v_multi_slider_control.html" title=" " alt="" coords="744,1755,911,1780"/>
+<area shape="rect" id="node91" href="$class_i_v_meter_control.html" title="Vectorial multi&#45;channel capable meter control, linear or log response." alt="" coords="738,1804,917,1829"/>
+<area shape="rect" id="node94" href="$class_i_v_multi_slider_control.html" title="A vectorial multi&#45;slider control." alt="" coords="759,1854,896,1894"/>
+<area shape="rect" id="node96" href="$class_i_v_range_slider_control.html" title="A vector range slider control, with two handles." alt="" coords="754,1919,901,1944"/>
+<area shape="rect" id="node88" href="$class_i_v_peak_avg_meter_control.html" title=" " alt="" coords="971,1968,1161,1993"/>
+<area shape="rect" id="node92" href="$class_i_v_peak_avg_meter_control.html" title="Vectorial multi&#45;channel capable meter control, with log response, held&#45;peaks and filled&#45;average/rms R..." alt="" coords="985,1794,1147,1834"/>
+<area shape="rect" id="node93" href="$class_i_v_l_e_d_meter_control.html" title="Vectorial multi&#45;channel capable meter control with segmented LEDs, log response." alt="" coords="1209,1794,1352,1834"/>
+<area shape="rect" id="node95" href="$class_i_v_multi_toggle_control.html" title="A vectorial multi&#45;toggle control, could be used for a trigger in a step sequencer or tarnce gate." alt="" coords="995,1858,1137,1898"/>
+<area shape="rect" id="node117" href="$class_i_editor_delegate.html" title="This pure virtual interface delegates communication in both directions between a UI editor and someth..." alt="" coords="31,3355,141,3380"/>
+<area shape="rect" id="node118" href="$class_cocoa_editor_delegate.html" title="An editor delegate base class that uses Apple frameworks for the UI, either in Objective C,..." alt="" coords="236,3355,379,3380"/>
+<area shape="rect" id="node119" href="$class_i_g_editor_delegate.html" title="An editor delegate base class that uses IGraphics for the UI." alt="" coords="247,3404,367,3429"/>
+<area shape="rect" id="node120" href="$class_web_view_editor_delegate.html" title="An editor delegate base class that uses a platform native webview for the UI." alt="" coords="227,3305,388,3331"/>
+<area shape="rect" id="node121" href="$class_i_multi_touch_control_base.html" title="A base class for controls that can do do multitouch." alt="" coords="5,3207,167,3232"/>
+<area shape="rect" id="node122" href="$class_i_platform_view.html" title="IPlatformView is a base interface for hosting a platform view inside an IPlug plug&#45;in&#39;s UI." alt="" coords="34,179,138,204"/>
+<area shape="rect" id="node123" href="$class_i_vector_base.html" title="A base interface to be combined with IControl for vectorial controls &quot;IVControls&quot;,..." alt="" coords="260,2061,355,2087"/>
+<area shape="rect" id="node124" href="$class_i_web_view.html" title="IWebView is a base interface for hosting a platform web view inside an IPlug plug&#45;in&#39;s UI." alt="" coords="45,3281,127,3307"/>
 </map>

@@ -10,9 +10,10 @@ var searchData=
   ['hfontholder_7',['HFontHolder',['../struct_h_font_holder.html',1,'']]],
   ['hide_8',['Hide',['../class_i_v_tabbed_pages_control.html#a9a8d28bc1ecc56cb6eee7bf6a20ba450',1,'IVTabbedPagesControl::Hide()'],['../class_i_container_base.html#a3dde8e81abcd125dc76b10530ebd76ba',1,'IContainerBase::Hide()'],['../class_i_control.html#a52b7e2382bd2b106f429bf4c48e73d8b',1,'IControl::Hide()'],['../class_i_web_view_control.html#a53fded006767cdd8790f142cc27d2008',1,'IWebViewControl::Hide()'],['../class_i_platform_view_control.html#aba70faf9111411b1233ee8755e260edb',1,'IPlatformViewControl::Hide()']]],
   ['hidecontrol_9',['HideControl',['../class_i_graphics.html#a7d3c658447977fc1d8587ce1a69c29c8',1,'IGraphics']]],
-  ['hidemousecursor_10',['HideMouseCursor',['../class_i_graphics.html#abc474503de42d4dfd9827b7c532fb6cb',1,'IGraphics']]],
-  ['hideplatformview_11',['HidePlatformView',['../class_i_graphics.html#a38967afc3d38cfde223b9c57a4bb8a05',1,'IGraphics']]],
-  ['hostpath_12',['HostPath',['../_i_plug_paths_8h.html#a795b9d00189ed09568cbd90acf1c0f88',1,'IPlugPaths.h']]],
-  ['hostspecificinit_13',['HostSpecificInit',['../class_i_plug_a_p_i_base.html#ac0d44a1980c7fac83687468fc5a0c02d',1,'IPlugAPIBase::HostSpecificInit()'],['../class_i_plug_v_s_t2.html#a9e8dfdc3c57562d83fe52b985e8d2b10',1,'IPlugVST2::HostSpecificInit()']]],
-  ['hpad_14',['HPad',['../struct_i_r_e_c_t.html#ab1ca899231ba450dc90d735348c9ca5c',1,'IRECT']]]
+  ['hidelabel_10',['HideLabel',['../class_i_graphics_faust_u_i_1_1_box_control.html#aac09b44e7165c8512542a973bad70f27',1,'IGraphicsFaustUI::BoxControl']]],
+  ['hidemousecursor_11',['HideMouseCursor',['../class_i_graphics.html#abc474503de42d4dfd9827b7c532fb6cb',1,'IGraphics']]],
+  ['hideplatformview_12',['HidePlatformView',['../class_i_graphics.html#a38967afc3d38cfde223b9c57a4bb8a05',1,'IGraphics']]],
+  ['hostpath_13',['HostPath',['../_i_plug_paths_8h.html#a795b9d00189ed09568cbd90acf1c0f88',1,'IPlugPaths.h']]],
+  ['hostspecificinit_14',['HostSpecificInit',['../class_i_plug_a_p_i_base.html#ac0d44a1980c7fac83687468fc5a0c02d',1,'IPlugAPIBase::HostSpecificInit()'],['../class_i_plug_v_s_t2.html#a9e8dfdc3c57562d83fe52b985e8d2b10',1,'IPlugVST2::HostSpecificInit()']]],
+  ['hpad_15',['HPad',['../struct_i_r_e_c_t.html#ab1ca899231ba450dc90d735348c9ca5c',1,'IRECT']]]
 ];

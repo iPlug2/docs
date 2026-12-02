@@ -165,6 +165,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:acd5596a08259cf4789f737dca0a04a74"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller.html#acd5596a08259cf4789f737dca0a04a74">InformHostOfPresetChange</a> () override</td></tr>
 <tr class="memdesc:acd5596a08259cf4789f737dca0a04a74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, called by the UI (etc) when the plug-in initiates a program/preset change (not applicable to all APIs)  <a href="class_i_plug_v_s_t3_controller.html#acd5596a08259cf4789f737dca0a04a74">More...</a><br /></td></tr>
 <tr class="separator:acd5596a08259cf4789f737dca0a04a74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefe98112eb95d01e98f35cb1b48941fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller.html#aefe98112eb95d01e98f35cb1b48941fc">InformHostOfParameterDetailsChange</a> () override</td></tr>
+<tr class="memdesc:aefe98112eb95d01e98f35cb1b48941fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class.  <a href="class_i_plug_v_s_t3_controller.html#aefe98112eb95d01e98f35cb1b48941fc">More...</a><br /></td></tr>
+<tr class="separator:aefe98112eb95d01e98f35cb1b48941fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af82254093dc71a54bf3f4e738bacf0bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller.html#af82254093dc71a54bf3f4e738bacf0bd">EditorResize</a> (int viewWidth, int viewHeight) override</td></tr>
 <tr class="memdesc:af82254093dc71a54bf3f4e738bacf0bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementations call into the APIs resize hooks returns a bool to indicate whether the DAW or plugin class has resized the host window.  <a href="class_i_plug_v_s_t3_controller.html#af82254093dc71a54bf3f4e738bacf0bd">More...</a><br /></td></tr>
 <tr class="separator:af82254093dc71a54bf3f4e738bacf0bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -338,7 +341,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a99c7e1b9558c95d5604f1f8db192a5da inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the parameter group name as a particular index.  <a href="class_i_plugin_base.html#a99c7e1b9558c95d5604f1f8db192a5da">More...</a><br /></td></tr>
 <tr class="separator:a99c7e1b9558c95d5604f1f8db192a5da inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">InformHostOfParameterDetailsChange</a> ()</td></tr>
-<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class, call this if you update parameter labels and hopefully the host should update it's displays (not applicable to all APIs)  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
+<tr class="memdesc:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by the API class.  <a href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">More...</a><br /></td></tr>
 <tr class="separator:a5f4c63ae52fb7563fb79905c8c735966 inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6152bb9fadfa77519e5737803773ff91 inherit pub_methods_class_i_plugin_base"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plugin_base.html#a6152bb9fadfa77519e5737803773ff91">DoesStateChunks</a> () const</td></tr>
 <tr class="separator:a6152bb9fadfa77519e5737803773ff91 inherit pub_methods_class_i_plugin_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -529,6 +532,9 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a99df6f1a05e5f05d00020a29018dce7c inherit pub_attribs_class_i_plug_v_s_t3_controller_base"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller_base.html#a99df6f1a05e5f05d00020a29018dce7c">mChannelColor</a> = 0</td></tr>
 <tr class="separator:a99df6f1a05e5f05d00020a29018dce7c inherit pub_attribs_class_i_plug_v_s_t3_controller_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_i_plug_v_s_t3_controller_base"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_i_plug_v_s_t3_controller_base')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_i_plug_v_s_t3_controller_base.html">IPlugVST3ControllerBase</a></td></tr>
+<tr class="memitem:afcc51e1d2ee3a9dd5e048f91fa490369 inherit pro_methods_class_i_plug_v_s_t3_controller_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">UpdateParameterDetails</a> (<a class="el" href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a> *pPlug, Steinberg::Vst::IComponentHandler *pHandler)</td></tr>
+<tr class="memdesc:afcc51e1d2ee3a9dd5e048f91fa490369 inherit pro_methods_class_i_plug_v_s_t3_controller_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refreshes the VST3 parameter infos and values from the IParams and tells the host to re-read them.  <a href="class_i_plug_v_s_t3_controller_base.html#afcc51e1d2ee3a9dd5e048f91fa490369">More...</a><br /></td></tr>
+<tr class="separator:afcc51e1d2ee3a9dd5e048f91fa490369 inherit pro_methods_class_i_plug_v_s_t3_controller_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aeb1b4baeec311b25e0714e8214c7b4b6 inherit pro_methods_class_i_plug_v_s_t3_controller_base"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_v_s_t3_controller_base.html#aeb1b4baeec311b25e0714e8214c7b4b6">SetVST3ParamNormalized</a> (Steinberg::Vst::ParamID tag, Steinberg::Vst::ParamValue value)</td></tr>
 <tr class="separator:aeb1b4baeec311b25e0714e8214c7b4b6 inherit pro_methods_class_i_plug_v_s_t3_controller_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -817,7 +823,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00126">126</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00127">127</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
 
 </div>
 </div>
@@ -1233,7 +1239,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00127">127</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00128">128</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
 
 </div>
 </div>
@@ -1283,6 +1289,40 @@ Additional Inherited Members</h2></td></tr>
 <p>Reimplemented from <a class="el" href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a>.</p>
 
 <p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00114">114</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
+
+</div>
+</div>
+<a id="aefe98112eb95d01e98f35cb1b48941fc" name="aefe98112eb95d01e98f35cb1b48941fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefe98112eb95d01e98f35cb1b48941fc">&#9670;&#160;</a></span>InformHostOfParameterDetailsChange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugVST3Controller::InformHostOfParameterDetailsChange </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implemented by the API class. </p>
+<p >Call this on the main thread after re-initializing parameters (names, groups, units, ranges, defaults or display texts), so that the host re-reads them. Supported by VST3, CLAP (ranges/defaults/flags are rescanned after the host restarts the plug-in), AUv2 and VST2 (display update only). Not supported by AAX and AUv3. The number of parameters can't change. In VST3 the host is also told to re-read the parameter values, since re-initializing a parameter can change its normalized value. </p>
+
+<p>Reimplemented from <a class="el" href="class_i_plugin_base.html#a5f4c63ae52fb7563fb79905c8c735966">IPluginBase</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html#l00117">117</a> of file <a class="el" href="_i_plug_v_s_t3___controller_8h_source.html">IPlugVST3_Controller.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_plug_v_s_t3___controller_base_8h_source.html#l00352">IPlugVST3ControllerBase::UpdateParameterDetails()</a>.</p>
 
 </div>
 </div>

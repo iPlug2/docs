@@ -17,7 +17,7 @@ var searchData=
   ['notifydeviceschanged_14',['NotifyDevicesChanged',['../class_i_plug_a_p_p_host.html#a6c46db977b0773a0d71e3ceec7caf017',1,'IPlugAPPHost']]],
   ['noutchansconnected_15',['NOutChansConnected',['../class_i_plug_processor.html#a3a81ec2ca88a2df6b8237560748a86f8',1,'IPlugProcessor']]],
   ['nparamgroups_16',['NParamGroups',['../class_i_plugin_base.html#af3ac628a82155f8fc396a663ea4c8336',1,'IPluginBase']]],
-  ['nparams_17',['NParams',['../class_i_editor_delegate.html#a093f1d5c684bfe5e1a43081adb360933',1,'IEditorDelegate']]],
+  ['nparams_17',['NParams',['../class_i_plug_faust.html#a05a719df95457b18bf9c5688b3dafc9c',1,'IPlugFaust::NParams()'],['../class_i_editor_delegate.html#a093f1d5c684bfe5e1a43081adb360933',1,'IEditorDelegate::NParams()']]],
   ['npresets_18',['NPresets',['../class_i_plugin_base.html#aed12d103d1c786391d515b1da093113e',1,'IPluginBase']]],
   ['nstops_19',['NStops',['../struct_i_pattern.html#a2b61c9e1945ad938a6bc566a68d96348',1,'IPattern']]],
   ['nvals_20',['NVals',['../class_i_control.html#aeaddaffd7a530a015b6992fb9aef13db',1,'IControl']]]
