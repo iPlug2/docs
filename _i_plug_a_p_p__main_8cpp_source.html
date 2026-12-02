@@ -625,98 +625,140 @@ $(function() {
 <div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span><span class="keywordtype">bool</span> gStandaloneCloseRequested = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span> </div>
 <div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span><span class="keyword">static</span> <span class="keywordtype">bool</span> gNoIO = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span> </div>
-<div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span><span class="keywordtype">int</span> main(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>** argv)</div>
-<div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span>{</div>
-<div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span>  SWELL_initargs(&amp;argc, &amp;argv);</div>
-<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>  <span class="comment">// Let SWELL forward events to GTK dialogs while retaining its own GDK event handler.</span></div>
-<div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>  SWELL_ExtendedAPI(<span class="stringliteral">&quot;LOAD_GTK&quot;</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>  SWELL_Internal_PostMessage_Init();</div>
-<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>  SWELL_ExtendedAPI(<span class="stringliteral">&quot;APPNAME&quot;</span>, (<span class="keywordtype">void</span>*) BUNDLE_NAME);</div>
-<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span> </div>
-<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>  <span class="comment">// Parse command line arguments</span></div>
-<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; argc; i++)</div>
-<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>  {</div>
-<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span>    <span class="keywordflow">if</span> (strcmp(argv[i], <span class="stringliteral">&quot;--no-io&quot;</span>) == 0)</div>
-<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>      gNoIO = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>  }</div>
-<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span> </div>
-<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>* pAppHost = IPlugAPPHost::Create();</div>
+<div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span><span class="keyword">static</span> WDL_String gScreenshotPath;</div>
+<div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span> </div>
+<div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span><span class="preprocessor">#if !defined _DEBUG || defined NO_IGRAPHICS</span></div>
+<div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span><span class="comment">// Removes the debug menu items, which only work in debug builds with IGraphics,</span></div>
+<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span><span class="comment">// along with any submenu that leaves empty (Save Screenshot remains)</span></div>
+<div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span><span class="keyword">static</span> <span class="keywordtype">void</span> RemoveDebugMenuItems(HMENU menu)</div>
+<div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>{</div>
+<div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = GetMenuItemCount(menu) - 1; i &gt;= 0; i--)</div>
+<div class="line"><a id="l00549" name="l00549"></a><span class="lineno">  549</span>  {</div>
+<div class="line"><a id="l00550" name="l00550"></a><span class="lineno">  550</span>    HMENU sm = GetSubMenu(menu, i);</div>
+<div class="line"><a id="l00551" name="l00551"></a><span class="lineno">  551</span>    <span class="keywordflow">if</span> (!sm)</div>
+<div class="line"><a id="l00552" name="l00552"></a><span class="lineno">  552</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00553" name="l00553"></a><span class="lineno">  553</span> </div>
+<div class="line"><a id="l00554" name="l00554"></a><span class="lineno">  554</span>    DeleteMenu(sm, ID_LIVE_EDIT, MF_BYCOMMAND);</div>
+<div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>    DeleteMenu(sm, ID_SHOW_BOUNDS, MF_BYCOMMAND);</div>
+<div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span>    DeleteMenu(sm, ID_SHOW_DRAWN, MF_BYCOMMAND);</div>
+<div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>    DeleteMenu(sm, ID_SHOW_FPS, MF_BYCOMMAND);</div>
 <div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span> </div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>  <span class="keywordflow">if</span> (gNoIO)</div>
-<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">SetNoIO</a>(<span class="keyword">true</span>);</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span> </div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>  <span class="keywordflow">if</span> (!pAppHost-&gt;Init())</div>
-<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>  {</div>
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>    fprintf(stderr, <span class="stringliteral">&quot;Standalone initialization failed; audio and editor startup cancelled\n&quot;</span>);</div>
-<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>    <span class="keywordflow">return</span> 1;</div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>  }</div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>  <span class="keywordflow">if</span> (!pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">TryToChangeAudio</a>())</div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>    fprintf(stderr, <span class="stringliteral">&quot;Audio startup failed; check the standalone audio settings\n&quot;</span>);</div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span> </div>
-<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>  HMENU menu = LoadMenu(NULL, MAKEINTRESOURCE(IDR_MENU1));</div>
-<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>  <span class="keywordflow">if</span> (!CreateDialog(gHINSTANCE, MAKEINTRESOURCE(IDD_DIALOG_MAIN), NULL, IPlugAPPHost::MainDlgProc))</div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>  {</div>
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>    fprintf(stderr, <span class="stringliteral">&quot;Could not create the standalone window\n&quot;</span>);</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
-<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>  }</div>
-<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span> </div>
-<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>  <span class="keywordflow">if</span> (menu)</div>
-<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>  {</div>
-<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>    SetMenu(gHWND, menu);</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>  }</div>
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>  <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>    fprintf(stderr, <span class="stringliteral">&quot;Standalone menu could not be loaded; opening the editor without it\n&quot;</span>);</div>
-<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span> </div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>  <span class="comment">// Let the event loop process the optional menu resize before opening the editor.</span></div>
-<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>  <span class="keywordflow">if</span> (!PostMessage(gHWND, WM_USER_OPENWINDOW, 0, 0))</div>
-<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>  {</div>
-<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>    fprintf(stderr, <span class="stringliteral">&quot;Could not schedule standalone editor startup\n&quot;</span>);</div>
-<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>    DestroyWindow(gHWND);</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
-<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>  }</div>
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>    <span class="comment">// remove any leading and trailing separators</span></div>
+<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    <span class="keywordflow">while</span> (GetMenuItemCount(sm) &gt; 0 &amp;&amp; GetMenuItemID(sm, 0) == 0 &amp;&amp; !GetSubMenu(sm, 0))</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>      DeleteMenu(sm, 0, MF_BYPOSITION);</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span> </div>
+<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>    <span class="keywordtype">int</span> a = GetMenuItemCount(sm);</div>
+<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>    <span class="keywordflow">while</span> (a &gt; 0 &amp;&amp; GetMenuItemID(sm, a-1) == 0 &amp;&amp; !GetSubMenu(sm, a-1))</div>
+<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>      DeleteMenu(sm, --a, MF_BYPOSITION);</div>
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span> </div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>    <span class="keywordflow">if</span> (GetMenuItemCount(sm) == 0)</div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>      DeleteMenu(menu, i, MF_BYPOSITION);</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>  }</div>
+<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>}</div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span> </div>
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span><span class="keywordtype">int</span> main(<span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>** argv)</div>
+<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>{</div>
+<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>  SWELL_initargs(&amp;argc, &amp;argv);</div>
+<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>  <span class="comment">// Let SWELL forward events to GTK dialogs while retaining its own GDK event handler.</span></div>
+<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>  SWELL_ExtendedAPI(<span class="stringliteral">&quot;LOAD_GTK&quot;</span>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>  SWELL_Internal_PostMessage_Init();</div>
+<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>  SWELL_ExtendedAPI(<span class="stringliteral">&quot;APPNAME&quot;</span>, (<span class="keywordtype">void</span>*) BUNDLE_NAME);</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span> </div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>  <span class="comment">// Parse command line arguments</span></div>
+<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt; argc; i++)</div>
+<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>  {</div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>    <span class="keywordflow">if</span> (strcmp(argv[i], <span class="stringliteral">&quot;--screenshot&quot;</span>) == 0 &amp;&amp; i + 1 &lt; argc)</div>
+<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>      gScreenshotPath.Set(argv[++i]);</div>
+<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (strcmp(argv[i], <span class="stringliteral">&quot;--no-io&quot;</span>) == 0)</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>      gNoIO = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>  }</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span> </div>
+<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>  <a class="code hl_class" href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a>* pAppHost = IPlugAPPHost::Create();</div>
 <div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span> </div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>  <span class="keywordflow">while</span> (gHWND)</div>
+<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>  <span class="keywordflow">if</span> (gScreenshotPath.GetLength() &gt; 0)</div>
 <div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>  {</div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>    SWELL_RunMessageLoop();</div>
-<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>    <span class="keywordflow">if</span> (gStandaloneCloseRequested &amp;&amp; gHWND)</div>
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>    {</div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>      gStandaloneCloseRequested = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>      DestroyWindow(gHWND);</div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>    }</div>
-<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>    Sleep(10);</div>
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>  }</div>
-<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span> </div>
-<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>  <span class="keywordflow">if</span> (gHWND)</div>
-<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>    DestroyWindow(gHWND);</div>
-<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span> </div>
-<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>  <span class="keywordflow">return</span> gStandaloneExitStatus;</div>
-<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>}</div>
-<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span> </div>
-<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>INT_PTR SWELLAppMain(<span class="keywordtype">int</span> msg, INT_PTR parm1, INT_PTR parm2)</div>
-<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>{</div>
-<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>  <span class="keywordflow">return</span> 0;</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>}</div>
-<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span> </div>
-<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span><span class="preprocessor">#define CBS_HASSTRINGS 0</span></div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span><span class="preprocessor">#define SWELL_DLG_SCALE_AUTOGEN 1</span></div>
-<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span><span class="preprocessor">#define SET_IDD_DIALOG_PREF_SCALE 1.5</span></div>
-<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span><span class="preprocessor">#if PLUG_HOST_RESIZE</span></div>
-<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span><span class="preprocessor">#define SWELL_DLG_FLAGS_AUTOGEN SWELL_DLG_WS_FLIPPED|SWELL_DLG_WS_RESIZABLE</span></div>
-<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span><span class="preprocessor">#include &quot;swell-dlggen.h&quot;</span></div>
-<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span><span class="preprocessor">#ifndef SWELL_DLG_WS_DEFAULT_SCALING</span></div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span><span class="preprocessor">#define SWELL_DLG_WS_DEFAULT_SCALING 0</span></div>
-<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span><span class="preprocessor">#include &quot;resources/main.rc_mac_dlg&quot;</span></div>
-<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span><span class="preprocessor">#include &quot;swell-menugen.h&quot;</span></div>
-<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span><span class="preprocessor">#include &quot;resources/main.rc_mac_menu&quot;</span></div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>    pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">SetScreenshotPath</a>(gScreenshotPath.Get());</div>
+<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>    pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">SetNoIO</a>(<span class="keyword">true</span>); <span class="comment">// Implicit --no-io for screenshot mode</span></div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>  }</div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>  <span class="keywordflow">else</span> <span class="keywordflow">if</span> (gNoIO)</div>
+<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>    pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">SetNoIO</a>(<span class="keyword">true</span>);</div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span> </div>
+<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>  <span class="keywordflow">if</span> (!pAppHost-&gt;Init())</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>  {</div>
+<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>    fprintf(stderr, <span class="stringliteral">&quot;Standalone initialization failed; audio and editor startup cancelled\n&quot;</span>);</div>
+<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>  }</div>
+<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>  <span class="keywordflow">if</span> (!pAppHost-&gt;<a class="code hl_function" href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">TryToChangeAudio</a>())</div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>    fprintf(stderr, <span class="stringliteral">&quot;Audio startup failed; check the standalone audio settings\n&quot;</span>);</div>
+<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span> </div>
+<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>  HMENU menu = LoadMenu(NULL, MAKEINTRESOURCE(IDR_MENU1));</div>
+<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span><span class="preprocessor">#if !defined _DEBUG || defined NO_IGRAPHICS</span></div>
+<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>  <span class="keywordflow">if</span> (menu)</div>
+<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>    RemoveDebugMenuItems(menu);</div>
+<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>  <span class="keywordflow">if</span> (!CreateDialog(gHINSTANCE, MAKEINTRESOURCE(IDD_DIALOG_MAIN), NULL, IPlugAPPHost::MainDlgProc))</div>
+<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>  {</div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>    fprintf(stderr, <span class="stringliteral">&quot;Could not create the standalone window\n&quot;</span>);</div>
+<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
+<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>  }</div>
+<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span> </div>
+<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>  <span class="keywordflow">if</span> (menu)</div>
+<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>  {</div>
+<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>    SetMenu(gHWND, menu);</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>  }</div>
+<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>  <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>    fprintf(stderr, <span class="stringliteral">&quot;Standalone menu could not be loaded; opening the editor without it\n&quot;</span>);</div>
+<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span> </div>
+<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>  <span class="comment">// Let the event loop process the optional menu resize before opening the editor.</span></div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>  <span class="keywordflow">if</span> (!PostMessage(gHWND, WM_USER_OPENWINDOW, 0, 0))</div>
+<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>  {</div>
+<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span>    fprintf(stderr, <span class="stringliteral">&quot;Could not schedule standalone editor startup\n&quot;</span>);</div>
+<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>    DestroyWindow(gHWND);</div>
+<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span>    <span class="keywordflow">return</span> EXIT_FAILURE;</div>
+<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>  }</div>
+<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span> </div>
+<div class="line"><a id="l00634" name="l00634"></a><span class="lineno">  634</span>  <span class="keywordflow">while</span> (gHWND)</div>
+<div class="line"><a id="l00635" name="l00635"></a><span class="lineno">  635</span>  {</div>
+<div class="line"><a id="l00636" name="l00636"></a><span class="lineno">  636</span>    SWELL_RunMessageLoop();</div>
+<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span>    <span class="keywordflow">if</span> (gStandaloneCloseRequested &amp;&amp; gHWND)</div>
+<div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>    {</div>
+<div class="line"><a id="l00639" name="l00639"></a><span class="lineno">  639</span>      gStandaloneCloseRequested = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>      DestroyWindow(gHWND);</div>
+<div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>    }</div>
+<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span>    Sleep(10);</div>
+<div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>  }</div>
+<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span> </div>
+<div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>  <span class="keywordflow">if</span> (gHWND)</div>
+<div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>    DestroyWindow(gHWND);</div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span> </div>
+<div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span>  <span class="keywordflow">return</span> gStandaloneExitStatus;</div>
+<div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>}</div>
+<div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span> </div>
+<div class="line"><a id="l00651" name="l00651"></a><span class="lineno">  651</span>INT_PTR SWELLAppMain(<span class="keywordtype">int</span> msg, INT_PTR parm1, INT_PTR parm2)</div>
+<div class="line"><a id="l00652" name="l00652"></a><span class="lineno">  652</span>{</div>
+<div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>  <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>}</div>
+<div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span> </div>
+<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span><span class="preprocessor">#define CBS_HASSTRINGS 0</span></div>
+<div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span><span class="preprocessor">#define SWELL_DLG_SCALE_AUTOGEN 1</span></div>
+<div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span><span class="preprocessor">#define SET_IDD_DIALOG_PREF_SCALE 1.5</span></div>
+<div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span><span class="preprocessor">#if PLUG_HOST_RESIZE</span></div>
+<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span><span class="preprocessor">#define SWELL_DLG_FLAGS_AUTOGEN SWELL_DLG_WS_FLIPPED|SWELL_DLG_WS_RESIZABLE</span></div>
+<div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span><span class="preprocessor">#include &quot;swell-dlggen.h&quot;</span></div>
+<div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span><span class="preprocessor">#ifndef SWELL_DLG_WS_DEFAULT_SCALING</span></div>
+<div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span><span class="preprocessor">#define SWELL_DLG_WS_DEFAULT_SCALING 0</span></div>
+<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00666" name="l00666"></a><span class="lineno">  666</span><span class="preprocessor">#include &quot;resources/main.rc_mac_dlg&quot;</span></div>
+<div class="line"><a id="l00667" name="l00667"></a><span class="lineno">  667</span><span class="preprocessor">#include &quot;swell-menugen.h&quot;</span></div>
+<div class="line"><a id="l00668" name="l00668"></a><span class="lineno">  668</span><span class="preprocessor">#include &quot;resources/main.rc_mac_menu&quot;</span></div>
+<div class="line"><a id="l00669" name="l00669"></a><span class="lineno">  669</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="a_i_plug_paths_8h_html"><div class="ttname"><a href="_i_plug_paths_8h.html">IPlugPaths.h</a></div><div class="ttdoc">Common paths useful for plug-ins.</div></div>
 <div class="ttc" id="a_i_plug_platform_8h_html"><div class="ttname"><a href="_i_plug_platform_8h.html">IPlugPlatform.h</a></div><div class="ttdoc">Include to get consistently named preprocessor macros for different platforms and logging functionali...</div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_host_html"><div class="ttname"><a href="class_i_plug_a_p_p_host.html">IPlugAPPHost</a></div><div class="ttdoc">A class that hosts an IPlug as a standalone app and provides Audio/Midi I/O.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00092">IPlugAPP_host.h:93</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_host_html_a20fb9894a8ec85babe919d793dd97528"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a20fb9894a8ec85babe919d793dd97528">IPlugAPPHost::SetScreenshotPath</a></div><div class="ttdeci">void SetScreenshotPath(const char *path)</div><div class="ttdoc">Set screenshot path for CLI screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00153">IPlugAPP_host.h:153</a></div></div>
-<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a52d9e804fd232bf0487aa5dbeab744b3"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">IPlugAPPHost::TryToChangeAudio</a></div><div class="ttdeci">bool TryToChangeAudio(bool interactive=true)</div><div class="ttdoc">Starts audio with the devices in mState.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00660">IPlugAPP_host.cpp:660</a></div></div>
+<div class="ttc" id="aclass_i_plug_a_p_p_host_html_a52d9e804fd232bf0487aa5dbeab744b3"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a52d9e804fd232bf0487aa5dbeab744b3">IPlugAPPHost::TryToChangeAudio</a></div><div class="ttdeci">bool TryToChangeAudio(bool interactive=true)</div><div class="ttdoc">Starts audio with the devices in mState.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8cpp_source.html#l00706">IPlugAPP_host.cpp:706</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_host_html_a7bc6130d416dfa335145ab743029127f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#a7bc6130d416dfa335145ab743029127f">IPlugAPPHost::SetNoIO</a></div><div class="ttdeci">void SetNoIO(bool noIO)</div><div class="ttdoc">Set no-I/O mode (disables audio and MIDI initialization)</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00165">IPlugAPP_host.h:165</a></div></div>
 <div class="ttc" id="aclass_i_plug_a_p_p_host_html_af3e01a486f2a380926e8e351ecf3f31f"><div class="ttname"><a href="class_i_plug_a_p_p_host.html#af3e01a486f2a380926e8e351ecf3f31f">IPlugAPPHost::IsScreenshotMode</a></div><div class="ttdeci">bool IsScreenshotMode() const</div><div class="ttdoc">Check if in screenshot mode.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_p__host_8h_source.html#l00161">IPlugAPP_host.h:161</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
