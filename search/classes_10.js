@@ -24,12 +24,13 @@ var searchData=
   ['testmtcontrol_21',['TestMTControl',['../class_test_m_t_control.html',1,'']]],
   ['testmultipathcontrol_22',['TestMultiPathControl',['../class_test_multi_path_control.html',1,'']]],
   ['testpolycontrol_23',['TestPolyControl',['../class_test_poly_control.html',1,'']]],
-  ['testshadowgradientcontrol_24',['TestShadowGradientControl',['../class_test_shadow_gradient_control.html',1,'']]],
-  ['testsizecontrol_25',['TestSizeControl',['../class_test_size_control.html',1,'']]],
-  ['testsvgcontrol_26',['TestSVGControl',['../class_test_s_v_g_control.html',1,'']]],
-  ['testtextcontrol_27',['TestTextControl',['../class_test_text_control.html',1,'']]],
-  ['testtextorientationcontrol_28',['TestTextOrientationControl',['../class_test_text_orientation_control.html',1,'']]],
-  ['testtextsizecontrol_29',['TestTextSizeControl',['../class_test_text_size_control.html',1,'']]],
-  ['timer_30',['Timer',['../struct_timer.html',1,'']]],
-  ['trackedtouch_31',['TrackedTouch',['../struct_i_multi_touch_control_base_1_1_tracked_touch.html',1,'IMultiTouchControlBase']]]
+  ['testpopupmenucontrol_24',['TestPopupMenuControl',['../class_test_popup_menu_control.html',1,'']]],
+  ['testshadowgradientcontrol_25',['TestShadowGradientControl',['../class_test_shadow_gradient_control.html',1,'']]],
+  ['testsizecontrol_26',['TestSizeControl',['../class_test_size_control.html',1,'']]],
+  ['testsvgcontrol_27',['TestSVGControl',['../class_test_s_v_g_control.html',1,'']]],
+  ['testtextcontrol_28',['TestTextControl',['../class_test_text_control.html',1,'']]],
+  ['testtextorientationcontrol_29',['TestTextOrientationControl',['../class_test_text_orientation_control.html',1,'']]],
+  ['testtextsizecontrol_30',['TestTextSizeControl',['../class_test_text_size_control.html',1,'']]],
+  ['timer_31',['Timer',['../struct_timer.html',1,'']]],
+  ['trackedtouch_32',['TrackedTouch',['../struct_i_multi_touch_control_base_1_1_tracked_touch.html',1,'IMultiTouchControlBase']]]
 ];

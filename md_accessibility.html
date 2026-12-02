@@ -106,7 +106,7 @@ Enabling it</h1>
 <h1><a class="anchor" id="autotoc_md2"></a>
 What you get</h1>
 <ul>
-<li>The base controls report a role, label and value: knobs and sliders are sliders, <code><a class="el" href="class_i_switch_control_base.html" title="A base class for switch controls.">ISwitchControlBase</a></code> is a checkbox or a pop-up button, <code><a class="el" href="class_i_button_control_base.html" title="A base class for buttons/momentary switches - cannot be linked to parameters.">IButtonControlBase</a></code> is a button, tab/radio switches are radio groups, text controls are labels, and multi-sliders, range sliders and XY pads are groups of sliders.</li>
+<li>The base controls report a role, label and value: knobs and sliders are sliders, <code><a class="el" href="class_i_switch_control_base.html" title="A base class for switch controls.">ISwitchControlBase</a></code> is a checkbox or a pop-up button, <code><a class="el" href="class_i_button_control_base.html" title="A base class for buttons/momentary switches - cannot be linked to parameters.">IButtonControlBase</a></code> is a button, tab/radio switches are radio groups, text controls are labels, the pop-up menu drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> is a menu of menu items (with nested sub-menus), and multi-sliders, range sliders and XY pads are groups of sliders.</li>
 <li>Assistive technology can press, increment, decrement, set the value of, and focus controls.</li>
 <li>Labels come from <code>SetAccessibleLabel()</code>, then the IVControl label, then the name of the linked parameter, then the tooltip. Values use the parameter's display text.</li>
 <li>Nothing is built until assistive technology actually asks for the tree.</li>
@@ -130,6 +130,26 @@ Keyboard navigation</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Escape   </td><td class="markdownTableBodyNone">Clear the focus   </td></tr>
 </table>
+<p >A pop-up menu that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> (<code>AttachPopupMenuControl()</code>) can always be used with the keyboard, whether or not keyboard navigation is enabled:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Key   </th><th class="markdownTableHeadNone">Action in an open menu    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Up / Down   </td><td class="markdownTableBodyNone">Move to the previous / next item    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Home / End   </td><td class="markdownTableBodyNone">Move to the first / last item    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Right, Space, Return   </td><td class="markdownTableBodyNone">Open the sub-menu of the item    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Left   </td><td class="markdownTableBodyNone">Close the sub-menu    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Space / Return   </td><td class="markdownTableBodyNone">Choose the item    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Escape   </td><td class="markdownTableBodyNone">Close the sub-menu, or dismiss the menu    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Typing   </td><td class="markdownTableBodyNone">Move to the item that starts with what was typed   </td></tr>
+</table>
+<p >While the menu is open it is modal and has the keyboard focus, which goes back to where it was when the menu closes.</p>
 <p >Keys that aren't used for navigation still reach the control under the mouse and the function set with <code>SetKeyHandlerFunc()</code>, as before. <code>SetFocusRingColor()</code> changes the colour of the focus ring.</p>
 <h1><a class="anchor" id="autotoc_md4"></a>
 iOS</h1>
@@ -182,7 +202,7 @@ Dialogs and overlays</h1>
 Limitations</h1>
 <ul>
 <li>visionOS and Web are not supported yet.</li>
-<li>The contents of <code><a class="el" href="class_i_popup_menu_control.html" title="A base control for a pop-up menu/drop-down list that stays within the bounds of the IGraphics context...">IPopupMenuControl</a></code> and <code><a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a></code> (the menus and text entries drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>) are not exposed. Platform menus and text entries are.</li>
+<li>The contents of <code><a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a></code> (the text entry drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>) are not exposed. Platform text entries are. Menus are exposed whether they are platform menus or drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> (<code><a class="el" href="class_i_popup_menu_control.html" title="A base control for a pop-up menu/drop-down list that stays within the bounds of the IGraphics context...">IPopupMenuControl</a></code>).</li>
 <li>Meters are exposed without a value, and <code><a class="el" href="class_i_v_keyboard_control.html" title="Vectorial keyboard control.">IVKeyboardControl</a></code> is not exposed.</li>
 <li>Whether the Tab and arrow keys reach a plug-in's UI depends on the host. </li>
 </ul>

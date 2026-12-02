@@ -23,10 +23,11 @@ var searchData=
   ['testmultipathcontrol_2eh_20',['TestMultiPathControl.h',['../_test_multi_path_control_8h.html',1,'']]],
   ['testmultitouchcontrol_2eh_21',['TestMultiTouchControl.h',['../_test_multi_touch_control_8h.html',1,'']]],
   ['testpolycontrol_2eh_22',['TestPolyControl.h',['../_test_poly_control_8h.html',1,'']]],
-  ['testshadowgradientcontrol_2eh_23',['TestShadowGradientControl.h',['../_test_shadow_gradient_control_8h.html',1,'']]],
-  ['testsizecontrol_2eh_24',['TestSizeControl.h',['../_test_size_control_8h.html',1,'']]],
-  ['testsvgcontrol_2eh_25',['TestSVGControl.h',['../_test_s_v_g_control_8h.html',1,'']]],
-  ['testtextcontrol_2eh_26',['TestTextControl.h',['../_test_text_control_8h.html',1,'']]],
-  ['testtextorientationcontrol_2eh_27',['TestTextOrientationControl.h',['../_test_text_orientation_control_8h.html',1,'']]],
-  ['testtextsizecontrol_2eh_28',['TestTextSizeControl.h',['../_test_text_size_control_8h.html',1,'']]]
+  ['testpopupmenucontrol_2eh_23',['TestPopupMenuControl.h',['../_test_popup_menu_control_8h.html',1,'']]],
+  ['testshadowgradientcontrol_2eh_24',['TestShadowGradientControl.h',['../_test_shadow_gradient_control_8h.html',1,'']]],
+  ['testsizecontrol_2eh_25',['TestSizeControl.h',['../_test_size_control_8h.html',1,'']]],
+  ['testsvgcontrol_2eh_26',['TestSVGControl.h',['../_test_s_v_g_control_8h.html',1,'']]],
+  ['testtextcontrol_2eh_27',['TestTextControl.h',['../_test_text_control_8h.html',1,'']]],
+  ['testtextorientationcontrol_2eh_28',['TestTextOrientationControl.h',['../_test_text_orientation_control_8h.html',1,'']]],
+  ['testtextsizecontrol_2eh_29',['TestTextSizeControl.h',['../_test_text_size_control_8h.html',1,'']]]
 ];

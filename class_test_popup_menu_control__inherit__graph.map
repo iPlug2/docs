@@ -1,0 +1,5 @@
+<map id="TestPopupMenuControl" name="TestPopupMenuControl">
+<area shape="rect" id="node1" title="Control to test IPopupMenuControl, the pop&#45;up menu that is drawn by IGraphics." alt="" coords="5,152,164,177"/>
+<area shape="rect" id="node2" href="$class_i_container_base.html" title="IContainerBase allows a control to nest sub controls and it clips the drawing of those subcontrols In..." alt="" coords="29,79,140,104"/>
+<area shape="rect" id="node3" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="51,5,118,31"/>
+</map>

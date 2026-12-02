@@ -87,7 +87,9 @@ $(function() {
   <div class="headertitle"><div class="title">IPopupMenuControl.h File Reference<div class="ingroups"><a class="el" href="group___special_controls.html">IGraphics::IControls::SpecialControls</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="_i_control_8h_source.html">IControl.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="_i_control_8h_source.html">IControl.h</a>&quot;</code><br />
 </div>
 <p><a href="_i_popup_menu_control_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -96,10 +98,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_popup_menu_control.html">IPopupMenuControl</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A base control for a pop-up menu/drop-down list that stays within the bounds of the <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> context.  <a href="class_i_popup_menu_control.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_popup_menu_control_1_1_menu_panel.html">IPopupMenuControl::MenuPanel</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_i_popup_menu_control_1_1_menu_panel.html" title="MenuPanel manages the rectangle of a single menu, and the rectangles of the cells for each of its ite...">MenuPanel</a> manages the rectangle of a single menu, and the rectangles of the cells for each of its items.  <a href="class_i_popup_menu_control_1_1_menu_panel.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p >A base control for a pop-up menu/drop-down list that stays within the bounds of the <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> context. </p>
-<p >This is mainly used as a special control that lives outside the main <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> control stack. For replacing generic menus this can be added with IGraphics::AttachPopupMenu(). If used in the main <a class="el" href="class_i_control.html" title="The lowest level base class of an IGraphics control.">IControl</a> stack, you probably want it to be the very last control that is added, so that it gets drawn on top.  </p>
+<p >This is mainly used as a special control that lives outside the main <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> control stack. For replacing generic menus this can be added with <a class="el" href="class_i_graphics.html#a11ecdf445769da518b5366ec7e27da36" title="Attach a control for pop-up menus, to override platform style menus.">IGraphics::AttachPopupMenuControl()</a>. If used in the main <a class="el" href="class_i_control.html" title="The lowest level base class of an IGraphics control.">IControl</a> stack, you probably want it to be the very last control that is added, so that it gets drawn on top.</p>
+<p >The menu can be used with the mouse, or with the keyboard: the arrow keys move through the items and in and out of sub-menus, return/space choose an item, escape goes back a level, and typing jumps to the item that starts with what was typed. While it is open the menu is modal, and it is exposed to assistive technology as a menu </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="class_i_control.html#aff43701545fdfec0e7fd7f0af8b7a698" title="Describe the control for assistive technology (e.g.">IControl::GetAccessibleNodes()</a>  </dd></dl>
 
 <p class="definition">Definition in file <a class="el" href="_i_popup_menu_control_8h_source.html">IPopupMenuControl.h</a>.</p>
 </div></div><!-- contents -->
