@@ -161,8 +161,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a86484f87fffc5d2c9afe5b9190ee4cd1 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aba333d6743d4014878af3970b7d1a79c">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, IActionFunction actionFunc)</td></tr>
 <tr class="separator:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aacf1ddff71bd5ff4e9cfd21569915a82">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc)</td></tr>
-<tr class="separator:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aa8caeb4d8fac8388d53681490c24a730">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc=<a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a>)</td></tr>
+<tr class="separator:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a2d852ef430c675adb97a492b9c4bfe80">SetAttachFunc</a> (AttachFunc attachFunc)</td></tr>
 <tr class="separator:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8da07838e3d5f308aed72748272ffa3f inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a8da07838e3d5f308aed72748272ffa3f">SetResizeFunc</a> (ResizeFunc resizeFunc)</td></tr>
@@ -748,6 +748,10 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a7dacb8b44cc22044689f8f77c72a4288 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a21e39a6e0b27bdc094cf15f6300ba258">ResizeFunc</a> = std::function&lt; void(<a class="el" href="class_i_container_base.html">IContainerBase</a> *pContainer, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds)&gt;</td></tr>
 <tr class="separator:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_class_i_container_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_class_i_container_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="class_i_container_base.html">IContainerBase</a></td></tr>
+<tr class="memitem:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pParent, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits the bounds horizontally between the children.  <a href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">More...</a><br /></td></tr>
+<tr class="separator:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_i_control')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_i_control.html#abd04b8dd81a2bd4124b9604c3b1d3eed">ForValIdx</a> (int valIdx, T func, Args... args)</td></tr>
@@ -899,7 +903,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_v_number_box_control_8h_source.html#l00103">103</a> of file <a class="el" href="_i_v_number_box_control_8h_source.html">IVNumberBoxControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00946">IVectorBase::DrawLabel()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02929">IGraphics::FillRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02922">IGraphics::FillTriangle()</a>, <a class="el" href="_i_control_8h_source.html#l00857">IVectorBase::GetColor()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01349">IRECT::GetPadded()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, and <a class="el" href="_i_control_8h_source.html#l00597">IControl::mMouseIsOver</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00955">IVectorBase::DrawLabel()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02929">IGraphics::FillRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02922">IGraphics::FillTriangle()</a>, <a class="el" href="_i_control_8h_source.html#l00866">IVectorBase::GetColor()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01349">IRECT::GetPadded()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, and <a class="el" href="_i_control_8h_source.html#l00597">IControl::mMouseIsOver</a>.</p>
 
 </div>
 </div>
@@ -939,7 +943,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_v_number_box_control_8h_source.html#l00049">49</a> of file <a class="el" href="_i_v_number_box_control_8h_source.html">IVNumberBoxControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l02267">ITextControl::GetStr()</a>, and <a class="el" href="_i_control_8cpp_source.html#l00225">IControl::InitAccessibleNode()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l02276">ITextControl::GetStr()</a>, and <a class="el" href="_i_control_8cpp_source.html#l00225">IControl::InitAccessibleNode()</a>.</p>
 
 </div>
 </div>
@@ -1188,7 +1192,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_v_number_box_control_8h_source.html#l00186">186</a> of file <a class="el" href="_i_v_number_box_control_8h_source.html">IVNumberBoxControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00883">IRECT::Contains()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02279">IGraphics::CreateTextEntry()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, <a class="el" href="_i_control_8h_source.html#l02267">ITextControl::GetStr()</a>, <a class="el" href="_i_control_8h_source.html#l00472">IControl::GetUI()</a>, and <a class="el" href="_i_control_8h_source.html#l00367">IControl::IsDisabled()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00883">IRECT::Contains()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02279">IGraphics::CreateTextEntry()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, <a class="el" href="_i_control_8h_source.html#l02276">ITextControl::GetStr()</a>, <a class="el" href="_i_control_8h_source.html#l00472">IControl::GetUI()</a>, and <a class="el" href="_i_control_8h_source.html#l00367">IControl::IsDisabled()</a>.</p>
 
 </div>
 </div>
@@ -1471,7 +1475,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_v_number_box_control_8h_source.html#l00121">121</a> of file <a class="el" href="_i_v_number_box_control_8h_source.html">IVNumberBoxControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00974">IRECT::FracRectVertical()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01349">IRECT::GetPadded()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, <a class="el" href="_i_control_8h_source.html#l01215">IVectorBase::MakeRects()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01287">IRECT::Pad()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01104">IRECT::ReduceFromLeft()</a>, <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, <a class="el" href="_i_control_8h_source.html#l00328">IControl::SetTargetRECT()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00974">IRECT::FracRectVertical()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01349">IRECT::GetPadded()</a>, <a class="el" href="_i_control_8h_source.html#l00316">IControl::GetRECT()</a>, <a class="el" href="_i_control_8h_source.html#l01224">IVectorBase::MakeRects()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01287">IRECT::Pad()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l01104">IRECT::ReduceFromLeft()</a>, <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, <a class="el" href="_i_control_8h_source.html#l00328">IControl::SetTargetRECT()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
 
 </div>
 </div>
@@ -1616,7 +1620,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_v_number_box_control_8h_source.html#l00228">228</a> of file <a class="el" href="_i_v_number_box_control_8h_source.html">IVNumberBoxControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00882">IVectorBase::SetStyle()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00891">IVectorBase::SetStyle()</a>.</p>
 
 </div>
 </div>

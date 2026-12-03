@@ -129,8 +129,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a86484f87fffc5d2c9afe5b9190ee4cd1 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aba333d6743d4014878af3970b7d1a79c">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, IActionFunction actionFunc)</td></tr>
 <tr class="separator:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aacf1ddff71bd5ff4e9cfd21569915a82">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc)</td></tr>
-<tr class="separator:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aa8caeb4d8fac8388d53681490c24a730">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc=<a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a>)</td></tr>
+<tr class="separator:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a2d852ef430c675adb97a492b9c4bfe80">SetAttachFunc</a> (AttachFunc attachFunc)</td></tr>
 <tr class="separator:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8da07838e3d5f308aed72748272ffa3f inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a8da07838e3d5f308aed72748272ffa3f">SetResizeFunc</a> (ResizeFunc resizeFunc)</td></tr>
@@ -574,6 +574,10 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a7dacb8b44cc22044689f8f77c72a4288 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a21e39a6e0b27bdc094cf15f6300ba258">ResizeFunc</a> = std::function&lt; void(<a class="el" href="class_i_container_base.html">IContainerBase</a> *pContainer, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds)&gt;</td></tr>
 <tr class="separator:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_class_i_container_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_class_i_container_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="class_i_container_base.html">IContainerBase</a></td></tr>
+<tr class="memitem:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pParent, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits the bounds horizontally between the children.  <a href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">More...</a><br /></td></tr>
+<tr class="separator:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_i_control')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_i_control.html#abd04b8dd81a2bd4124b9604c3b1d3eed">ForValIdx</a> (int valIdx, T func, Args... args)</td></tr>
@@ -595,7 +599,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p >An abstract <a class="el" href="class_i_control.html" title="The lowest level base class of an IGraphics control.">IControl</a> base class that you can inherit from in order to make a control that pops up a menu to browse files Optionally with a specific extension. </p>
 <p >Add paths which will appear as subfolders at the root level menu. If only one path is added there will be no submenu. When you call <a class="el" href="class_i_dir_browse_control_base.html#abfcd3943d771dee725acd81b0fffda52" title="Call after adding one or more paths, to populate the menu.">SetupMenu()</a> the added paths are scanned and any matching files in those paths are added to the menu. </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l01994">1994</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02003">2003</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad361c62f9dfce599c3ac9ad2f51581f7" name="ad361c62f9dfce599c3ac9ad2f51581f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad361c62f9dfce599c3ac9ad2f51581f7">&#9670;&#160;</a></span>IDirBrowseControlBase()</h2>
@@ -661,7 +665,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02003">2003</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02012">2012</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -891,7 +895,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02050">2050</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02059">2059</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -915,7 +919,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02048">2048</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02057">2057</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -939,7 +943,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02049">2049</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02058">2058</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -963,7 +967,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02045">2045</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02054">2054</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -987,7 +991,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02047">2047</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02056">2056</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1011,7 +1015,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02046">2046</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02055">2055</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1035,7 +1039,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02041">2041</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02050">2050</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1059,7 +1063,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02044">2044</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02053">2053</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1083,7 +1087,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02043">2043</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02052">2052</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1107,7 +1111,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02042">2042</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l02051">2051</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>

@@ -81,6 +81,7 @@ $(function() {
   <div class="summary">
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="class_i_container_base-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">IContainerBase Class Reference<div class="ingroups"><a class="el" href="group___base_controls.html">IGraphics::IControls::BaseControls</a></div></div></div>
@@ -113,8 +114,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a86484f87fffc5d2c9afe5b9190ee4cd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba333d6743d4014878af3970b7d1a79c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aba333d6743d4014878af3970b7d1a79c">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, IActionFunction actionFunc)</td></tr>
 <tr class="separator:aba333d6743d4014878af3970b7d1a79c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacf1ddff71bd5ff4e9cfd21569915a82"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aacf1ddff71bd5ff4e9cfd21569915a82">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc)</td></tr>
-<tr class="separator:aacf1ddff71bd5ff4e9cfd21569915a82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8caeb4d8fac8388d53681490c24a730"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aa8caeb4d8fac8388d53681490c24a730">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc=<a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a>)</td></tr>
+<tr class="separator:aa8caeb4d8fac8388d53681490c24a730"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d852ef430c675adb97a492b9c4bfe80"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a2d852ef430c675adb97a492b9c4bfe80">SetAttachFunc</a> (AttachFunc attachFunc)</td></tr>
 <tr class="separator:a2d852ef430c675adb97a492b9c4bfe80"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8da07838e3d5f308aed72748272ffa3f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a8da07838e3d5f308aed72748272ffa3f">SetResizeFunc</a> (ResizeFunc resizeFunc)</td></tr>
@@ -472,6 +473,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const 
 <tr class="memitem:a9c222f0f5fe645b6a9f086b311473943 inherit pub_methods_class_i_control"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_control.html#a9c222f0f5fe645b6a9f086b311473943">GetAccessibleLabel</a> () const</td></tr>
 <tr class="separator:a9c222f0f5fe645b6a9f086b311473943 inherit pub_methods_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:af6503fe9cdb3519d411c3ad3d991ac45"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pParent, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:af6503fe9cdb3519d411c3ad3d991ac45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits the bounds horizontally between the children.  <a href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">More...</a><br /></td></tr>
+<tr class="separator:af6503fe9cdb3519d411c3ad3d991ac45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
 <tr class="memitem:add3cbe2d0da85e4d96f21dca85fdea9d"><td class="memItemLeft" align="right" valign="top">AttachFunc&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#add3cbe2d0da85e4d96f21dca85fdea9d">mAttachFunc</a> = nullptr</td></tr>
@@ -628,7 +635,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00667">667</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00676">676</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -672,7 +679,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00671">671</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00680">680</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -710,12 +717,12 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00675">675</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00684">684</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
-<a id="aacf1ddff71bd5ff4e9cfd21569915a82" name="aacf1ddff71bd5ff4e9cfd21569915a82"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aacf1ddff71bd5ff4e9cfd21569915a82">&#9670;&#160;</a></span>IContainerBase() <span class="overload">[4/4]</span></h2>
+<a id="aa8caeb4d8fac8388d53681490c24a730" name="aa8caeb4d8fac8388d53681490c24a730"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8caeb4d8fac8388d53681490c24a730">&#9670;&#160;</a></span>IContainerBase() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -739,7 +746,7 @@ Additional Inherited Members</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">ResizeFunc&#160;</td>
-          <td class="paramname"><em>resizeFunc</em>&#160;</td>
+          <td class="paramname"><em>resizeFunc</em> = <code><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a></code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -754,7 +761,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00679">679</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00688">688</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -781,7 +788,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00702">702</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00711">711</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -826,7 +833,52 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00739">739</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00748">748</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+
+</div>
+</div>
+<a id="af6503fe9cdb3519d411c3ad3d991ac45" name="af6503fe9cdb3519d411c3ad3d991ac45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6503fe9cdb3519d411c3ad3d991ac45">&#9670;&#160;</a></span>DefaultResizeFunc()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void IContainerBase::DefaultResizeFunc </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_container_base.html">IContainerBase</a> *&#160;</td>
+          <td class="paramname"><em>pParent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;&#160;</td>
+          <td class="paramname"><em>r</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Splits the bounds horizontally between the children. </p>
+<p >A single child fills the bounds </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00668">668</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l01006">IRECT::SubRectHorizontal()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00037">IVTabPage::DefaultResizeFunc()</a>.</p>
 
 </div>
 </div>
@@ -866,7 +918,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="class_i_v_group_control.html#a1b8108d5febce0ddc01142b238607258">IVGroupControl</a>, <a class="el" href="class_i_v_panel_control.html#a4642399ec28a5ec575fb43aec9a2af65">IVPanelControl</a>, <a class="el" href="class_i_v_number_box_control.html#a955f890f502a3721fafac072049f7418">IVNumberBoxControl</a>, <a class="el" href="class_i_v_baked_preset_manager_control.html#a4f26856bd21c3ea622c1c12b0df95cf2">IVBakedPresetManagerControl</a>, <a class="el" href="class_i_v_disk_preset_manager_control.html#a269ccce5a6c200b8c4566f15d3a45c1c">IVDiskPresetManagerControl</a>, <a class="el" href="class_i_v_tab_page.html#aa69dc88c0d0e63e90e023001f6f7c90f">IVTabPage</a>, <a class="el" href="class_i_v_tabbed_pages_control.html#ac513e9d297042b6c67c4736979ea28ee">IVTabbedPagesControl</a>, <a class="el" href="class_test_dir_browse_control.html#a24cd07c44562e038c4339232724f76ec">TestDirBrowseControl</a>, <a class="el" href="class_test_popup_menu_control.html#ace40abc7c143f7b8853d700c7b6b7eb0">TestPopupMenuControl</a>, <a class="el" href="class_i_panel_control.html#aa300e824c19404d26fb9cad8ba501a83">IPanelControl</a>, and <a class="el" href="class_i_graphics_faust_u_i_1_1_box_control.html#ac0606cfa9120c647f7a8fe0ba13a2c34">IGraphicsFaustUI::BoxControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00697">697</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00706">706</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -894,7 +946,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00759">759</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00768">768</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -922,7 +974,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00752">752</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00761">761</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -960,11 +1012,13 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_control.html#a52b7e2382bd2b106f429bf4c48e73d8b">IControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00730">730</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p>Reimplemented in <a class="el" href="class_i_control_z_stack.html#a43822703312252eda6233ebe6d34e184">IControlZStack</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00739">739</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00133">IVTabbedPagesControl::Hide()</a>, and <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00171">IVTabbedPagesControl::OnAttached()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00132">IVTabbedPagesControl::Hide()</a>, and <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00170">IVTabbedPagesControl::OnAttached()</a>.</p>
 
 </div>
 </div>
@@ -991,7 +1045,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00757">757</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00766">766</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1023,11 +1077,13 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_control.html#aa85c9cf798273e449330a4823f24c07d">IControl</a>.</p>
 
-<p>Reimplemented in <a class="el" href="class_i_v_panel_control.html#a28352fa79f9d397f9eb596b94b5e6238">IVPanelControl</a>, <a class="el" href="class_i_v_number_box_control.html#ad579a0a172843096dbab51dfc7584245">IVNumberBoxControl</a>, <a class="el" href="class_i_v_baked_preset_manager_control.html#a6e9e1c13e2e25bbc55723a9f32ca6518">IVBakedPresetManagerControl</a>, <a class="el" href="class_i_v_disk_preset_manager_control.html#a221063854e77f858cb6e1f04fdc30500">IVDiskPresetManagerControl</a>, <a class="el" href="class_i_v_tabbed_pages_control.html#a657a3e160ebed50abefe4b1d2e4dd880">IVTabbedPagesControl</a>, <a class="el" href="class_test_popup_menu_control.html#a2f12750096021f7e484b70ad28a88c46">TestPopupMenuControl</a>, and <a class="el" href="class_i_graphics_faust_u_i_1_1_box_control.html#a94b92a96879c1abcbeb88b139c1f5d40">IGraphicsFaustUI::BoxControl</a>.</p>
+<p>Reimplemented in <a class="el" href="class_i_v_panel_control.html#a28352fa79f9d397f9eb596b94b5e6238">IVPanelControl</a>, <a class="el" href="class_i_v_number_box_control.html#ad579a0a172843096dbab51dfc7584245">IVNumberBoxControl</a>, <a class="el" href="class_i_v_baked_preset_manager_control.html#a6e9e1c13e2e25bbc55723a9f32ca6518">IVBakedPresetManagerControl</a>, <a class="el" href="class_i_v_disk_preset_manager_control.html#a221063854e77f858cb6e1f04fdc30500">IVDiskPresetManagerControl</a>, <a class="el" href="class_i_v_tabbed_pages_control.html#a657a3e160ebed50abefe4b1d2e4dd880">IVTabbedPagesControl</a>, <a class="el" href="class_test_popup_menu_control.html#a2f12750096021f7e484b70ad28a88c46">TestPopupMenuControl</a>, <a class="el" href="class_i_control_z_stack.html#aacdc888f9c590a83de93f2489d82b5a3">IControlZStack</a>, and <a class="el" href="class_i_graphics_faust_u_i_1_1_box_control.html#a94b92a96879c1abcbeb88b139c1f5d40">IGraphicsFaustUI::BoxControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00707">707</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00716">716</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00715">OnResize()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00724">OnResize()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_control_8h_source.html#l02431">IControlZStack::OnAttached()</a>.</p>
 
 </div>
 </div>
@@ -1061,9 +1117,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented in <a class="el" href="class_i_v_group_control.html#ab05f9003b0b653f29ad7de8237d3c6da">IVGroupControl</a>, <a class="el" href="class_i_v_panel_control.html#a4db0f949f46b787dc19d2a3ec1497a8e">IVPanelControl</a>, <a class="el" href="class_i_v_number_box_control.html#a1c09bfebe4807908ba8a10a71102d1b3">IVNumberBoxControl</a>, <a class="el" href="class_i_v_baked_preset_manager_control.html#ab51c758821c34e343c6f93bd281dd879">IVBakedPresetManagerControl</a>, <a class="el" href="class_i_v_disk_preset_manager_control.html#a977c1b64545c2d01e358fdc5add7a94b">IVDiskPresetManagerControl</a>, <a class="el" href="class_i_v_tabbed_pages_control.html#a361a50ca5e9696704a934b23e1abbbf0">IVTabbedPagesControl</a>, <a class="el" href="class_test_dir_browse_control.html#ac84cf0759c5e5eeac72679d2c0165339">TestDirBrowseControl</a>, <a class="el" href="class_test_popup_menu_control.html#a7d6c219c874c1addd7dda3f6329fb4b8">TestPopupMenuControl</a>, and <a class="el" href="class_i_graphics_faust_u_i_1_1_box_control.html#ac11586b57ef34a6e8b2e75bb595f3b90">IGraphicsFaustUI::BoxControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00715">715</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00724">724</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="_i_control_8h_source.html#l00707">OnAttached()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="_i_control_8h_source.html#l00716">OnAttached()</a>.</p>
 
 </div>
 </div>
@@ -1091,7 +1147,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00745">745</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00754">754</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1119,7 +1175,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00687">687</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00696">696</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1157,7 +1213,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_control.html#acd04c66a6221dc5acc15194dd31e2e46">IControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00721">721</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00730">730</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_control_8cpp_source.html#l00419">IControl::SetDisabled()</a>.</p>
 
@@ -1187,7 +1243,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00692">692</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00701">701</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1212,7 +1268,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00768">768</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00777">777</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1236,7 +1292,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00770">770</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00779">779</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>
@@ -1260,7 +1316,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00769">769</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_control_8h_source.html#l00778">778</a> of file <a class="el" href="_i_control_8h_source.html">IControl.h</a>.</p>
 
 </div>
 </div>

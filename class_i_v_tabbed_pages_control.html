@@ -130,8 +130,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a86484f87fffc5d2c9afe5b9190ee4cd1 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aba333d6743d4014878af3970b7d1a79c">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, IActionFunction actionFunc)</td></tr>
 <tr class="separator:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aacf1ddff71bd5ff4e9cfd21569915a82">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc)</td></tr>
-<tr class="separator:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aa8caeb4d8fac8388d53681490c24a730">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc=<a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a>)</td></tr>
+<tr class="separator:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a2d852ef430c675adb97a492b9c4bfe80">SetAttachFunc</a> (AttachFunc attachFunc)</td></tr>
 <tr class="separator:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8da07838e3d5f308aed72748272ffa3f inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a8da07838e3d5f308aed72748272ffa3f">SetResizeFunc</a> (ResizeFunc resizeFunc)</td></tr>
@@ -597,6 +597,10 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a7dacb8b44cc22044689f8f77c72a4288 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a21e39a6e0b27bdc094cf15f6300ba258">ResizeFunc</a> = std::function&lt; void(<a class="el" href="class_i_container_base.html">IContainerBase</a> *pContainer, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds)&gt;</td></tr>
 <tr class="separator:a21e39a6e0b27bdc094cf15f6300ba258 inherit pub_types_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_class_i_container_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_class_i_container_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="class_i_container_base.html">IContainerBase</a></td></tr>
+<tr class="memitem:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pParent, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits the bounds horizontally between the children.  <a href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">More...</a><br /></td></tr>
+<tr class="separator:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_i_control')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_i_control.html#abd04b8dd81a2bd4124b9604c3b1d3eed">ForValIdx</a> (int valIdx, T func, Args... args)</td></tr>
@@ -715,13 +719,13 @@ Additional Inherited Members</h2></td></tr>
 <div class="line">    pPage-&gt;AddChildControl(<span class="keyword">new</span> <a class="code hl_class" href="class_i_panel_control.html">IPanelControl</a>(<a class="code hl_struct" href="struct_i_r_e_c_t.html">IRECT</a>(), COLOR_BLUE));</div>
 <div class="line">  })}</div>
 <div class="line">}, <span class="stringliteral">&quot;Tabbed Pages Demo&quot;</span>));</div>
-<div class="ttc" id="aclass_i_panel_control_html"><div class="ttname"><a href="class_i_panel_control.html">IPanelControl</a></div><div class="ttdoc">A basic control to fill a rectangle with a color or gradient.</div><div class="ttdef"><b>Definition:</b> <a href="_i_control_8h_source.html#l02063">IControl.h:2064</a></div></div>
+<div class="ttc" id="aclass_i_panel_control_html"><div class="ttname"><a href="class_i_panel_control.html">IPanelControl</a></div><div class="ttdoc">A basic control to fill a rectangle with a color or gradient.</div><div class="ttdef"><b>Definition:</b> <a href="_i_control_8h_source.html#l02072">IControl.h:2073</a></div></div>
 <div class="ttc" id="aclass_i_v_tab_page_html"><div class="ttname"><a href="class_i_v_tab_page.html">IVTabPage</a></div><div class="ttdoc">A control used as the base class for a tabbed page of subcontrols.</div><div class="ttdef"><b>Definition:</b> <a href="_i_v_tabbed_pages_control_8h_source.html#l00030">IVTabbedPagesControl.h:31</a></div></div>
-<div class="ttc" id="aclass_i_v_tabbed_pages_control_html"><div class="ttname"><a href="class_i_v_tabbed_pages_control.html">IVTabbedPagesControl</a></div><div class="ttdoc">A control to manage tabbed pages of sub controls Basic usage example:</div><div class="ttdef"><b>Definition:</b> <a href="_i_v_tabbed_pages_control_8h_source.html#l00108">IVTabbedPagesControl.h:109</a></div></div>
+<div class="ttc" id="aclass_i_v_tabbed_pages_control_html"><div class="ttname"><a href="class_i_v_tabbed_pages_control.html">IVTabbedPagesControl</a></div><div class="ttdoc">A control to manage tabbed pages of sub controls Basic usage example:</div><div class="ttdef"><b>Definition:</b> <a href="_i_v_tabbed_pages_control_8h_source.html#l00107">IVTabbedPagesControl.h:108</a></div></div>
 <div class="ttc" id="astruct_i_r_e_c_t_html"><div class="ttname"><a href="struct_i_r_e_c_t.html">IRECT</a></div><div class="ttdoc">Used to manage a rectangular area, independent of draw class/platform.</div><div class="ttdef"><b>Definition:</b> <a href="_i_graphics_structs_8h_source.html#l00757">IGraphicsStructs.h:758</a></div></div>
-</div><!-- fragment --><p >Laying out subcontrols on each page is done by passing a ResizeFunc lambda to the <a class="el" href="class_i_v_tab_page.html" title="A control used as the base class for a tabbed page of subcontrols.">IVTabPage</a> constructor, which is called when the page is attached to the <a class="el" href="class_i_v_tabbed_pages_control.html" title="A control to manage tabbed pages of sub controls Basic usage example:">IVTabbedPagesControl</a>. The default implementation of this function will resize the single child of the <a class="el" href="class_i_v_tab_page.html" title="A control used as the base class for a tabbed page of subcontrols.">IVTabPage</a> to fit the page bounds, but you can override this </p>
+</div><!-- fragment --><p >Laying out subcontrols on each page is done by passing a ResizeFunc lambda to the <a class="el" href="class_i_v_tab_page.html" title="A control used as the base class for a tabbed page of subcontrols.">IVTabPage</a> constructor, which is called when the page is attached to the <a class="el" href="class_i_v_tabbed_pages_control.html" title="A control to manage tabbed pages of sub controls Basic usage example:">IVTabbedPagesControl</a>. The default implementation of this function will split the page bounds horizontally between the children of the <a class="el" href="class_i_v_tab_page.html" title="A control used as the base class for a tabbed page of subcontrols.">IVTabPage</a> (a single child fills the page), but you can override this </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00108">108</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00107">107</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a2f8e236470a664c27601ca9b51ca5d3e" name="a2f8e236470a664c27601ca9b51ca5d3e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f8e236470a664c27601ca9b51ca5d3e">&#9670;&#160;</a></span>IVTabbedPagesControl()</h2>
@@ -787,7 +791,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00111">111</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00110">110</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -814,7 +818,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00128">128</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00127">127</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -853,9 +857,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_container_base.html#ac2941612560428b465692bf592a526c1">IContainerBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00155">155</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00154">154</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00946">IVectorBase::DrawLabel()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02864">IGraphics::DrawRoundRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02936">IGraphics::FillRoundRect()</a>, <a class="el" href="_i_control_8h_source.html#l00857">IVectorBase::GetColor()</a>, and <a class="el" href="_i_control_8h_source.html#l00910">IVectorBase::GetRoundedCornerRadius()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00955">IVectorBase::DrawLabel()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02864">IGraphics::DrawRoundRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02936">IGraphics::FillRoundRect()</a>, <a class="el" href="_i_control_8h_source.html#l00866">IVectorBase::GetColor()</a>, and <a class="el" href="_i_control_8h_source.html#l00919">IVectorBase::GetRoundedCornerRadius()</a>.</p>
 
 </div>
 </div>
@@ -882,7 +886,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00223">223</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00222">222</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -909,7 +913,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00225">225</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00224">224</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -936,7 +940,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00221">221</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00220">220</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -974,9 +978,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_control.html#a52b7e2382bd2b106f429bf4c48e73d8b">IControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00133">133</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00132">132</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, and <a class="el" href="_i_control_8h_source.html#l00730">IContainerBase::Hide()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, and <a class="el" href="_i_control_8h_source.html#l00739">IContainerBase::Hide()</a>.</p>
 
 </div>
 </div>
@@ -1003,7 +1007,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00230">230</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00229">229</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -1035,9 +1039,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_container_base.html#a57875515fbe62983285da0f01888f8fc">IContainerBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00171">171</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00170">170</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00891">IVectorBase::GetStyle()</a>, <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, <a class="el" href="_i_control_8h_source.html#l00730">IContainerBase::Hide()</a>, and <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00900">IVectorBase::GetStyle()</a>, <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, <a class="el" href="_i_control_8h_source.html#l00739">IContainerBase::Hide()</a>, and <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>.</p>
 
 </div>
 </div>
@@ -1069,9 +1073,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_container_base.html#a4de57d1e1a086c3e5bbb3bdae52bc11a">IContainerBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00207">207</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00206">206</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l01215">IVectorBase::MakeRects()</a>, <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, and <a class="el" href="_i_control_8h_source.html#l00328">IControl::SetTargetRECT()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l01224">IVectorBase::MakeRects()</a>, <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, and <a class="el" href="_i_control_8h_source.html#l00328">IControl::SetTargetRECT()</a>.</p>
 
 </div>
 </div>
@@ -1102,9 +1106,9 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_vector_base.html#ac6d92cb36120c237dcfeea46f6d95bb2">IVectorBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00193">193</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00192">192</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00518">IControl::As()</a>, <a class="el" href="_i_control_8h_source.html#l00891">IVectorBase::GetStyle()</a>, and <a class="el" href="_i_control_8h_source.html#l00882">IVectorBase::SetStyle()</a>.</p>
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00518">IControl::As()</a>, <a class="el" href="_i_control_8h_source.html#l00900">IVectorBase::GetStyle()</a>, and <a class="el" href="_i_control_8h_source.html#l00891">IVectorBase::SetStyle()</a>.</p>
 
 </div>
 </div>

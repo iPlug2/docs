@@ -111,7 +111,7 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aff36c7d6be3de11635a2129269c4323b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_v_tab_page.html#aff36c7d6be3de11635a2129269c4323b">IVTabPage</a> (TabAttachFunc attachFunc=nullptr, ResizeFunc resizeFunc=DefaultResizeFunc, const <a class="el" href="struct_i_v_style.html">IVStyle</a> &amp;style=DEFAULT_STYLE, double padding=kDefaultPadding)</td></tr>
+<tr class="memitem:aff36c7d6be3de11635a2129269c4323b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_v_tab_page.html#aff36c7d6be3de11635a2129269c4323b">IVTabPage</a> (TabAttachFunc attachFunc=nullptr, ResizeFunc resizeFunc=<a class="el" href="class_i_v_tab_page.html#a0c116b6c45acee375362bd431ff6e5e6">DefaultResizeFunc</a>, const <a class="el" href="struct_i_v_style.html">IVStyle</a> &amp;style=DEFAULT_STYLE, double padding=kDefaultPadding)</td></tr>
 <tr class="memdesc:aff36c7d6be3de11635a2129269c4323b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <a href="class_i_v_tab_page.html#aff36c7d6be3de11635a2129269c4323b">More...</a><br /></td></tr>
 <tr class="separator:aff36c7d6be3de11635a2129269c4323b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa69dc88c0d0e63e90e023001f6f7c90f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_v_tab_page.html#aa69dc88c0d0e63e90e023001f6f7c90f">Draw</a> (<a class="el" href="class_i_graphics.html">IGraphics</a> &amp;g) override</td></tr>
@@ -131,8 +131,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a86484f87fffc5d2c9afe5b9190ee4cd1 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aba333d6743d4014878af3970b7d1a79c">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, IActionFunction actionFunc)</td></tr>
 <tr class="separator:aba333d6743d4014878af3970b7d1a79c inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aacf1ddff71bd5ff4e9cfd21569915a82">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc)</td></tr>
-<tr class="separator:aacf1ddff71bd5ff4e9cfd21569915a82 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#aa8caeb4d8fac8388d53681490c24a730">IContainerBase</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, AttachFunc attachFunc, ResizeFunc resizeFunc=<a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a>)</td></tr>
+<tr class="separator:aa8caeb4d8fac8388d53681490c24a730 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a2d852ef430c675adb97a492b9c4bfe80">SetAttachFunc</a> (AttachFunc attachFunc)</td></tr>
 <tr class="separator:a2d852ef430c675adb97a492b9c4bfe80 inherit pub_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8da07838e3d5f308aed72748272ffa3f inherit pub_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#a8da07838e3d5f308aed72748272ffa3f">SetResizeFunc</a> (ResizeFunc resizeFunc)</td></tr>
@@ -594,7 +594,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const 
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a0c116b6c45acee375362bd431ff6e5e6"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_v_tab_page.html#a0c116b6c45acee375362bd431ff6e5e6">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pTab, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:a0c116b6c45acee375362bd431ff6e5e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the page's padding, then lays out the children with <a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45" title="Splits the bounds horizontally between the children.">IContainerBase::DefaultResizeFunc()</a>  <a href="class_i_v_tab_page.html#a0c116b6c45acee375362bd431ff6e5e6">More...</a><br /></td></tr>
 <tr class="separator:a0c116b6c45acee375362bd431ff6e5e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_static_methods_class_i_container_base"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_class_i_container_base')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="class_i_container_base.html">IContainerBase</a></td></tr>
+<tr class="memitem:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">DefaultResizeFunc</a> (<a class="el" href="class_i_container_base.html">IContainerBase</a> *pParent, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r)</td></tr>
+<tr class="memdesc:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splits the bounds horizontally between the children.  <a href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45">More...</a><br /></td></tr>
+<tr class="separator:af6503fe9cdb3519d411c3ad3d991ac45 inherit pub_static_methods_class_i_container_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -748,7 +753,7 @@ Additional Inherited Members</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">ResizeFunc&#160;</td>
-          <td class="paramname"><em>resizeFunc</em> = <code>DefaultResizeFunc</code>, </td>
+          <td class="paramname"><em>resizeFunc</em> = <code><a class="el" href="class_i_v_tab_page.html#a0c116b6c45acee375362bd431ff6e5e6">DefaultResizeFunc</a></code>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -786,7 +791,7 @@ Additional Inherited Members</h2></td></tr>
   </dd>
 </dl>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00051">51</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00050">50</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_control_8h_source.html#l00518">IControl::As()</a>.</p>
 
@@ -827,7 +832,11 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00036">36</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p>Applies the page's padding, then lays out the children with <a class="el" href="class_i_container_base.html#af6503fe9cdb3519d411c3ad3d991ac45" title="Splits the bounds horizontally between the children.">IContainerBase::DefaultResizeFunc()</a> </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00037">37</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00518">IControl::As()</a>, <a class="el" href="_i_control_8h_source.html#l00668">IContainerBase::DefaultResizeFunc()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l01349">IRECT::GetPadded()</a>.</p>
 
 </div>
 </div>
@@ -865,7 +874,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_container_base.html#ac2941612560428b465692bf592a526c1">IContainerBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00061">61</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00060">60</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -892,7 +901,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00066">66</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00065">65</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>
@@ -923,7 +932,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_vector_base.html#ac6d92cb36120c237dcfeea46f6d95bb2">IVectorBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00070">70</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00069">69</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 <p class="reference">References <a class="el" href="_i_control_8h_source.html#l00518">IControl::As()</a>.</p>
 
@@ -953,7 +962,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00068">68</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_v_tabbed_pages_control_8h_source.html#l00067">67</a> of file <a class="el" href="_i_v_tabbed_pages_control_8h_source.html">IVTabbedPagesControl.h</a>.</p>
 
 </div>
 </div>

@@ -1,0 +1,5 @@
+<map id="IControlZStack" name="IControlZStack">
+<area shape="rect" id="node1" title="A meta control that stacks IControls on top of each other and lets you swap between them based on the..." alt="" coords="6,152,115,177"/>
+<area shape="rect" id="node2" href="$class_i_container_base.html" title="IContainerBase allows a control to nest sub controls and it clips the drawing of those subcontrols In..." alt="" coords="5,79,116,104"/>
+<area shape="rect" id="node3" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="27,5,94,31"/>
+</map>
