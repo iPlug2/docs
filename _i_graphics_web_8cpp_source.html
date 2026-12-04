@@ -942,7 +942,7 @@ $(function() {
 <div class="line"><a id="l00855" name="l00855"></a><span class="lineno">  855</span>  {</div>
 <div class="line"><a id="l00856" name="l00856"></a><span class="lineno">  856</span>    <span class="comment">// Inside a web component (Wasm template) the component sizes the UI</span></div>
 <div class="line"><a id="l00857" name="l00857"></a><span class="lineno">  857</span>    <span class="comment">// from its own ResizeObserver: OnParentWindowResize for host-resizable</span></div>
-<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>    <span class="comment">// plugins, Module.ScaleUIToFit for fixed-size ones. Resizing to the</span></div>
+<div class="line"><a id="l00858" name="l00858"></a><span class="lineno">  858</span>    <span class="comment">// plugins (HOST_RESIZE), Module.ScaleUIToFit for fixed-size ones. Resizing to the</span></div>
 <div class="line"><a id="l00859" name="l00859"></a><span class="lineno">  859</span>    <span class="comment">// window here would overwrite a fixed-size UI&#39;s design dimensions.</span></div>
 <div class="line"><a id="l00860" name="l00860"></a><span class="lineno">  860</span>    <span class="keywordflow">if</span> (pGraphics-&gt;<a class="code hl_function" href="class_i_graphics_web.html#a93fa582ed2eee775d772c4321343117c">IsInShadowDOM</a>())</div>
 <div class="line"><a id="l00861" name="l00861"></a><span class="lineno">  861</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
