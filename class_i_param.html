@@ -2561,12 +2561,12 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the parameter as pitch. </p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p >The parameter is an enum with one entry per MIDI note in the range, so its value is the offset from <code>minVal</code> </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">name</td><td>The parameter's name </td></tr>
-    <tr><td class="paramname">defaultVal</td><td>The default value of the parameter </td></tr>
-    <tr><td class="paramname">minVal</td><td>The minimum value of the parameter </td></tr>
-    <tr><td class="paramname">maxVal</td><td>The maximum value of the parameter </td></tr>
+    <tr><td class="paramname">defaultVal</td><td>The default pitch, as a MIDI note number </td></tr>
+    <tr><td class="paramname">minVal</td><td>The lowest pitch, as a MIDI note number </td></tr>
+    <tr><td class="paramname">maxVal</td><td>The highest pitch, as a MIDI note number </td></tr>
     <tr><td class="paramname">flags</td><td>The parameter's flags </td></tr>
   </table>
   </dd>
