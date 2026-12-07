@@ -108,6 +108,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a2ccd906142d1b85e47c83f4a8276ac67"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aedc1c0fc8cef1bac1d7d6af6be1adac4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_web.html#aedc1c0fc8cef1bac1d7d6af6be1adac4">SendArbitraryMsgFromUI</a> (int msgTag, int ctrlTag=kNoTag, int dataSize=0, const void *pData=nullptr) override</td></tr>
 <tr class="separator:aedc1c0fc8cef1bac1d7d6af6be1adac4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4e01b3c43dc34ce3c884ca8a4057227"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_web.html#ae4e01b3c43dc34ce3c884ca8a4057227">DirtyParametersFromUI</a> () override</td></tr>
+<tr class="memdesc:ae4e01b3c43dc34ce3c884ca8a4057227"><td class="mdescLeft">&#160;</td><td class="mdescRight">The DSP runs separately from the UI, so this sends it the value of every parameter, for example after the UI has restored a preset with <a class="el" href="class_i_plugin_base.html#a90ca1aad38c99a2ce6f4e6d7b7dab46b" title="Restore a preset by index.">RestorePreset()</a>  <a href="class_i_plug_web.html#ae4e01b3c43dc34ce3c884ca8a4057227">More...</a><br /></td></tr>
+<tr class="separator:ae4e01b3c43dc34ce3c884ca8a4057227"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8b5af3d18331367991434d3cc0f7b0e0"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_web.html#a8b5af3d18331367991434d3cc0f7b0e0">OnIdle</a> () override</td></tr>
 <tr class="memdesc:a8b5af3d18331367991434d3cc0f7b0e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plug-ins that override <a class="el" href="class_i_plug_web.html#a8b5af3d18331367991434d3cc0f7b0e0" title="Plug-ins that override OnIdle() must call the base class!">OnIdle()</a> must call the base class!  <a href="class_i_plug_web.html#a8b5af3d18331367991434d3cc0f7b0e0">More...</a><br /></td></tr>
 <tr class="separator:a8b5af3d18331367991434d3cc0f7b0e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -448,6 +451,37 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae4e01b3c43dc34ce3c884ca8a4057227" name="ae4e01b3c43dc34ce3c884ca8a4057227"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4e01b3c43dc34ce3c884ca8a4057227">&#9670;&#160;</a></span>DirtyParametersFromUI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugWeb::DirtyParametersFromUI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The DSP runs separately from the UI, so this sends it the value of every parameter, for example after the UI has restored a preset with <a class="el" href="class_i_plugin_base.html#a90ca1aad38c99a2ce6f4e6d7b7dab46b" title="Restore a preset by index.">RestorePreset()</a> </p>
+
+<p>Reimplemented from <a class="el" href="class_i_plug_a_p_i_base.html#ac05cab24d0faf1241650139b0d209213">IPlugAPIBase</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00056">56</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
+
+</div>
+</div>
 <a id="a8b5af3d18331367991434d3cc0f7b0e0" name="a8b5af3d18331367991434d3cc0f7b0e0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8b5af3d18331367991434d3cc0f7b0e0">&#9670;&#160;</a></span>OnIdle()</h2>
 
@@ -475,7 +509,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_plug_a_p_i_base.html#a92072683c70545f8232846320ae52f40">IPlugAPIBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_web_8h_source.html#l00039">39</a> of file <a class="el" href="_i_plug_web_8h_source.html">IPlugWeb.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_web_8h_source.html#l00043">43</a> of file <a class="el" href="_i_plug_web_8h_source.html">IPlugWeb.h</a>.</p>
 
 </div>
 </div>
@@ -525,7 +559,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00103">103</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00109">109</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
 
 </div>
 </div>
@@ -553,7 +587,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00056">56</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00062">62</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
 
 </div>
 </div>
@@ -619,7 +653,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00076">76</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_web_8cpp_source.html#l00082">82</a> of file <a class="el" href="_i_plug_web_8cpp_source.html">IPlugWeb.cpp</a>.</p>
 
 </div>
 </div>

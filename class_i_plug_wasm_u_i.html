@@ -108,6 +108,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a1c99609764b539eb7711eb963a648075"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abe2926e194d1d8e0dcefbdf4be965266"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_wasm_u_i.html#abe2926e194d1d8e0dcefbdf4be965266">SendArbitraryMsgFromUI</a> (int msgTag, int ctrlTag=kNoTag, int dataSize=0, const void *pData=nullptr) override</td></tr>
 <tr class="separator:abe2926e194d1d8e0dcefbdf4be965266"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6b125f67626aa10fe5568885de16eaf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_wasm_u_i.html#aa6b125f67626aa10fe5568885de16eaf">DirtyParametersFromUI</a> () override</td></tr>
+<tr class="memdesc:aa6b125f67626aa10fe5568885de16eaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The DSP runs separately from the UI, so this sends it the value of every parameter, for example after the UI has restored a preset with <a class="el" href="class_i_plugin_base.html#a90ca1aad38c99a2ce6f4e6d7b7dab46b" title="Restore a preset by index.">RestorePreset()</a>  <a href="class_i_plug_wasm_u_i.html#aa6b125f67626aa10fe5568885de16eaf">More...</a><br /></td></tr>
+<tr class="separator:aa6b125f67626aa10fe5568885de16eaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9d5a6166c5b04e5e16216947c9939208"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_plug_wasm_u_i.html#a9d5a6166c5b04e5e16216947c9939208">OnIdle</a> () override</td></tr>
 <tr class="memdesc:a9d5a6166c5b04e5e16216947c9939208"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plug-ins that override <a class="el" href="class_i_plug_wasm_u_i.html#a9d5a6166c5b04e5e16216947c9939208" title="Plug-ins that override OnIdle() must call the base class!">OnIdle()</a> must call the base class!  <a href="class_i_plug_wasm_u_i.html#a9d5a6166c5b04e5e16216947c9939208">More...</a><br /></td></tr>
 <tr class="separator:a9d5a6166c5b04e5e16216947c9939208"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -450,6 +453,37 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aa6b125f67626aa10fe5568885de16eaf" name="aa6b125f67626aa10fe5568885de16eaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6b125f67626aa10fe5568885de16eaf">&#9670;&#160;</a></span>DirtyParametersFromUI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IPlugWasmUI::DirtyParametersFromUI </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The DSP runs separately from the UI, so this sends it the value of every parameter, for example after the UI has restored a preset with <a class="el" href="class_i_plugin_base.html#a90ca1aad38c99a2ce6f4e6d7b7dab46b" title="Restore a preset by index.">RestorePreset()</a> </p>
+
+<p>Reimplemented from <a class="el" href="class_i_plug_a_p_i_base.html#ac05cab24d0faf1241650139b0d209213">IPlugAPIBase</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00048">48</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
+
+</div>
+</div>
 <a id="a9d5a6166c5b04e5e16216947c9939208" name="a9d5a6166c5b04e5e16216947c9939208"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9d5a6166c5b04e5e16216947c9939208">&#9670;&#160;</a></span>OnIdle()</h2>
 
@@ -477,7 +511,7 @@ Public Member Functions</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_plug_a_p_i_base.html#a92072683c70545f8232846320ae52f40">IPlugAPIBase</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8h_source.html#l00043">43</a> of file <a class="el" href="_i_plug_wasm_u_i_8h_source.html">IPlugWasmUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8h_source.html#l00047">47</a> of file <a class="el" href="_i_plug_wasm_u_i_8h_source.html">IPlugWasmUI.h</a>.</p>
 
 </div>
 </div>
@@ -527,7 +561,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00072">72</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00078">78</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
 
 </div>
 </div>
@@ -555,7 +589,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00048">48</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00054">54</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
 
 </div>
 </div>
@@ -621,7 +655,7 @@ Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00059">59</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html#l00065">65</a> of file <a class="el" href="_i_plug_wasm_u_i_8cpp_source.html">IPlugWasmUI.cpp</a>.</p>
 
 </div>
 </div>
