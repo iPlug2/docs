@@ -230,215 +230,215 @@ var sectionId = 'dynsection-0';
 <path fill="none" stroke="#63b8ff" d="M53.74,-581.07C67.12,-593.67 86.75,-610.04 107,-619.5 122.03,-626.52 139.79,-630.82 155.36,-633.44"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="56.24,-578.61 46.63,-574.13 51.35,-583.62 56.24,-578.61"/>
 </g>
-<!-- Node14 -->
-<g id="node14" class="node">
-<title>Node14</title>
-<g id="a_node14"><a xlink:href="class_i_v_label_control.html" target="_top" xlink:title="A vector label control that can display text with a shadow.">
-<polygon fill="white" stroke="#666666" points="236,-610 155,-610 155,-591 236,-591 236,-610"/>
-<text text-anchor="middle" x="195.5" y="-598" font-family="Helvetica,sans-Serif" font-size="10.00">IVLabelControl</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node14 -->
-<g id="edge13" class="edge">
-<title>Node1&#45;&gt;Node14</title>
-<path fill="none" stroke="#63b8ff" d="M82.17,-576.24C90.41,-578.41 98.94,-580.59 107,-582.5 122.54,-586.19 139.74,-589.82 154.75,-592.85"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="83.2,-572.89 72.64,-573.68 81.39,-579.65 83.2,-572.89"/>
-</g>
 <!-- Node15 -->
 <g id="node15" class="node">
 <title>Node15</title>
-<g id="a_node15"><a xlink:href="class_i_v_menu_button_control.html" target="_top" xlink:title="A vector button that pops up a menu.">
-<polygon fill="white" stroke="#666666" points="250.5,-573 140.5,-573 140.5,-554 250.5,-554 250.5,-573"/>
-<text text-anchor="middle" x="195.5" y="-561" font-family="Helvetica,sans-Serif" font-size="10.00">IVMenuButtonControl</text>
+<g id="a_node15"><a xlink:href="class_i_v_label_control.html" target="_top" xlink:title="A vector label control that can display text with a shadow.">
+<polygon fill="white" stroke="#666666" points="236,-610 155,-610 155,-591 236,-591 236,-610"/>
+<text text-anchor="middle" x="195.5" y="-598" font-family="Helvetica,sans-Serif" font-size="10.00">IVLabelControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node15 -->
 <g id="edge14" class="edge">
 <title>Node1&#45;&gt;Node15</title>
-<path fill="none" stroke="#63b8ff" d="M82.55,-563.5C100.54,-563.5 121.31,-563.5 140.03,-563.5"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="82.69,-560 72.69,-563.5 82.69,-567 82.69,-560"/>
+<path fill="none" stroke="#63b8ff" d="M82.17,-576.24C90.41,-578.41 98.94,-580.59 107,-582.5 122.54,-586.19 139.74,-589.82 154.75,-592.85"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="83.2,-572.89 72.64,-573.68 81.39,-579.65 83.2,-572.89"/>
 </g>
 <!-- Node16 -->
 <g id="node16" class="node">
 <title>Node16</title>
-<g id="a_node16"><a xlink:href="class_i_v_number_box_control.html" target="_top" xlink:title="A &quot;meta control&quot; for a number box with an Inc/Dec button It adds several child buttons if buttons = t...">
-<polygon fill="white" stroke="#666666" points="249.5,-536 141.5,-536 141.5,-517 249.5,-517 249.5,-536"/>
-<text text-anchor="middle" x="195.5" y="-524" font-family="Helvetica,sans-Serif" font-size="10.00">IVNumberBoxControl</text>
+<g id="a_node16"><a xlink:href="class_i_v_menu_button_control.html" target="_top" xlink:title="A vector button that pops up a menu.">
+<polygon fill="white" stroke="#666666" points="250.5,-573 140.5,-573 140.5,-554 250.5,-554 250.5,-573"/>
+<text text-anchor="middle" x="195.5" y="-561" font-family="Helvetica,sans-Serif" font-size="10.00">IVMenuButtonControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node16 -->
 <g id="edge15" class="edge">
 <title>Node1&#45;&gt;Node16</title>
-<path fill="none" stroke="#63b8ff" d="M82.21,-551.57C90.45,-549.5 98.97,-547.4 107,-545.5 120.01,-542.43 134.15,-539.28 147.2,-536.44"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="81.52,-548.14 72.69,-554 83.24,-554.92 81.52,-548.14"/>
+<path fill="none" stroke="#63b8ff" d="M82.55,-563.5C100.54,-563.5 121.31,-563.5 140.03,-563.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="82.69,-560 72.69,-563.5 82.69,-567 82.69,-560"/>
 </g>
 <!-- Node17 -->
 <g id="node17" class="node">
 <title>Node17</title>
-<g id="a_node17"><a xlink:href="class_i_v_panel_control.html" target="_top" xlink:title="A panel control which can be styled with emboss etc.">
-<polygon fill="white" stroke="#666666" points="236.5,-499 154.5,-499 154.5,-480 236.5,-480 236.5,-499"/>
-<text text-anchor="middle" x="195.5" y="-487" font-family="Helvetica,sans-Serif" font-size="10.00">IVPanelControl</text>
+<g id="a_node17"><a xlink:href="class_i_v_number_box_control.html" target="_top" xlink:title="A &quot;meta control&quot; for a number box with an Inc/Dec button It adds several child buttons if buttons = t...">
+<polygon fill="white" stroke="#666666" points="249.5,-536 141.5,-536 141.5,-517 249.5,-517 249.5,-536"/>
+<text text-anchor="middle" x="195.5" y="-524" font-family="Helvetica,sans-Serif" font-size="10.00">IVNumberBoxControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node17 -->
 <g id="edge16" class="edge">
 <title>Node1&#45;&gt;Node17</title>
-<path fill="none" stroke="#63b8ff" d="M54.29,-545.9C67.7,-533.61 87.13,-517.81 107,-508.5 121.64,-501.64 138.83,-497.22 154.07,-494.39"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="51.99,-543.25 47.14,-552.67 56.8,-548.34 51.99,-543.25"/>
+<path fill="none" stroke="#63b8ff" d="M82.21,-551.57C90.45,-549.5 98.97,-547.4 107,-545.5 120.01,-542.43 134.15,-539.28 147.2,-536.44"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="81.52,-548.14 72.69,-554 83.24,-554.92 81.52,-548.14"/>
 </g>
 <!-- Node18 -->
 <g id="node18" class="node">
 <title>Node18</title>
-<g id="a_node18"><a xlink:href="class_i_v_plot_control.html" target="_top" xlink:title="A vector plot to display functions and waveforms.">
-<polygon fill="white" stroke="#666666" points="232.5,-462 158.5,-462 158.5,-443 232.5,-443 232.5,-462"/>
-<text text-anchor="middle" x="195.5" y="-450" font-family="Helvetica,sans-Serif" font-size="10.00">IVPlotControl</text>
+<g id="a_node18"><a xlink:href="class_i_v_panel_control.html" target="_top" xlink:title="A panel control which can be styled with emboss etc.">
+<polygon fill="white" stroke="#666666" points="236.5,-499 154.5,-499 154.5,-480 236.5,-480 236.5,-499"/>
+<text text-anchor="middle" x="195.5" y="-487" font-family="Helvetica,sans-Serif" font-size="10.00">IVPanelControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node18 -->
 <g id="edge17" class="edge">
 <title>Node1&#45;&gt;Node18</title>
-<path fill="none" stroke="#63b8ff" d="M46.38,-543.42C57.92,-522.14 79.06,-489.23 107,-471.5 122.23,-461.84 141.62,-457.03 158.28,-454.66"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="43.29,-541.77 41.8,-552.26 49.51,-544.99 43.29,-541.77"/>
+<path fill="none" stroke="#63b8ff" d="M54.29,-545.9C67.7,-533.61 87.13,-517.81 107,-508.5 121.64,-501.64 138.83,-497.22 154.07,-494.39"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="51.99,-543.25 47.14,-552.67 56.8,-548.34 51.99,-543.25"/>
 </g>
 <!-- Node19 -->
 <g id="node19" class="node">
 <title>Node19</title>
-<g id="a_node19"><a xlink:href="class_i_v_scope_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable oscilloscope control.">
-<polygon fill="white" stroke="#666666" points="261.5,-424.5 129.5,-424.5 129.5,-394.5 261.5,-394.5 261.5,-424.5"/>
-<text text-anchor="start" x="137.5" y="-412.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVScopeControl&lt; MAXNC,</text>
-<text text-anchor="middle" x="195.5" y="-401.5" font-family="Helvetica,sans-Serif" font-size="10.00"> MAXBUF &gt;</text>
+<g id="a_node19"><a xlink:href="class_i_v_plot_control.html" target="_top" xlink:title="A vector plot to display functions and waveforms.">
+<polygon fill="white" stroke="#666666" points="232.5,-462 158.5,-462 158.5,-443 232.5,-443 232.5,-462"/>
+<text text-anchor="middle" x="195.5" y="-450" font-family="Helvetica,sans-Serif" font-size="10.00">IVPlotControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node19 -->
 <g id="edge18" class="edge">
 <title>Node1&#45;&gt;Node19</title>
-<path fill="none" stroke="#63b8ff" d="M42.19,-543.01C51.18,-514.44 71.42,-462.95 107,-434.5 113.54,-429.27 121.12,-425.14 129.04,-421.87"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="38.93,-541.69 39.44,-552.27 45.64,-543.68 38.93,-541.69"/>
+<path fill="none" stroke="#63b8ff" d="M46.38,-543.42C57.92,-522.14 79.06,-489.23 107,-471.5 122.23,-461.84 141.62,-457.03 158.28,-454.66"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="43.29,-541.77 41.8,-552.26 49.51,-544.99 43.29,-541.77"/>
 </g>
 <!-- Node20 -->
 <g id="node20" class="node">
 <title>Node20</title>
-<g id="a_node20"><a xlink:href="class_i_v_slider_control.html" target="_top" xlink:title="A vector slider control.">
-<polygon fill="white" stroke="#666666" points="236.5,-376 154.5,-376 154.5,-357 236.5,-357 236.5,-376"/>
-<text text-anchor="middle" x="195.5" y="-364" font-family="Helvetica,sans-Serif" font-size="10.00">IVSliderControl</text>
+<g id="a_node20"><a xlink:href="class_i_v_scope_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable oscilloscope control.">
+<polygon fill="white" stroke="#666666" points="261.5,-424.5 129.5,-424.5 129.5,-394.5 261.5,-394.5 261.5,-424.5"/>
+<text text-anchor="start" x="137.5" y="-412.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVScopeControl&lt; MAXNC,</text>
+<text text-anchor="middle" x="195.5" y="-401.5" font-family="Helvetica,sans-Serif" font-size="10.00"> MAXBUF &gt;</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node20 -->
 <g id="edge19" class="edge">
 <title>Node1&#45;&gt;Node20</title>
-<path fill="none" stroke="#63b8ff" d="M38.51,-542.53C43.26,-505.01 58.73,-426.47 107,-385.5 120.04,-374.44 138.03,-369.37 154.3,-367.19"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="35.07,-541.74 37.44,-552.07 42.03,-542.52 35.07,-541.74"/>
+<path fill="none" stroke="#63b8ff" d="M42.19,-543.01C51.18,-514.44 71.42,-462.95 107,-434.5 113.54,-429.27 121.12,-425.14 129.04,-421.87"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="38.93,-541.69 39.44,-552.27 45.64,-543.68 38.93,-541.69"/>
 </g>
 <!-- Node21 -->
 <g id="node21" class="node">
 <title>Node21</title>
-<g id="a_node21"><a xlink:href="class_i_v_spectrum_analyzer_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable spectrum analyzer controlDerived from work by Alex Harker and Matthew...">
-<polygon fill="white" stroke="#666666" points="268.5,-338.5 122.5,-338.5 122.5,-308.5 268.5,-308.5 268.5,-338.5"/>
-<text text-anchor="start" x="130.5" y="-326.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVSpectrumAnalyzerControl</text>
-<text text-anchor="middle" x="195.5" y="-315.5" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; MAXNC, MAX_FFT_SIZE &gt;</text>
+<g id="a_node21"><a xlink:href="class_i_v_slider_control.html" target="_top" xlink:title="A vector slider control.">
+<polygon fill="white" stroke="#666666" points="236.5,-376 154.5,-376 154.5,-357 236.5,-357 236.5,-376"/>
+<text text-anchor="middle" x="195.5" y="-364" font-family="Helvetica,sans-Serif" font-size="10.00">IVSliderControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node21 -->
 <g id="edge20" class="edge">
 <title>Node1&#45;&gt;Node21</title>
+<path fill="none" stroke="#63b8ff" d="M38.51,-542.53C43.26,-505.01 58.73,-426.47 107,-385.5 120.04,-374.44 138.03,-369.37 154.3,-367.19"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="35.07,-541.74 37.44,-552.07 42.03,-542.52 35.07,-541.74"/>
+</g>
+<!-- Node23 -->
+<g id="node23" class="node">
+<title>Node23</title>
+<g id="a_node23"><a xlink:href="class_i_v_spectrum_analyzer_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable spectrum analyzer controlDerived from work by Alex Harker and Matthew...">
+<polygon fill="white" stroke="#666666" points="268.5,-338.5 122.5,-338.5 122.5,-308.5 268.5,-308.5 268.5,-338.5"/>
+<text text-anchor="start" x="130.5" y="-326.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVSpectrumAnalyzerControl</text>
+<text text-anchor="middle" x="195.5" y="-315.5" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; MAXNC, MAX_FFT_SIZE &gt;</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node23 -->
+<g id="edge22" class="edge">
+<title>Node1&#45;&gt;Node23</title>
 <path fill="none" stroke="#63b8ff" d="M37.17,-542.24C39.7,-499.3 51.59,-401.81 107,-348.5 111.44,-344.23 116.56,-340.68 122.04,-337.73"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="33.67,-542.04 36.72,-552.19 40.67,-542.36 33.67,-542.04"/>
 </g>
-<!-- Node22 -->
-<g id="node22" class="node">
-<title>Node22</title>
-<g id="a_node22"><a xlink:href="class_i_v_switch_control.html" target="_top" xlink:title="A vector switch control.">
+<!-- Node24 -->
+<g id="node24" class="node">
+<title>Node24</title>
+<g id="a_node24"><a xlink:href="class_i_v_switch_control.html" target="_top" xlink:title="A vector switch control.">
 <polygon fill="white" stroke="#666666" points="239,-290 152,-290 152,-271 239,-271 239,-290"/>
 <text text-anchor="middle" x="195.5" y="-278" font-family="Helvetica,sans-Serif" font-size="10.00">IVSwitchControl</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node22 -->
-<g id="edge21" class="edge">
-<title>Node1&#45;&gt;Node22</title>
+<!-- Node1&#45;&gt;Node24 -->
+<g id="edge23" class="edge">
+<title>Node1&#45;&gt;Node24</title>
 <path fill="none" stroke="#63b8ff" d="M39.32,-542.2C47.22,-485.59 71.41,-333.45 107,-299.5 118.92,-288.13 135.97,-282.91 151.86,-280.71"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="35.85,-541.7 37.97,-552.09 42.79,-542.65 35.85,-541.7"/>
 </g>
-<!-- Node25 -->
-<g id="node25" class="node">
-<title>Node25</title>
-<g id="a_node25"><a xlink:href="class_i_v_tab_page.html" target="_top" xlink:title="A control used as the base class for a tabbed page of subcontrols.">
+<!-- Node27 -->
+<g id="node27" class="node">
+<title>Node27</title>
+<g id="a_node27"><a xlink:href="class_i_v_tab_page.html" target="_top" xlink:title="A control used as the base class for a tabbed page of subcontrols.">
 <polygon fill="white" stroke="#666666" points="228,-253 163,-253 163,-234 228,-234 228,-253"/>
 <text text-anchor="middle" x="195.5" y="-241" font-family="Helvetica,sans-Serif" font-size="10.00">IVTabPage</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node25 -->
-<g id="edge24" class="edge">
-<title>Node1&#45;&gt;Node25</title>
+<!-- Node1&#45;&gt;Node27 -->
+<g id="edge26" class="edge">
+<title>Node1&#45;&gt;Node27</title>
 <path fill="none" stroke="#63b8ff" d="M38.57,-542.13C45.01,-480.14 66.73,-302.12 107,-262.5 121.52,-248.22 144.09,-243.58 162.67,-242.45"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="35.1,-541.7 37.58,-552 42.06,-542.4 35.1,-541.7"/>
-</g>
-<!-- Node26 -->
-<g id="node26" class="node">
-<title>Node26</title>
-<g id="a_node26"><a xlink:href="class_i_v_tab_switch_control.html" target="_top" xlink:title="A vector &quot;tab&quot; multi switch control.">
-<polygon fill="white" stroke="#666666" points="247.5,-216 143.5,-216 143.5,-197 247.5,-197 247.5,-216"/>
-<text text-anchor="middle" x="195.5" y="-204" font-family="Helvetica,sans-Serif" font-size="10.00">IVTabSwitchControl</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node26 -->
-<g id="edge25" class="edge">
-<title>Node1&#45;&gt;Node26</title>
-<path fill="none" stroke="#63b8ff" d="M37.97,-542.2C43.04,-475.25 61.98,-270.89 107,-225.5 116.63,-215.79 129.98,-210.51 143.36,-207.76"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="34.48,-541.93 37.25,-552.16 41.47,-542.44 34.48,-541.93"/>
 </g>
 <!-- Node28 -->
 <g id="node28" class="node">
 <title>Node28</title>
-<g id="a_node28"><a xlink:href="class_i_v_tabbed_pages_control.html" target="_top" xlink:title="A control to manage tabbed pages of sub controls Basic usage example:">
-<polygon fill="white" stroke="#666666" points="254,-179 137,-179 137,-160 254,-160 254,-179"/>
-<text text-anchor="middle" x="195.5" y="-167" font-family="Helvetica,sans-Serif" font-size="10.00">IVTabbedPagesControl</text>
+<g id="a_node28"><a xlink:href="class_i_v_tab_switch_control.html" target="_top" xlink:title="A vector &quot;tab&quot; multi switch control.">
+<polygon fill="white" stroke="#666666" points="247.5,-216 143.5,-216 143.5,-197 247.5,-197 247.5,-216"/>
+<text text-anchor="middle" x="195.5" y="-204" font-family="Helvetica,sans-Serif" font-size="10.00">IVTabSwitchControl</text>
 </a>
 </g>
 </g>
 <!-- Node1&#45;&gt;Node28 -->
 <g id="edge27" class="edge">
 <title>Node1&#45;&gt;Node28</title>
+<path fill="none" stroke="#63b8ff" d="M37.97,-542.2C43.04,-475.25 61.98,-270.89 107,-225.5 116.63,-215.79 129.98,-210.51 143.36,-207.76"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="34.48,-541.93 37.25,-552.16 41.47,-542.44 34.48,-541.93"/>
+</g>
+<!-- Node30 -->
+<g id="node30" class="node">
+<title>Node30</title>
+<g id="a_node30"><a xlink:href="class_i_v_tabbed_pages_control.html" target="_top" xlink:title="A control to manage tabbed pages of sub controls Basic usage example:">
+<polygon fill="white" stroke="#666666" points="254,-179 137,-179 137,-160 254,-160 254,-179"/>
+<text text-anchor="middle" x="195.5" y="-167" font-family="Helvetica,sans-Serif" font-size="10.00">IVTabbedPagesControl</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node30 -->
+<g id="edge29" class="edge">
+<title>Node1&#45;&gt;Node30</title>
 <path fill="none" stroke="#63b8ff" d="M37.49,-542.24C41.29,-470.6 57.22,-239.69 107,-188.5 115.02,-180.25 125.71,-175.19 136.87,-172.15"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="34,-542.01 37,-552.17 40.99,-542.36 34,-542.01"/>
 </g>
-<!-- Node29 -->
-<g id="node29" class="node">
-<title>Node29</title>
-<g id="a_node29"><a xlink:href="class_i_v_track_control_base.html" target="_top" xlink:title="A base class for mult&#45;strip/track controls, such as multi&#45;sliders, meters Track refers to the channel...">
+<!-- Node31 -->
+<g id="node31" class="node">
+<title>Node31</title>
+<g id="a_node31"><a xlink:href="class_i_v_track_control_base.html" target="_top" xlink:title="A base class for mult&#45;strip/track controls, such as multi&#45;sliders, meters Track refers to the channel...">
 <polygon fill="white" stroke="#666666" points="247.5,-142 143.5,-142 143.5,-123 247.5,-123 247.5,-142"/>
 <text text-anchor="middle" x="195.5" y="-130" font-family="Helvetica,sans-Serif" font-size="10.00">IVTrackControlBase</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node29 -->
-<g id="edge28" class="edge">
-<title>Node1&#45;&gt;Node29</title>
+<!-- Node1&#45;&gt;Node31 -->
+<g id="edge30" class="edge">
+<title>Node1&#45;&gt;Node31</title>
 <path fill="none" stroke="#63b8ff" d="M37.09,-542.63C39.66,-466.98 52.35,-208.63 107,-151.5 116.46,-141.61 129.75,-136.28 143.13,-133.54"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="33.6,-542.23 36.79,-552.34 40.6,-542.45 33.6,-542.23"/>
 </g>
-<!-- Node38 -->
-<g id="node38" class="node">
-<title>Node38</title>
-<g id="a_node38"><a xlink:href="class_i_v_x_y_pad_control.html" target="_top" xlink:title="A vector XY Pad slider control.">
+<!-- Node40 -->
+<g id="node40" class="node">
+<title>Node40</title>
+<g id="a_node40"><a xlink:href="class_i_v_x_y_pad_control.html" target="_top" xlink:title="A vector XY Pad slider control.">
 <polygon fill="white" stroke="#666666" points="239.5,-105 151.5,-105 151.5,-86 239.5,-86 239.5,-105"/>
 <text text-anchor="middle" x="195.5" y="-93" font-family="Helvetica,sans-Serif" font-size="10.00">IVXYPadControl</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node38 -->
-<g id="edge38" class="edge">
-<title>Node1&#45;&gt;Node38</title>
+<!-- Node1&#45;&gt;Node40 -->
+<g id="edge40" class="edge">
+<title>Node1&#45;&gt;Node40</title>
 <path fill="none" stroke="#63b8ff" d="M36.77,-542.33C38.24,-462.01 47.62,-177.43 107,-114.5 118.31,-102.52 135.25,-97.2 151.23,-95.08"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="33.27,-542.21 36.61,-552.26 40.27,-542.32 33.27,-542.21"/>
 </g>
@@ -458,176 +458,206 @@ var sectionId = 'dynsection-0';
 <path fill="none" stroke="#63b8ff" d="M250.06,-822.5C272.81,-822.5 299.5,-822.5 323.18,-822.5"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="250.07,-819 240.07,-822.5 250.07,-826 250.07,-819"/>
 </g>
-<!-- Node23 -->
-<g id="node23" class="node">
-<title>Node23</title>
-<g id="a_node23"><a xlink:href="class_i_v_slide_switch_control.html" target="_top" xlink:title="A switch with a slide animation when clicked.">
+<!-- Node14 -->
+<g id="node14" class="node">
+<title>Node14</title>
+<g id="a_node14"><a xlink:href="class_i_v_knob_control_with_marks.html" target="_top" xlink:title="A vector knob control with marks (ticks) and optional labels drawn around its track.">
+<polygon fill="white" stroke="#666666" points="450,-647 324,-647 324,-628 450,-628 450,-647"/>
+<text text-anchor="middle" x="387" y="-635" font-family="Helvetica,sans-Serif" font-size="10.00">IVKnobControlWithMarks</text>
+</a>
+</g>
+</g>
+<!-- Node13&#45;&gt;Node14 -->
+<g id="edge13" class="edge">
+<title>Node13&#45;&gt;Node14</title>
+<path fill="none" stroke="#63b8ff" d="M247.24,-637.5C270.74,-637.5 298.88,-637.5 323.66,-637.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="247.28,-634 237.28,-637.5 247.28,-641 247.28,-634"/>
+</g>
+<!-- Node22 -->
+<g id="node22" class="node">
+<title>Node22</title>
+<g id="a_node22"><a xlink:href="class_i_v_slider_control_with_marks.html" target="_top" xlink:title="A vector slider control with marks (ticks) and optional labels drawn beside its track.">
+<polygon fill="white" stroke="#666666" points="451,-376 323,-376 323,-357 451,-357 451,-376"/>
+<text text-anchor="middle" x="387" y="-364" font-family="Helvetica,sans-Serif" font-size="10.00">IVSliderControlWithMarks</text>
+</a>
+</g>
+</g>
+<!-- Node21&#45;&gt;Node22 -->
+<g id="edge21" class="edge">
+<title>Node21&#45;&gt;Node22</title>
+<path fill="none" stroke="#63b8ff" d="M247.97,-366.5C271.03,-366.5 298.45,-366.5 322.75,-366.5"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="248.2,-363 238.2,-366.5 248.2,-370 248.2,-363"/>
+</g>
+<!-- Node25 -->
+<g id="node25" class="node">
+<title>Node25</title>
+<g id="a_node25"><a xlink:href="class_i_v_slide_switch_control.html" target="_top" xlink:title="A switch with a slide animation when clicked.">
 <polygon fill="white" stroke="#666666" points="441.5,-327 332.5,-327 332.5,-308 441.5,-308 441.5,-327"/>
 <text text-anchor="middle" x="387" y="-315" font-family="Helvetica,sans-Serif" font-size="10.00">IVSlideSwitchControl</text>
 </a>
 </g>
 </g>
-<!-- Node22&#45;&gt;Node23 -->
-<g id="edge22" class="edge">
-<title>Node22&#45;&gt;Node23</title>
+<!-- Node24&#45;&gt;Node25 -->
+<g id="edge24" class="edge">
+<title>Node24&#45;&gt;Node25</title>
 <path fill="none" stroke="#63b8ff" d="M250.06,-290.96C276.65,-296.15 308.61,-302.39 334.86,-307.51"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="251,-287.57 240.51,-289.09 249.66,-294.45 251,-287.57"/>
 </g>
-<!-- Node24 -->
-<g id="node24" class="node">
-<title>Node24</title>
-<g id="a_node24"><a xlink:href="class_i_v_toggle_control.html" target="_top" xlink:title="A vector toggle control.">
+<!-- Node26 -->
+<g id="node26" class="node">
+<title>Node26</title>
+<g id="a_node26"><a xlink:href="class_i_v_toggle_control.html" target="_top" xlink:title="A vector toggle control.">
 <polygon fill="white" stroke="#666666" points="430,-290 344,-290 344,-271 430,-271 430,-290"/>
 <text text-anchor="middle" x="387" y="-278" font-family="Helvetica,sans-Serif" font-size="10.00">IVToggleControl</text>
 </a>
 </g>
 </g>
-<!-- Node22&#45;&gt;Node24 -->
-<g id="edge23" class="edge">
-<title>Node22&#45;&gt;Node24</title>
+<!-- Node24&#45;&gt;Node26 -->
+<g id="edge25" class="edge">
+<title>Node24&#45;&gt;Node26</title>
 <path fill="none" stroke="#63b8ff" d="M250.42,-280.5C279.98,-280.5 316.09,-280.5 343.61,-280.5"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="250.54,-277 240.54,-280.5 250.54,-284 250.54,-277"/>
 </g>
-<!-- Node27 -->
-<g id="node27" class="node">
-<title>Node27</title>
-<g id="a_node27"><a xlink:href="class_i_v_radio_button_control.html" target="_top" xlink:title="A vector &quot;radio buttons&quot; switch control.">
+<!-- Node29 -->
+<g id="node29" class="node">
+<title>Node29</title>
+<g id="a_node29"><a xlink:href="class_i_v_radio_button_control.html" target="_top" xlink:title="A vector &quot;radio buttons&quot; switch control.">
 <polygon fill="white" stroke="#666666" points="442,-253 332,-253 332,-234 442,-234 442,-253"/>
 <text text-anchor="middle" x="387" y="-241" font-family="Helvetica,sans-Serif" font-size="10.00">IVRadioButtonControl</text>
 </a>
 </g>
 </g>
-<!-- Node26&#45;&gt;Node27 -->
-<g id="edge26" class="edge">
-<title>Node26&#45;&gt;Node27</title>
+<!-- Node28&#45;&gt;Node29 -->
+<g id="edge28" class="edge">
+<title>Node28&#45;&gt;Node29</title>
 <path fill="none" stroke="#63b8ff" d="M258.42,-218.59C283.23,-223.43 311.48,-228.95 335.08,-233.56"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="259.25,-215.19 248.77,-216.71 257.91,-222.06 259.25,-215.19"/>
-</g>
-<!-- Node30 -->
-<g id="node30" class="node">
-<title>Node30</title>
-<g id="a_node30"><a xlink:href="class_i_v_meter_control.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="454,-216 320,-216 320,-197 454,-197 454,-216"/>
-<text text-anchor="middle" x="387" y="-204" font-family="Helvetica,sans-Serif" font-size="10.00">IVMeterControl&lt; MAXNC &gt;</text>
-</a>
-</g>
-</g>
-<!-- Node29&#45;&gt;Node30 -->
-<g id="edge29" class="edge">
-<title>Node29&#45;&gt;Node30</title>
-<path fill="none" stroke="#63b8ff" d="M258.89,-141.31C267.63,-143.88 276.26,-147.21 284,-151.5 304.06,-162.63 300.23,-176.85 320,-188.5 325.42,-191.7 331.43,-194.34 337.54,-196.53"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="259.85,-137.94 249.29,-138.82 258.09,-144.72 259.85,-137.94"/>
 </g>
 <!-- Node32 -->
 <g id="node32" class="node">
 <title>Node32</title>
 <g id="a_node32"><a xlink:href="class_i_v_meter_control.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="454,-216 320,-216 320,-197 454,-197 454,-216"/>
+<text text-anchor="middle" x="387" y="-204" font-family="Helvetica,sans-Serif" font-size="10.00">IVMeterControl&lt; MAXNC &gt;</text>
+</a>
+</g>
+</g>
+<!-- Node31&#45;&gt;Node32 -->
+<g id="edge31" class="edge">
+<title>Node31&#45;&gt;Node32</title>
+<path fill="none" stroke="#63b8ff" d="M258.89,-141.31C267.63,-143.88 276.26,-147.21 284,-151.5 304.06,-162.63 300.23,-176.85 320,-188.5 325.42,-191.7 331.43,-194.34 337.54,-196.53"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="259.85,-137.94 249.29,-138.82 258.09,-144.72 259.85,-137.94"/>
+</g>
+<!-- Node34 -->
+<g id="node34" class="node">
+<title>Node34</title>
+<g id="a_node34"><a xlink:href="class_i_v_meter_control.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="439,-179 335,-179 335,-160 439,-160 439,-179"/>
 <text text-anchor="middle" x="387" y="-167" font-family="Helvetica,sans-Serif" font-size="10.00">IVMeterControl&lt; 1 &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node29&#45;&gt;Node32 -->
-<g id="edge31" class="edge">
-<title>Node29&#45;&gt;Node32</title>
+<!-- Node31&#45;&gt;Node34 -->
+<g id="edge33" class="edge">
+<title>Node31&#45;&gt;Node34</title>
 <path fill="none" stroke="#63b8ff" d="M258.42,-144.59C283.23,-149.43 311.48,-154.95 335.08,-159.56"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="259.25,-141.19 248.77,-142.71 257.91,-148.06 259.25,-141.19"/>
 </g>
-<!-- Node33 -->
-<g id="node33" class="node">
-<title>Node33</title>
-<g id="a_node33"><a xlink:href="class_i_v_multi_slider_control.html" target="_top" xlink:title=" ">
+<!-- Node35 -->
+<g id="node35" class="node">
+<title>Node35</title>
+<g id="a_node35"><a xlink:href="class_i_v_multi_slider_control.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="449.5,-142 324.5,-142 324.5,-123 449.5,-123 449.5,-142"/>
 <text text-anchor="middle" x="387" y="-130" font-family="Helvetica,sans-Serif" font-size="10.00">IVMultiSliderControl&lt; 1 &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node29&#45;&gt;Node33 -->
-<g id="edge32" class="edge">
-<title>Node29&#45;&gt;Node33</title>
+<!-- Node31&#45;&gt;Node35 -->
+<g id="edge34" class="edge">
+<title>Node31&#45;&gt;Node35</title>
 <path fill="none" stroke="#63b8ff" d="M259.13,-132.5C280.06,-132.5 303.36,-132.5 324.22,-132.5"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="259.3,-129 249.29,-132.5 259.29,-136 259.3,-129"/>
 </g>
-<!-- Node34 -->
-<g id="node34" class="node">
-<title>Node34</title>
-<g id="a_node34"><a xlink:href="class_i_v_meter_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable meter control, linear or log response.">
+<!-- Node36 -->
+<g id="node36" class="node">
+<title>Node36</title>
+<g id="a_node36"><a xlink:href="class_i_v_meter_control.html" target="_top" xlink:title="Vectorial multi&#45;channel capable meter control, linear or log response.">
 <polygon fill="white" stroke="#666666" points="454,-105 320,-105 320,-86 454,-86 454,-105"/>
 <text text-anchor="middle" x="387" y="-93" font-family="Helvetica,sans-Serif" font-size="10.00">IVMeterControl&lt; MAXNC &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node29&#45;&gt;Node34 -->
-<g id="edge33" class="edge">
-<title>Node29&#45;&gt;Node34</title>
+<!-- Node31&#45;&gt;Node36 -->
+<g id="edge35" class="edge">
+<title>Node31&#45;&gt;Node36</title>
 <path fill="none" stroke="#63b8ff" d="M258.42,-120.41C283.23,-115.57 311.48,-110.05 335.08,-105.44"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="257.91,-116.94 248.77,-122.29 259.25,-123.81 257.91,-116.94"/>
 </g>
-<!-- Node35 -->
-<g id="node35" class="node">
-<title>Node35</title>
-<g id="a_node35"><a xlink:href="class_i_v_multi_slider_control.html" target="_top" xlink:title="A vectorial multi&#45;slider control.">
+<!-- Node37 -->
+<g id="node37" class="node">
+<title>Node37</title>
+<g id="a_node37"><a xlink:href="class_i_v_multi_slider_control.html" target="_top" xlink:title="A vectorial multi&#45;slider control.">
 <polygon fill="white" stroke="#666666" points="438.5,-67.5 335.5,-67.5 335.5,-37.5 438.5,-37.5 438.5,-67.5"/>
 <text text-anchor="start" x="343.5" y="-55.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVMultiSliderControl</text>
 <text text-anchor="middle" x="387" y="-44.5" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; MAXNC &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node29&#45;&gt;Node35 -->
-<g id="edge35" class="edge">
-<title>Node29&#45;&gt;Node35</title>
+<!-- Node31&#45;&gt;Node37 -->
+<g id="edge37" class="edge">
+<title>Node31&#45;&gt;Node37</title>
 <path fill="none" stroke="#63b8ff" d="M258.94,-124.56C267.67,-122.07 276.28,-118.79 284,-114.5 304.33,-103.19 300.55,-89.26 320,-76.5 324.89,-73.29 330.27,-70.44 335.78,-67.93"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="258.2,-121.14 249.34,-126.96 259.89,-127.93 258.2,-121.14"/>
 </g>
-<!-- Node37 -->
-<g id="node37" class="node">
-<title>Node37</title>
-<g id="a_node37"><a xlink:href="class_i_v_range_slider_control.html" target="_top" xlink:title="A vector range slider control, with two handles.">
+<!-- Node39 -->
+<g id="node39" class="node">
+<title>Node39</title>
+<g id="a_node39"><a xlink:href="class_i_v_range_slider_control.html" target="_top" xlink:title="A vector range slider control, with two handles.">
 <polygon fill="white" stroke="#666666" points="442,-19 332,-19 332,0 442,0 442,-19"/>
 <text text-anchor="middle" x="387" y="-7" font-family="Helvetica,sans-Serif" font-size="10.00">IVRangeSliderControl</text>
 </a>
 </g>
 </g>
-<!-- Node29&#45;&gt;Node37 -->
-<g id="edge37" class="edge">
-<title>Node29&#45;&gt;Node37</title>
+<!-- Node31&#45;&gt;Node39 -->
+<g id="edge39" class="edge">
+<title>Node31&#45;&gt;Node39</title>
 <path fill="none" stroke="#63b8ff" d="M258.71,-127.56C267.88,-124.69 276.68,-120.52 284,-114.5 315.99,-88.17 289.05,-56.05 320,-28.5 324.19,-24.77 329.06,-21.78 334.23,-19.36"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="258.12,-124.09 249.31,-129.97 259.86,-130.87 258.12,-124.09"/>
 </g>
-<!-- Node31 -->
-<g id="node31" class="node">
-<title>Node31</title>
-<g id="a_node31"><a xlink:href="class_i_v_peak_avg_meter_control.html" target="_top" xlink:title=" ">
+<!-- Node33 -->
+<g id="node33" class="node">
+<title>Node33</title>
+<g id="a_node33"><a xlink:href="class_i_v_peak_avg_meter_control.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="633,-160 490,-160 490,-141 633,-141 633,-160"/>
 <text text-anchor="middle" x="561.5" y="-148" font-family="Helvetica,sans-Serif" font-size="10.00">IVPeakAvgMeterControl&lt; 1 &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node30&#45;&gt;Node31 -->
-<g id="edge30" class="edge">
-<title>Node30&#45;&gt;Node31</title>
+<!-- Node32&#45;&gt;Node33 -->
+<g id="edge32" class="edge">
+<title>Node32&#45;&gt;Node33</title>
 <path fill="none" stroke="#63b8ff" d="M437.31,-193.5C442.95,-191.88 448.61,-190.19 454,-188.5 481.72,-179.79 512.98,-168.45 534.43,-160.43"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="436.67,-190.04 427.99,-196.11 438.57,-196.78 436.67,-190.04"/>
 </g>
-<!-- Node34&#45;&gt;Node31 -->
-<g id="edge34" class="edge">
-<title>Node34&#45;&gt;Node31</title>
+<!-- Node36&#45;&gt;Node33 -->
+<g id="edge36" class="edge">
+<title>Node36&#45;&gt;Node33</title>
 <path fill="none" stroke="#63b8ff" d="M434.56,-108.62C441.1,-110.54 447.73,-112.54 454,-114.5 480.64,-122.83 510.75,-133.09 532.14,-140.52"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="435.74,-105.31 425.17,-105.88 433.79,-112.04 435.74,-105.31"/>
 </g>
-<!-- Node36 -->
-<g id="node36" class="node">
-<title>Node36</title>
-<g id="a_node36"><a xlink:href="class_i_v_multi_toggle_control.html" target="_top" xlink:title="A vectorial multi&#45;toggle control, could be used for a trigger in a step sequencer or tarnce gate.">
+<!-- Node38 -->
+<g id="node38" class="node">
+<title>Node38</title>
+<g id="a_node38"><a xlink:href="class_i_v_multi_toggle_control.html" target="_top" xlink:title="A vectorial multi&#45;toggle control, could be used for a trigger in a step sequencer or tarnce gate.">
 <polygon fill="white" stroke="#666666" points="615,-67.5 508,-67.5 508,-37.5 615,-37.5 615,-67.5"/>
 <text text-anchor="start" x="516" y="-55.5" font-family="Helvetica,sans-Serif" font-size="10.00">IVMultiToggleControl</text>
 <text text-anchor="middle" x="561.5" y="-44.5" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; MAXNC &gt;</text>
 </a>
 </g>
 </g>
-<!-- Node35&#45;&gt;Node36 -->
-<g id="edge36" class="edge">
-<title>Node35&#45;&gt;Node36</title>
+<!-- Node37&#45;&gt;Node38 -->
+<g id="edge38" class="edge">
+<title>Node37&#45;&gt;Node38</title>
 <path fill="none" stroke="#63b8ff" d="M450.28,-52.5C469.08,-52.5 489.52,-52.5 507.65,-52.5"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="450.34,-49 440.34,-52.5 450.34,-56 450.34,-49"/>
 </g>

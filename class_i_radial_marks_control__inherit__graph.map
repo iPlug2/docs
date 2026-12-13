@@ -1,0 +1,5 @@
+<map id="IRadialMarksControl" name="IRadialMarksControl">
+<area shape="rect" id="node1" title="A control that only draws marks and labels around an arc, for example behind a bitmap or SVG knob." alt="" coords="21,79,160,104"/>
+<area shape="rect" id="node2" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="5,5,72,31"/>
+<area shape="rect" id="node3" href="$class_i_marks_base.html" title="A base interface to be combined with IControl, for controls that draw marks and labels along a track." alt="" coords="97,5,189,31"/>
+</map>

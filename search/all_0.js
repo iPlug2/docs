@@ -30,15 +30,16 @@ var searchData=
   ['assignparamnametooltips_27',['AssignParamNameToolTips',['../class_i_graphics.html#ab85cd88a85e584e1085aa0e8179a8985',1,'IGraphics']]],
   ['attachbackground_28',['AttachBackground',['../class_i_graphics.html#ad9cbb8ba852ff39e505e0173bbd6ce3f',1,'IGraphics']]],
   ['attachbubblecontrol_29',['AttachBubbleControl',['../class_i_graphics.html#a6b0a205e6e3326fdb87dafec233f39eb',1,'IGraphics::AttachBubbleControl(const IText &amp;text=DEFAULT_TEXT)'],['../class_i_graphics.html#a865292a6b32206b23e714277a7d14476',1,'IGraphics::AttachBubbleControl(IBubbleControl *pControl)']]],
-  ['attachcolorpickercontrol_30',['AttachColorPickerControl',['../class_i_graphics.html#ad1a6259565561985c5931d6970eed27f',1,'IGraphics::AttachColorPickerControl(IColorPickerControl *pControl)'],['../class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f',1,'IGraphics::AttachColorPickerControl(const IText &amp;text=DEFAULT_TEXT, bool showAlpha=true)']]],
+  ['attachcolorpickercontrol_30',['AttachColorPickerControl',['../class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f',1,'IGraphics::AttachColorPickerControl(const IText &amp;text=DEFAULT_TEXT, bool showAlpha=true)'],['../class_i_graphics.html#ad1a6259565561985c5931d6970eed27f',1,'IGraphics::AttachColorPickerControl(IColorPickerControl *pControl)']]],
   ['attachcontrol_31',['AttachControl',['../class_i_graphics.html#afbca10b1912ddc855b7fc9d9a24a5c91',1,'IGraphics']]],
-  ['attachcornerresizer_32',['AttachCornerResizer',['../class_i_graphics.html#a3604cb25338d7648292d9ad14a9d278b',1,'IGraphics::AttachCornerResizer(ICornerResizerControl *pControl, EUIResizerMode sizeMode=EUIResizerMode::Scale, bool layoutOnResize=false)'],['../class_i_graphics.html#a4faebebfe5235e2b0ccb07369b693685',1,'IGraphics::AttachCornerResizer(EUIResizerMode sizeMode=EUIResizerMode::Scale, bool layoutOnResize=false, const IColor &amp;color=COLOR_TRANSLUCENT, const IColor &amp;mouseOverColor=COLOR_BLACK, const IColor &amp;dragColor=COLOR_BLACK, float size=20.f)']]],
+  ['attachcornerresizer_32',['AttachCornerResizer',['../class_i_graphics.html#a4faebebfe5235e2b0ccb07369b693685',1,'IGraphics::AttachCornerResizer(EUIResizerMode sizeMode=EUIResizerMode::Scale, bool layoutOnResize=false, const IColor &amp;color=COLOR_TRANSLUCENT, const IColor &amp;mouseOverColor=COLOR_BLACK, const IColor &amp;dragColor=COLOR_BLACK, float size=20.f)'],['../class_i_graphics.html#a3604cb25338d7648292d9ad14a9d278b',1,'IGraphics::AttachCornerResizer(ICornerResizerControl *pControl, EUIResizerMode sizeMode=EUIResizerMode::Scale, bool layoutOnResize=false)']]],
   ['attachgesturerecognizer_33',['AttachGestureRecognizer',['../class_i_graphics.html#a50390d533f1478ce1373ff601479cb80',1,'IGraphics::AttachGestureRecognizer()'],['../class_i_control.html#a5f1816c23f0834d817db7bed4e6d9c09',1,'IControl::AttachGestureRecognizer()']]],
   ['attachgesturerecognizertoregion_34',['AttachGestureRecognizerToRegion',['../class_i_graphics.html#a447a30912b3c5aa549a97ee7e428ccaf',1,'IGraphics']]],
   ['attachicontrol_35',['AttachIControl',['../class_i_vector_base.html#aaeaad70c3715e71344c9e589461483c8',1,'IVectorBase::AttachIControl()'],['../class_i_bitmap_base.html#a27163a7556c256ae8e8d90aac77ebfc6',1,'IBitmapBase::AttachIControl()']]],
-  ['attachpanelbackground_36',['AttachPanelBackground',['../class_i_graphics.html#aa37cec0943d5c96aef081ea41cb09cac',1,'IGraphics']]],
-  ['attachplatformview_37',['AttachPlatformView',['../class_i_graphics.html#a2a9f1910bcfa973e87e60f886470f3b3',1,'IGraphics']]],
-  ['attachpopupmenucontrol_38',['AttachPopupMenuControl',['../class_i_graphics.html#a11ecdf445769da518b5366ec7e27da36',1,'IGraphics']]],
-  ['attachsvgbackground_39',['AttachSVGBackground',['../class_i_graphics.html#a9b48a5fb56729b8e15a3a204de1250ac',1,'IGraphics']]],
-  ['attachtextentrycontrol_40',['AttachTextEntryControl',['../class_i_graphics.html#a4f57da0dc3b88c6b7c4f7d18b14b3d71',1,'IGraphics']]]
+  ['attachmarkscontrol_36',['AttachMarksControl',['../class_i_marks_base.html#aac44c6a407d36dc5b05d674e85a28316',1,'IMarksBase']]],
+  ['attachpanelbackground_37',['AttachPanelBackground',['../class_i_graphics.html#aa37cec0943d5c96aef081ea41cb09cac',1,'IGraphics']]],
+  ['attachplatformview_38',['AttachPlatformView',['../class_i_graphics.html#a2a9f1910bcfa973e87e60f886470f3b3',1,'IGraphics']]],
+  ['attachpopupmenucontrol_39',['AttachPopupMenuControl',['../class_i_graphics.html#a11ecdf445769da518b5366ec7e27da36',1,'IGraphics']]],
+  ['attachsvgbackground_40',['AttachSVGBackground',['../class_i_graphics.html#a9b48a5fb56729b8e15a3a204de1250ac',1,'IGraphics']]],
+  ['attachtextentrycontrol_41',['AttachTextEntryControl',['../class_i_graphics.html#a4f57da0dc3b88c6b7c4f7d18b14b3d71',1,'IGraphics']]]
 ];

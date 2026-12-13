@@ -1,0 +1,8 @@
+<map id="IVSliderControlWithMarks" name="IVSliderControlWithMarks">
+<area shape="rect" id="node1" title="A vector slider control with marks (ticks) and optional labels drawn beside its track." alt="" coords="116,225,287,251"/>
+<area shape="rect" id="node2" href="$class_i_v_slider_control.html" title="A vector slider control." alt="" coords="84,152,193,177"/>
+<area shape="rect" id="node3" href="$class_i_slider_control_base.html" title="A base class for slider/fader controls, to handle mouse action and Sender." alt="" coords="5,79,136,104"/>
+<area shape="rect" id="node4" href="$class_i_control.html" title="The lowest level base class of an IGraphics control." alt="" coords="37,5,104,31"/>
+<area shape="rect" id="node5" href="$class_i_vector_base.html" title="A base interface to be combined with IControl for vectorial controls &quot;IVControls&quot;,..." alt="" coords="161,79,255,104"/>
+<area shape="rect" id="node6" href="$class_i_marks_base.html" title="A base interface to be combined with IControl, for controls that draw marks and labels along a track." alt="" coords="218,152,310,177"/>
+</map>
