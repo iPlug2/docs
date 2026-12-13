@@ -236,69 +236,73 @@ $(function() {
 <div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="comment">// Callback functions called by JavaScript controller when DSP sends messages</span></div>
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendParameterValueFromDelegate(<span class="keywordtype">int</span> paramIdx, <span class="keywordtype">double</span> normalizedValue)</div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>{</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  gPlug-&gt;SendParameterValueFromDelegate(paramIdx, normalizedValue, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>}</div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span> </div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendControlValueFromDelegate(<span class="keywordtype">int</span> ctrlTag, <span class="keywordtype">double</span> normalizedValue)</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>{</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>  gPlug-&gt;SendControlValueFromDelegate(ctrlTag, normalizedValue);</div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>}</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendControlMsgFromDelegate(<span class="keywordtype">int</span> ctrlTag, <span class="keywordtype">int</span> msgTag, <span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
-<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>{</div>
-<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
-<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>  gPlug-&gt;SendControlMsgFromDelegate(ctrlTag, msgTag, dataSize, pDataPtr);</div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>}</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendArbitraryMsgFromDelegate(<span class="keywordtype">int</span> msgTag, <span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
-<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>{</div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  gPlug-&gt;SendArbitraryMsgFromDelegate(msgTag, dataSize, pDataPtr);</div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>}</div>
-<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendMidiMsgFromDelegate(<span class="keywordtype">int</span> status, <span class="keywordtype">int</span> data1, <span class="keywordtype">int</span> data2)</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>{</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>  <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg{0, (uint8_t)status, (uint8_t)data1, (uint8_t)data2};</div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>  gPlug-&gt;SendMidiMsgFromDelegate(msg);</div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>}</div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span> </div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendSysexMsgFromDelegate(<span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>{</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
-<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>  <a class="code hl_struct" href="struct_i_sys_ex.html">ISysEx</a> msg(0, pDataPtr, dataSize);</div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>  gPlug-&gt;SendSysexMsgFromDelegate(msg);</div>
-<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>}</div>
-<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span> </div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span><span class="keyword">static</span> <span class="keywordtype">void</span> _StartIdleTimer()</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>{</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>  gPlug-&gt;CreateTimer();</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>}</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span><span class="keyword">static</span> <span class="keywordtype">void</span> _OnParentWindowResize(<span class="keywordtype">int</span> width, <span class="keywordtype">int</span> height)</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>{</div>
-<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>  <span class="keywordflow">if</span> (gPlug)</div>
-<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>  {</div>
-<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    gPlug-&gt;OnParentWindowResize(width, height);</div>
-<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>  }</div>
-<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  <span class="keywordflow">if</span> (paramIdx &lt; 0 || paramIdx &gt;= gPlug-&gt;NParams()) <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  <span class="comment">// The split UI has its own parameter objects. Update them before controls</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  <span class="comment">// format their display values; this must not echo a UI change to the DSP.</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  gPlug-&gt;GetParam(paramIdx)-&gt;SetNormalized(normalizedValue);</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  gPlug-&gt;SendParameterValueFromDelegate(paramIdx, normalizedValue, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>}</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendControlValueFromDelegate(<span class="keywordtype">int</span> ctrlTag, <span class="keywordtype">double</span> normalizedValue)</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>{</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>  gPlug-&gt;SendControlValueFromDelegate(ctrlTag, normalizedValue);</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>}</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span> </div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendControlMsgFromDelegate(<span class="keywordtype">int</span> ctrlTag, <span class="keywordtype">int</span> msgTag, <span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>{</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  gPlug-&gt;SendControlMsgFromDelegate(ctrlTag, msgTag, dataSize, pDataPtr);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>}</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendArbitraryMsgFromDelegate(<span class="keywordtype">int</span> msgTag, <span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>{</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>  gPlug-&gt;SendArbitraryMsgFromDelegate(msgTag, dataSize, pDataPtr);</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>}</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendMidiMsgFromDelegate(<span class="keywordtype">int</span> status, <span class="keywordtype">int</span> data1, <span class="keywordtype">int</span> data2)</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>{</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>  <a class="code hl_struct" href="struct_i_midi_msg.html">IMidiMsg</a> msg{0, (uint8_t)status, (uint8_t)data1, (uint8_t)data2};</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  gPlug-&gt;SendMidiMsgFromDelegate(msg);</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>}</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span> </div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><span class="keyword">static</span> <span class="keywordtype">void</span> _SendSysexMsgFromDelegate(<span class="keywordtype">int</span> dataSize, uintptr_t pData)</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>{</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>  <span class="keyword">const</span> uint8_t* pDataPtr = <span class="keyword">reinterpret_cast&lt;</span>uint8_t*<span class="keyword">&gt;</span>(pData);</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>  <a class="code hl_struct" href="struct_i_sys_ex.html">ISysEx</a> msg(0, pDataPtr, dataSize);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>  gPlug-&gt;SendSysexMsgFromDelegate(msg);</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>}</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span><span class="keyword">static</span> <span class="keywordtype">void</span> _StartIdleTimer()</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>{</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>  gPlug-&gt;CreateTimer();</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>}</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span> </div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span><span class="keyword">static</span> <span class="keywordtype">void</span> _OnParentWindowResize(<span class="keywordtype">int</span> width, <span class="keywordtype">int</span> height)</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>{</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>  <span class="keywordflow">if</span> (gPlug)</div>
 <div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>  {</div>
-<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>    <span class="comment">// gPlug not constructed yet — stash the dims so</span></div>
-<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    <span class="comment">// `iplug_fsready()` can replay them once the UI is open.</span></div>
-<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    gPendingParentWindowW = width;</div>
-<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    gPendingParentWindowH = height;</div>
-<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>  }</div>
-<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>}</div>
-<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span> </div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>EMSCRIPTEN_BINDINGS(<a class="code hl_class" href="class_i_plug_wasm_u_i.html">IPlugWasmUI</a>) {</div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  function(<span class="stringliteral">&quot;SPVFD&quot;</span>, &amp;_SendParameterValueFromDelegate);</div>
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  function(<span class="stringliteral">&quot;SCVFD&quot;</span>, &amp;_SendControlValueFromDelegate);</div>
-<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  function(<span class="stringliteral">&quot;SCMFD&quot;</span>, &amp;_SendControlMsgFromDelegate);</div>
-<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  function(<span class="stringliteral">&quot;SAMFD&quot;</span>, &amp;_SendArbitraryMsgFromDelegate);</div>
-<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  function(<span class="stringliteral">&quot;SMMFD&quot;</span>, &amp;_SendMidiMsgFromDelegate);</div>
-<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  function(<span class="stringliteral">&quot;SSMFD&quot;</span>, &amp;_SendSysexMsgFromDelegate);</div>
-<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  function(<span class="stringliteral">&quot;StartIdleTimer&quot;</span>, &amp;_StartIdleTimer);</div>
-<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  function(<span class="stringliteral">&quot;OnParentWindowResize&quot;</span>, &amp;_OnParentWindowResize);</div>
-<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>}</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>    gPlug-&gt;OnParentWindowResize(width, height);</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>  }</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>  <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>  {</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <span class="comment">// gPlug not constructed yet — stash the dims so</span></div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="comment">// `iplug_fsready()` can replay them once the UI is open.</span></div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    gPendingParentWindowW = width;</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    gPendingParentWindowH = height;</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  }</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>}</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>EMSCRIPTEN_BINDINGS(<a class="code hl_class" href="class_i_plug_wasm_u_i.html">IPlugWasmUI</a>) {</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>  function(<span class="stringliteral">&quot;SPVFD&quot;</span>, &amp;_SendParameterValueFromDelegate);</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>  function(<span class="stringliteral">&quot;SCVFD&quot;</span>, &amp;_SendControlValueFromDelegate);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>  function(<span class="stringliteral">&quot;SCMFD&quot;</span>, &amp;_SendControlMsgFromDelegate);</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>  function(<span class="stringliteral">&quot;SAMFD&quot;</span>, &amp;_SendArbitraryMsgFromDelegate);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>  function(<span class="stringliteral">&quot;SMMFD&quot;</span>, &amp;_SendMidiMsgFromDelegate);</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>  function(<span class="stringliteral">&quot;SSMFD&quot;</span>, &amp;_SendSysexMsgFromDelegate);</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>  function(<span class="stringliteral">&quot;StartIdleTimer&quot;</span>, &amp;_StartIdleTimer);</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>  function(<span class="stringliteral">&quot;OnParentWindowResize&quot;</span>, &amp;_OnParentWindowResize);</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>}</div>
 <div class="ttc" id="aclass_i_plug_a_p_i_base_html"><div class="ttname"><a href="class_i_plug_a_p_i_base.html">IPlugAPIBase</a></div><div class="ttdoc">The base class of an IPlug plug-in, which interacts with the different plug-in APIs.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_a_p_i_base_8h_source.html#l00042">IPlugAPIBase.h:43</a></div></div>
 <div class="ttc" id="aclass_i_plug_wasm_u_i_html"><div class="ttname"><a href="class_i_plug_wasm_u_i.html">IPlugWasmUI</a></div><div class="ttdoc">Hybrid UI class - IGraphics side for split DSP/UI builds.</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_wasm_u_i_8h_source.html#l00031">IPlugWasmUI.h:32</a></div></div>
 <div class="ttc" id="aclass_i_plug_wasm_u_i_html_aa6b125f67626aa10fe5568885de16eaf"><div class="ttname"><a href="class_i_plug_wasm_u_i.html#aa6b125f67626aa10fe5568885de16eaf">IPlugWasmUI::DirtyParametersFromUI</a></div><div class="ttdeci">void DirtyParametersFromUI() override</div><div class="ttdoc">The DSP runs separately from the UI, so this sends it the value of every parameter,...</div><div class="ttdef"><b>Definition:</b> <a href="_i_plug_wasm_u_i_8cpp_source.html#l00048">IPlugWasmUI.cpp:48</a></div></div>

@@ -4,7 +4,9 @@ var searchData=
   ['valignto_1',['VAlignTo',['../struct_i_r_e_c_t.html#a65fcc349ac670a381563dc97e47df5fa',1,'IRECT']]],
   ['value_2',['Value',['../class_i_param.html#ae10065765d66c36c96bbe5a3bfb5c3a1',1,'IParam']]],
   ['valuetonormalized_3',['ValueToNormalized',['../struct_i_param_1_1_shape.html#a58e5545683605dcb5bc4b0b819a2769a',1,'IParam::Shape::ValueToNormalized()'],['../struct_i_param_1_1_shape_linear.html#a5c9051d3da907d16c5b92a0254d1c982',1,'IParam::ShapeLinear::ValueToNormalized()'],['../struct_i_param_1_1_shape_pow_curve.html#a901053b2a19e398e3bbd9920663cc4bc',1,'IParam::ShapePowCurve::ValueToNormalized()'],['../struct_i_param_1_1_shape_exp.html#a9044a36459b4ff199f5b435dd95c46bf',1,'IParam::ShapeExp::ValueToNormalized()']]],
-  ['velocity_4',['Velocity',['../struct_i_midi_msg.html#a48a0722d5b146477adc69df59bb2c217',1,'IMidiMsg']]],
-  ['vpad_5',['VPad',['../struct_i_r_e_c_t.html#a1880a60e2931ad6609b98965a8bc2fdf',1,'IRECT']]],
-  ['vst3presetspath_6',['VST3PresetsPath',['../_i_plug_paths_8h.html#a6083eab93c92e02063862624d2d27934',1,'IPlugPaths.h']]]
+  ['vcolorfromname_4',['VColorFromName',['../_i_graphics_j_s_o_n_8h.html#a1dffc68a399f4bac526a7c579588cd82',1,'IGraphicsJSON.h']]],
+  ['vcolorname_5',['VColorName',['../_i_graphics_j_s_o_n_8h.html#a400858760e16a926b9c5904dee857399',1,'IGraphicsJSON.h']]],
+  ['velocity_6',['Velocity',['../struct_i_midi_msg.html#a48a0722d5b146477adc69df59bb2c217',1,'IMidiMsg']]],
+  ['vpad_7',['VPad',['../struct_i_r_e_c_t.html#a1880a60e2931ad6609b98965a8bc2fdf',1,'IRECT']]],
+  ['vst3presetspath_8',['VST3PresetsPath',['../_i_plug_paths_8h.html#a6083eab93c92e02063862624d2d27934',1,'IPlugPaths.h']]]
 ];

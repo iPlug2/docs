@@ -240,6 +240,12 @@ Template Files</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>scripts/IPlugWasmProcessor.js.template</code>   </td><td class="markdownTableBodyNone">AudioWorkletProcessor wrapper    </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>scripts/IPlugWasmHostControls.js</code>   </td><td class="markdownTableBodyNone">Footer UI: audio start/stop, test signals, MIDI, live edit button (copied verbatim)    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>scripts/IPlugWasmWebMCP.js</code>   </td><td class="markdownTableBodyNone">WebMCP agent bridge (copied verbatim, see below)    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>webview.html</code>   </td><td class="markdownTableBodyNone">Host page for WebView (HTML/CSS/JS) UIs    </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><code>styles/style.css</code>   </td><td class="markdownTableBodyNone">Default styling   </td></tr>
 </table>
 <p >Placeholders like <code>NAME_PLACEHOLDER</code> are replaced with the plugin name during build.</p>
@@ -362,6 +368,104 @@ Comparison with WAM Builds</h1>
 <p >Use <b>WASM Split</b> for: standalone web plugins, embedding in web apps, simple deployment.</p>
 <p >Use <b>WAM</b> for: DAW integration, WAM-compatible hosts, standardized plugin format.</p>
 <h1><a class="anchor" id="autotoc_md130"></a>
+WebMCP Agent Bridge</h1>
+<p >Configure a separate local preview with <code>-DIPLUG2_WASM_WEBMCP=ON</code> and build the full <code>-wasm-dist</code> target. Keep the option off for public distributions. Each enabled host page (<code>index.html</code> for <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> UIs, <code>webview.html</code> for WebView UIs) loads <code>scripts/IPlugWasmWebMCP.js</code>, which registers a set of <a href="https://webmachinelearning.github.io/webmcp/">WebMCP</a> tools on <code>document.modelContext</code> (or <code>navigator.modelContext</code> in older implementations). A compatible browser agent can discover and set parameters, snapshot and restore the complete plugin state, inspect and manipulate <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> controls, simulate pointer and keyboard input, take screenshots, and drive WebView UIs.</p>
+<p >In browsers without WebMCP the preview installs a local development shim at <code>window.__iplugWebMCPShim</code> with the same <code>registerTool</code> contract, so the tools can be driven from DevTools or from a browser automation MCP:</p>
+<div class="fragment"><div class="line">__iplugWebMCPShim.list().map(t =&gt; t.name);</div>
+<div class="line">await __iplugWebMCPShim.call(&#39;iplug_templateproject_get_status&#39;, {});</div>
+<div class="line">await __iplugWebMCPShim.call(&#39;iplug_templateproject_set_parameter&#39;, { paramIdx: 0, normalized: 0.25 });</div>
+</div><!-- fragment --><p >Add <code>?iplugWebMCPShim=1</code> to the URL to force the shim even when the browser has WebMCP. Tool names are prefixed with <code>iplug_&lt;pluginname&gt;_</code>; a second plugin on the same page gets an <code>_2</code> suffix. Always discover names through <code>get_status</code> rather than hard-coding them.</p>
+<h2><a class="anchor" id="autotoc_md131"></a>
+Readiness model</h2>
+<p >All tools are registered when the page loads, so they are discoverable before audio starts. Execution is gated: a tool that cannot run yet rejects with an <code>Error</code> whose message ends in a hint and whose <code>code</code> is one of <code>ui-not-ready</code>, <code>dsp-not-ready</code>, <code>live-edit-unavailable</code>, <code>screenshot-unavailable</code>, <code>not-supported</code>, <code>invalid-input</code>, <code>not-found</code>, <code>stale</code> or <code>disposed</code>. <code>get_status</code> reports the same information up front:</p>
+<div class="fragment"><div class="line">{</div>
+<div class="line">  &quot;ui&quot;:  { &quot;ready&quot;: true, &quot;width&quot;: 1024, &quot;height&quot;: 768, &quot;liveEditAvailable&quot;: false, &quot;preserveDrawingBuffer&quot;: true },</div>
+<div class="line">  &quot;dsp&quot;: { &quot;controllerReady&quot;: false, &quot;audioContextState&quot;: &quot;uninitialized&quot;, &quot;running&quot;: false },</div>
+<div class="line">  &quot;capabilities&quot;: { &quot;parameters&quot;: false, &quot;state&quot;: false, &quot;igraphics&quot;: true, &quot;pointer&quot;: true, &quot;screenshot&quot;: true },</div>
+<div class="line">  &quot;tools&quot;: [ { &quot;name&quot;: &quot;iplug_templateproject_get_parameters&quot;, &quot;available&quot;: false, &quot;requires&quot;: [&quot;dsp&quot;] } ],</div>
+<div class="line">  &quot;hints&quot;: [ &quot;Parameter and state tools need the DSP: call set_audio_enabled({enabled:true}) or click Start Audio ...&quot; ]</div>
+<div class="line">}</div>
+</div><!-- fragment --><p >The DSP worklet only exists once audio has been started. <code>set_audio_enabled</code> does this, but browser autoplay rules may require a real click first; the tool then returns <code>reason: "autoplay-blocked"</code> instead of throwing. Mutating tools are serialized; read-only tools run immediately.</p>
+<h2><a class="anchor" id="autotoc_md132"></a>
+Tools</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Tool   </th><th class="markdownTableHeadNone">Needs   </th><th class="markdownTableHeadNone">Purpose    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>get_status</code>   </td><td class="markdownTableBodyNone">–   </td><td class="markdownTableBodyNone">Readiness, capabilities, tool availability, hints    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>get_events</code>   </td><td class="markdownTableBodyNone">–   </td><td class="markdownTableBodyNone">Buffered <code>iplug:live-edit:*</code>, <code>iplug:param-changed</code>, <code>iplug:audio-state</code> events (<code>since</code>, <code>types</code>, <code>clear</code>)    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>get_host_state</code>, <code>set_audio_enabled</code>, <code>configure_source</code>   </td><td class="markdownTableBodyNone">host page   </td><td class="markdownTableBodyNone">Footer state, audio start/stop, test signal (tone/noise/file, gain, frequencies)    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>get_parameters</code>   </td><td class="markdownTableBodyNone">DSP   </td><td class="markdownTableBodyNone">Index, name, label, group, type, range, step, native <code>value</code>, <code>normalizedValue</code>, <code>display</code>, enum <code>displayTexts</code>    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>set_parameter</code>, <code>set_parameters</code>   </td><td class="markdownTableBodyNone">DSP   </td><td class="markdownTableBodyNone">Exactly one of <code>normalized</code> (0–1), <code>value</code> (native units) or <code>text</code> (exact display name or number with optional unit) per entry. Invalid or out-of-range entries reject the batch before applying changes. Returns the quantized result    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>reset_parameter</code>   </td><td class="markdownTableBodyNone">DSP   </td><td class="markdownTableBodyNone">One parameter or all of them    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>get_state</code>, <code>set_state</code>   </td><td class="markdownTableBodyNone">DSP   </td><td class="markdownTableBodyNone">Complete plugin state (<code>SerializeState</code>) as base64    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>get_presets</code>, <code>restore_preset</code>   </td><td class="markdownTableBodyNone">DSP   </td><td class="markdownTableBodyNone">Factory presets    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>get_ui_tree</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">Size, scales, background colour and every control: index, stable <code>tag</code>, <code>className</code>, group, parameter bindings with values and display strings, hidden/disabled, <code>bounds</code> and <code>targetBounds</code> (logical units), <code>text</code>, <code>label</code>, <code>style</code>    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>set_control_value</code>, <code>reset_control_value</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">Through the control's own user-input path (<code>SetValueFromUserInput</code>), so action functions run and the DSP follows    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>set_control_hidden</code>, <code>set_control_disabled</code>, <code>set_control_text</code>, <code>set_control_style</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">Visibility, enabled state, <a class="el" href="class_i_text_control.html" title="A basic control to display some text.">ITextControl</a> strings / <a class="el" href="class_i_vector_base.html" title="A base interface to be combined with IControl for vectorial controls &quot;IVControls&quot;,...">IVectorBase</a> labels, <a class="el" href="struct_i_v_style.html" title="A struct encapsulating a set of properties used to configure IVControls.">IVStyle</a> colours and flags    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>set_control_bounds</code>, <code>set_background_color</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">Move/resize controls, solid panel background    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>undo</code>, <code>export_layout</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">Undo the last tool-driven change; diff against the state before the first edit as an <code>iplug-layout-patch</code> a coding agent can apply to <code>mLayoutFunc</code>    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>set_layout_editing</code>   </td><td class="markdownTableBodyNone">live edit build   </td><td class="markdownTableBodyNone">Toggle the visual overlay (<code><a class="el" href="class_i_graphics_live_edit.html" title="A control to enable live modification of control layout in an IGraphics context in debug builds This ...">IGraphicsLiveEdit</a></code>); its changes arrive in <code>get_events</code>    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>pointer</code>, <code>key</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone"><code>down</code>/<code>up</code>/<code>move</code>/<code>click</code>/<code>drag</code>/<code>wheel</code> in logical units through the real mouse handlers; keys by <code>KeyboardEvent.key</code> name    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><code>capture_screenshot</code>   </td><td class="markdownTableBodyNone"><a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>   </td><td class="markdownTableBodyNone">PNG data URL of the canvas, or of one control (<code>tag</code>/<code>index</code>) plus <code>padding</code> in logical units    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><code>get_webview_controls</code>, <code>activate_webview_action</code>   </td><td class="markdownTableBodyNone">WebView   </td><td class="markdownTableBodyNone"><code>[param-id]</code> elements, <code>data-iplug-action</code> elements and registered actions   </td></tr>
+</table>
+<p >Controls are identified by <code>tag</code> (stable, assigned in <code>AttachControl</code>) or, as a fallback, by runtime <code>index</code>. Set values on the DSP with <code>set_parameter</code> when you only care about the sound; use <code>set_control_value</code> when you want the UI control's behaviour (action functions, linked controls, gesture messages) exercised too.</p>
+<h2><a class="anchor" id="autotoc_md133"></a>
+Build switches</h2>
+<p >The bridge's C++ side lives in <code><a class="el" href="_i_graphics_introspect_8cpp_source.html">IGraphics/IGraphicsIntrospect.cpp</a></code> (platform independent) and <code><a class="el" href="_i_graphics_web_m_c_p_8cpp.html" title="Emscripten exports for the WebMCP agent bridge.">IGraphics/Platforms/IGraphicsWebMCP.cpp</a></code> (Emscripten exports). The CMake option defines <code>IPLUG_WEBMCP</code> for the UI and DSP targets. The default build omits the bridge script and its automation exports.</p>
+<ul>
+<li><code>IPLUG_WEBMCP_NO_CLASS_NAME</code> drops the <code>className</code> field (and the demangler).</li>
+<li><code>IPLUG2_WASM_LIVE_EDIT=ON</code> is only needed for <code>set_layout_editing</code>; other tools, including bounds and style edits, work with WebMCP alone.</li>
+</ul>
+<p >Screenshots need the WebGL drawing buffer to be preserved. WebMCP builds enable this by default; opt out with <code>&lt;iplug-yourplugin preserve-drawing-buffer="false"&gt;</code>, <code>window.IPlugWasmOptions = { preserveDrawingBuffer: false }</code> before the bundle loads, or the build switches above. Non-WebMCP builds keep the previous behaviour (<code>?iplugWasmCapture=1</code> turns it on).</p>
+<p >The bridge can also be constructed by hand for custom host pages:</p>
+<div class="fragment"><div class="line">const bridge = new IPlugWasmWebMCP({</div>
+<div class="line">  pluginName: &#39;YourPlugin&#39;, backend: &#39;igraphics&#39;,</div>
+<div class="line">  element: document.querySelector(&#39;iplug-yourplugin&#39;),</div>
+<div class="line">  hostControls,                                 // optional footer</div>
+<div class="line">  getController: () =&gt; pluginElement.controller // optional DSP access</div>
+<div class="line">});</div>
+<div class="line">pluginElement.addEventListener(&#39;uiready&#39;, () =&gt; bridge.refresh());</div>
+<div class="line">pluginElement.addEventListener(&#39;audioready&#39;, () =&gt; bridge.refresh());</div>
+<div class="line">bridge.dispose(); // unregisters everything</div>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md134"></a>
+WebView UIs</h2>
+<p ><code>webview.html</code> discovers elements with a <code>param-id</code> attribute (light DOM and open shadow roots) and clickable elements annotated with a stable <code>data-iplug-action="id"</code>. For anything asynchronous or with input, register an action from the UI's own script:</p>
+<div class="fragment"><div class="line">window.iPlugWebMCP?.registerAction({</div>
+<div class="line">  id: &#39;reset-gain&#39;,</div>
+<div class="line">  label: &#39;Reset gain to its default&#39;,</div>
+<div class="line">  inputSchema: { type: &#39;object&#39;, properties: {} },</div>
+<div class="line">  run: async (input, { signal }) =&gt; { SPVFUI(0, 1); return { normalized: 1 }; }</div>
+<div class="line">});</div>
+</div><!-- fragment --><p >Registered actions take precedence over DOM actions with the same id and are cleared whenever a new document is loaded. Parameter values reach WebView controls through the normal <code>SPVFD</code> path, so <code>set_parameter</code> moves the knobs.</p>
+<h2><a class="anchor" id="autotoc_md135"></a>
+Verifying with a browser automation tool</h2>
+<ol type="1">
+<li>Configure with <code>-DIPLUG2_WASM_WEBMCP=ON</code>, build a distribution (<code>cmake --build --preset web --target YourPlugin-wasm-dist</code>) and serve it with the generated <code><a class="el" href="serve_8py_source.html">serve.py</a></code> (sends COOP/COEP headers and <code>Cache-Control: no-store</code>).</li>
+<li>Open the page; call <code>get_status</code> through <code>__iplugWebMCPShim.call(...)</code> (or through WebMCP) and check the tool list and hints.</li>
+<li>Click <b>Start Audio</b> once, then <code>get_parameters</code>, <code>set_parameter</code>, <code>capture_screenshot</code>, <code>get_state</code> / <code>set_state</code>.</li>
+<li><code>get_ui_tree</code>, <code>set_control_value</code>, <code>pointer</code> drags and <code>set_control_bounds</code> followed by <code>undo</code> and <code>export_layout</code>.</li>
+</ol>
+<p >Unit tests for the JavaScript side run with:</p>
+<div class="fragment"><div class="line">node --test Tests/WebMCP/*.test.cjs</div>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md136"></a>
 See Also</h1>
 <ul>
 <li>How to setup iPlug2 with emscripten</li>
