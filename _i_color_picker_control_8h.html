@@ -84,21 +84,29 @@ $(function() {
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a>  </div>
-  <div class="headertitle"><div class="title">IColorPickerControl.h File Reference</div></div>
+  <div class="headertitle"><div class="title">IColorPickerControl.h File Reference<div class="ingroups"><a class="el" href="group___special_controls.html">IGraphics::IControls::SpecialControls</a></div></div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="_i_control_8h_source.html">IControl.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &lt;algorithm&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
+<code>#include &lt;cstring&gt;</code><br />
+<code>#include &quot;<a class="el" href="_i_control_8h_source.html">IControl.h</a>&quot;</code><br />
 </div>
 <p><a href="_i_color_picker_control_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html">IColorPickerControl</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A control for choosing a color.  <a href="class_i_color_picker_control.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A color picker popover that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>, to optionally override the platform color picker.  <a href="class_i_color_picker_control.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p >A control for choosing a color. </p>
+<div class="textblock"><p >A color picker popover that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>, to optionally override the platform color picker. </p>
+<p >This is a special control that lives outside the main <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> control stack, like <a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a> and <a class="el" href="class_i_popup_menu_control.html" title="A base control for a pop-up menu/drop-down list that stays within the bounds of the IGraphics context...">IPopupMenuControl</a>. It can be added with <a class="el" href="class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f" title="Attach a color picker that is drawn by IGraphics, to override the platform color picker.">IGraphics::AttachColorPickerControl()</a>, after which <a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37" title="Prompt the user to choose a color.">IGraphics::PromptForColor()</a> opens it instead of the platform picker. It should not be used in the main control stack.</p>
+<p >The popover has a saturation/brightness square, a hue bar, an optional alpha (opacity) bar, a preview of the original and the new color, and a field that shows the color as a hex code. Clicking the hex field edits it with the text entry (<a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a>, if attached, otherwise the platform's). Clicking the original color in the preview goes back to it.</p>
+<p >The callback passed to <a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37" title="Prompt the user to choose a color.">IGraphics::PromptForColor()</a> is called every time the color changes, as it does with the macOS and web platform pickers. Return, or clicking outside the popover, closes it and keeps the color. Escape closes it and goes back to the original color, calling the callback with it.</p>
+<p >It can also be used with the keyboard: Tab moves between the parts, the arrow keys change the focused part (hold Shift for bigger steps), and Cmd/Ctrl+C and Cmd/Ctrl+V copy and paste the hex code. While it is open it is modal, and it is exposed to assistive technology as a group of sliders.</p>
+<p >N.B. the callback usually captures the control that opened the picker. If that control can be removed while the picker is open (other than by <a class="el" href="class_i_graphics.html#a800f6cbb56df1af93389ca0e7080ec17" title="Removes all regular IControls from the control list, as well as special controls (frees memory).">IGraphics::RemoveAllControls()</a>, which closes the picker), call Close() first.  </p>
 
 <p class="definition">Definition in file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
 </div></div><!-- contents -->

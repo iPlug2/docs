@@ -79,13 +79,18 @@ $(function() {
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
+<a href="#pro-types">Protected Types</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="class_i_color_picker_control-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">IColorPickerControl Class Reference</div></div>
+  <div class="headertitle"><div class="title">IColorPickerControl Class Reference<div class="ingroups"><a class="el" href="group___special_controls.html">IGraphics::IControls::SpecialControls</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>A control for choosing a color.  
+<p>A color picker popover that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>, to optionally override the platform color picker.  
  <a href="class_i_color_picker_control.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>&gt;</code></p>
@@ -96,16 +101,94 @@ Inheritance diagram for IColorPickerControl:</div>
 </div>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a792c50f92eb1d9fdcbbc5f16fe9f49c5"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a792c50f92eb1d9fdcbbc5f16fe9f49c5">EItem</a> { <br />
+&#160;&#160;<b>kSaturation</b> = 0
+, <b>kBrightness</b>
+, <b>kHue</b>
+, <b>kAlpha</b>
+, <br />
+&#160;&#160;<b>kHex</b>
+, <b>kNumItems</b>
+<br />
+ }</td></tr>
+<tr class="memdesc:a792c50f92eb1d9fdcbbc5f16fe9f49c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The parts of the picker that can take the keyboard focus.  <a href="class_i_color_picker_control.html#a792c50f92eb1d9fdcbbc5f16fe9f49c5">More...</a><br /></td></tr>
+<tr class="separator:a792c50f92eb1d9fdcbbc5f16fe9f49c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aa11aafb309dd072db5c8f42000e7d4c7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aa11aafb309dd072db5c8f42000e7d4c7">IColorPickerControl</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds)</td></tr>
-<tr class="separator:aa11aafb309dd072db5c8f42000e7d4c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a16c4db47a82089aea4872dec4957128b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a16c4db47a82089aea4872dec4957128b">IColorPickerControl</a> (const <a class="el" href="struct_i_text.html">IText</a> &amp;text=DEFAULT_TEXT, bool showAlpha=true)</td></tr>
+<tr class="memdesc:a16c4db47a82089aea4872dec4957128b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a new <a class="el" href="class_i_color_picker_control.html" title="A color picker popover that is drawn by IGraphics, to optionally override the platform color picker.">IColorPickerControl</a>.  <a href="class_i_color_picker_control.html#a16c4db47a82089aea4872dec4957128b">More...</a><br /></td></tr>
+<tr class="separator:a16c4db47a82089aea4872dec4957128b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4aa24e0a78413d9455108d80fd0186a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ae4aa24e0a78413d9455108d80fd0186a">CreateColorPicker</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str, IColorPickerHandlerFunc func, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;anchorArea=<a class="el" href="struct_i_r_e_c_t.html">IRECT</a>())</td></tr>
+<tr class="memdesc:ae4aa24e0a78413d9455108d80fd0186a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open the picker.  <a href="class_i_color_picker_control.html#ae4aa24e0a78413d9455108d80fd0186a">More...</a><br /></td></tr>
+<tr class="separator:ae4aa24e0a78413d9455108d80fd0186a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63c1626c91cd24cfaea0140c496c3613"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a63c1626c91cd24cfaea0140c496c3613">Close</a> (bool revert=false)</td></tr>
+<tr class="memdesc:a63c1626c91cd24cfaea0140c496c3613"><td class="mdescLeft">&#160;</td><td class="mdescRight">Close the picker.  <a href="class_i_color_picker_control.html#a63c1626c91cd24cfaea0140c496c3613">More...</a><br /></td></tr>
+<tr class="separator:a63c1626c91cd24cfaea0140c496c3613"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b19b6a4400824e5a57dc43d0ac46a18"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a2b19b6a4400824e5a57dc43d0ac46a18">IsOpen</a> () const</td></tr>
+<tr class="separator:a2b19b6a4400824e5a57dc43d0ac46a18"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad3171a359bd9bd4387b40fbf21bbec4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aad3171a359bd9bd4387b40fbf21bbec4">GetColor</a> () const</td></tr>
+<tr class="separator:aad3171a359bd9bd4387b40fbf21bbec4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04ee7895f6c4b4332525340214a44fab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a04ee7895f6c4b4332525340214a44fab">GetOriginalColor</a> () const</td></tr>
+<tr class="separator:a04ee7895f6c4b4332525340214a44fab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa21539bbce34f4b822268cfd889aa6ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aa21539bbce34f4b822268cfd889aa6ba">SetColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:aa21539bbce34f4b822268cfd889aa6ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the color while the picker is open, as if the user had chosen it.  <a href="class_i_color_picker_control.html#aa21539bbce34f4b822268cfd889aa6ba">More...</a><br /></td></tr>
+<tr class="separator:aa21539bbce34f4b822268cfd889aa6ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a531221b8e6dea2129f2d5f67a85687a8"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a531221b8e6dea2129f2d5f67a85687a8">GetPanelBounds</a> () const</td></tr>
+<tr class="separator:a531221b8e6dea2129f2d5f67a85687a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe86af92f984ba714ba4de4f15a6f400"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#abe86af92f984ba714ba4de4f15a6f400">GetItemBounds</a> (<a class="el" href="class_i_color_picker_control.html#a792c50f92eb1d9fdcbbc5f16fe9f49c5">EItem</a> item) const</td></tr>
+<tr class="separator:abe86af92f984ba714ba4de4f15a6f400"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14bb3d9be860dfbfcc4f6feff0573349"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a14bb3d9be860dfbfcc4f6feff0573349">GetOriginalPreviewBounds</a> () const</td></tr>
+<tr class="separator:a14bb3d9be860dfbfcc4f6feff0573349"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af52ab1325e8222ea77290fb4be7fb684"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#af52ab1325e8222ea77290fb4be7fb684">GetNewPreviewBounds</a> () const</td></tr>
+<tr class="separator:af52ab1325e8222ea77290fb4be7fb684"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06d823794b9bc396079f13210ed4db69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a06d823794b9bc396079f13210ed4db69">SetShowAlpha</a> (bool show)</td></tr>
+<tr class="memdesc:a06d823794b9bc396079f13210ed4db69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set whether there is a bar to choose the opacity.  <a href="class_i_color_picker_control.html#a06d823794b9bc396079f13210ed4db69">More...</a><br /></td></tr>
+<tr class="separator:a06d823794b9bc396079f13210ed4db69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57fe3c7ca59ca77fdc6115e9ecb7f724"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a57fe3c7ca59ca77fdc6115e9ecb7f724">SetPanelColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a57fe3c7ca59ca77fdc6115e9ecb7f724"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call this to set the color of the popover's background.  <a href="class_i_color_picker_control.html#a57fe3c7ca59ca77fdc6115e9ecb7f724">More...</a><br /></td></tr>
+<tr class="separator:a57fe3c7ca59ca77fdc6115e9ecb7f724"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a034e22fcc75b51d1367b4b73a01cde10"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a034e22fcc75b51d1367b4b73a01cde10">SetPanelBorderColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a034e22fcc75b51d1367b4b73a01cde10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call this to set the color of the outline of the popover.  <a href="class_i_color_picker_control.html#a034e22fcc75b51d1367b4b73a01cde10">More...</a><br /></td></tr>
+<tr class="separator:a034e22fcc75b51d1367b4b73a01cde10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85591824d2db77236f1ad6d965ed25c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a85591824d2db77236f1ad6d965ed25c5">SetFieldColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a85591824d2db77236f1ad6d965ed25c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call this to set the background color of the hex field.  <a href="class_i_color_picker_control.html#a85591824d2db77236f1ad6d965ed25c5">More...</a><br /></td></tr>
+<tr class="separator:a85591824d2db77236f1ad6d965ed25c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1993f29964e14fa72d46dd09069f5886"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a1993f29964e14fa72d46dd09069f5886">SetFrameColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a1993f29964e14fa72d46dd09069f5886"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call this to set the color of the thin outlines of the square, the bars, the preview and the hex field.  <a href="class_i_color_picker_control.html#a1993f29964e14fa72d46dd09069f5886">More...</a><br /></td></tr>
+<tr class="separator:a1993f29964e14fa72d46dd09069f5886"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a975271fd152dbf38a0561af9d220d178"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a975271fd152dbf38a0561af9d220d178">SetFocusColor</a> (const <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a975271fd152dbf38a0561af9d220d178"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call this to set the color that shows which part has the keyboard focus.  <a href="class_i_color_picker_control.html#a975271fd152dbf38a0561af9d220d178">More...</a><br /></td></tr>
+<tr class="separator:a975271fd152dbf38a0561af9d220d178"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7603f53d0a19461f0b9367af40bf1a81"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a7603f53d0a19461f0b9367af40bf1a81">Draw</a> (<a class="el" href="class_i_graphics.html">IGraphics</a> &amp;g) override</td></tr>
 <tr class="memdesc:a7603f53d0a19461f0b9367af40bf1a81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the control to the graphics context.  <a href="class_i_color_picker_control.html#a7603f53d0a19461f0b9367af40bf1a81">More...</a><br /></td></tr>
 <tr class="separator:a7603f53d0a19461f0b9367af40bf1a81"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a51d93e85e750205b44a7d982182f1aac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a51d93e85e750205b44a7d982182f1aac">OnMouseDown</a> (float x, float y, const <a class="el" href="struct_i_mouse_mod.html">IMouseMod</a> &amp;mod) override</td></tr>
 <tr class="memdesc:a51d93e85e750205b44a7d982182f1aac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement this method to respond to a mouse down event on this control.  <a href="class_i_color_picker_control.html#a51d93e85e750205b44a7d982182f1aac">More...</a><br /></td></tr>
 <tr class="separator:a51d93e85e750205b44a7d982182f1aac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8f777e23990983819756192a8e651fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ab8f777e23990983819756192a8e651fc">OnMouseDrag</a> (float x, float y, float dX, float dY, const <a class="el" href="struct_i_mouse_mod.html">IMouseMod</a> &amp;mod) override</td></tr>
+<tr class="memdesc:ab8f777e23990983819756192a8e651fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement this method to respond to a mouse drag event on this control.  <a href="class_i_color_picker_control.html#ab8f777e23990983819756192a8e651fc">More...</a><br /></td></tr>
+<tr class="separator:ab8f777e23990983819756192a8e651fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9883473e84fbff843115e43f316f0f7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#af9883473e84fbff843115e43f316f0f7">OnMouseUp</a> (float x, float y, const <a class="el" href="struct_i_mouse_mod.html">IMouseMod</a> &amp;mod) override</td></tr>
+<tr class="memdesc:af9883473e84fbff843115e43f316f0f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement this method to respond to a mouse up event on this control.  <a href="class_i_color_picker_control.html#af9883473e84fbff843115e43f316f0f7">More...</a><br /></td></tr>
+<tr class="separator:af9883473e84fbff843115e43f316f0f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea6538177c0db7830243344990487480"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aea6538177c0db7830243344990487480">OnKeyDown</a> (float x, float y, const <a class="el" href="struct_i_key_press.html">IKeyPress</a> &amp;key) override</td></tr>
+<tr class="memdesc:aea6538177c0db7830243344990487480"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement this method to respond to a key down event on this control.  <a href="class_i_color_picker_control.html#aea6538177c0db7830243344990487480">More...</a><br /></td></tr>
+<tr class="separator:aea6538177c0db7830243344990487480"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace194e2ba10809216425013694889a4e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ace194e2ba10809216425013694889a4e">OnTextEntryCompletion</a> (const char *str, int valIdx) override</td></tr>
+<tr class="memdesc:ace194e2ba10809216425013694889a4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement this method to handle text input after <a class="el" href="class_i_graphics.html#a1e848b57678588b4d0a1f9153a7f670b" title="Create a text entry box.">IGraphics::CreateTextEntry</a>/IControl<a class="el" href="class_i_control.html#a8adc93eefc60c189e4baffc21d21916e" title="Call this method in response to a mouse event to create an edit box so the user can enter a value,...">PromptUserInput</a>.  <a href="class_i_color_picker_control.html#ace194e2ba10809216425013694889a4e">More...</a><br /></td></tr>
+<tr class="separator:ace194e2ba10809216425013694889a4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38aecd62c08d2cabb0b55adfc81533a4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a38aecd62c08d2cabb0b55adfc81533a4">GetAccessibleNodes</a> (<a class="el" href="group___i_graphics_structs.html#ga145b881e5a3dcc35da69c35ef6104390">IAccessibleNodeList</a> &amp;nodes) override</td></tr>
+<tr class="memdesc:a38aecd62c08d2cabb0b55adfc81533a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Describe the control for assistive technology (e.g.  <a href="class_i_color_picker_control.html#a38aecd62c08d2cabb0b55adfc81533a4">More...</a><br /></td></tr>
+<tr class="separator:a38aecd62c08d2cabb0b55adfc81533a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c5a3c18f6a451c7a927b7e27fc672c4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a6c5a3c18f6a451c7a927b7e27fc672c4">OnAccessibleAction</a> (<a class="el" href="group___i_graphics_structs.html#ga84d4fb0849d8e9e0fff8e78395b7fe0f">EAccessibleAction</a> action, int nodeIdx=0, double value=1.) override</td></tr>
+<tr class="memdesc:a6c5a3c18f6a451c7a927b7e27fc672c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform an action requested by assistive technology or keyboard navigation.  <a href="class_i_color_picker_control.html#a6c5a3c18f6a451c7a927b7e27fc672c4">More...</a><br /></td></tr>
+<tr class="separator:a6c5a3c18f6a451c7a927b7e27fc672c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32be7522dca75e40f4b610174b546115"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a32be7522dca75e40f4b610174b546115">GetHexStr</a> (WDL_String &amp;str) const</td></tr>
+<tr class="memdesc:a32be7522dca75e40f4b610174b546115"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the color as a hex code: "#RRGGBB", followed by the alpha if it is shown and the color isn't opaque.  <a href="class_i_color_picker_control.html#a32be7522dca75e40f4b610174b546115">More...</a><br /></td></tr>
+<tr class="separator:a32be7522dca75e40f4b610174b546115"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_class_i_control')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:a06abcd014992bccbabc44448c6b02ebf inherit pub_methods_class_i_control"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_control.html#a06abcd014992bccbabc44448c6b02ebf">IControl</a> (const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, int paramIdx=kNoParameter, IActionFunction actionFunc=nullptr)</td></tr>
 <tr class="memdesc:a06abcd014992bccbabc44448c6b02ebf inherit pub_methods_class_i_control"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <a href="class_i_control.html#a06abcd014992bccbabc44448c6b02ebf">More...</a><br /></td></tr>
@@ -434,8 +517,36 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const 
 <tr class="memitem:a9c222f0f5fe645b6a9f086b311473943 inherit pub_methods_class_i_control"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_control.html#a9c222f0f5fe645b6a9f086b311473943">GetAccessibleLabel</a> () const</td></tr>
 <tr class="separator:a9c222f0f5fe645b6a9f086b311473943 inherit pub_methods_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a1435f984eae7b1600c0e599bf56f4345"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a1435f984eae7b1600c0e599bf56f4345">ParseHexStr</a> (const char *str, <a class="el" href="struct_i_color.html">IColor</a> &amp;color)</td></tr>
+<tr class="memdesc:a1435f984eae7b1600c0e599bf56f4345"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parse a hex code.  <a href="class_i_color_picker_control.html#a1435f984eae7b1600c0e599bf56f4345">More...</a><br /></td></tr>
+<tr class="separator:a1435f984eae7b1600c0e599bf56f4345"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-types" name="pro-types"></a>
+Protected Types</h2></td></tr>
+<tr class="memitem:a80fb4e14b24ff1a3e0f888013e47963d"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><b>EArrowSide</b> { <br />
+&#160;&#160;<b>kArrowNone</b>
+, <b>kArrowTop</b>
+, <b>kArrowBottom</b>
+, <b>kArrowLeft</b>
+, <br />
+&#160;&#160;<b>kArrowRight</b>
+<br />
+ }</td></tr>
+<tr class="separator:a80fb4e14b24ff1a3e0f888013e47963d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a13d3f0aed2d8b0a07b25c0603adcac15"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a13d3f0aed2d8b0a07b25c0603adcac15">DrawPanel</a> (<a class="el" href="class_i_graphics.html">IGraphics</a> &amp;g)</td></tr>
+<tr class="memdesc:a13d3f0aed2d8b0a07b25c0603adcac15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to change the background, outline and shadow of the popover.  <a href="class_i_color_picker_control.html#a13d3f0aed2d8b0a07b25c0603adcac15">More...</a><br /></td></tr>
+<tr class="separator:a13d3f0aed2d8b0a07b25c0603adcac15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9dd5f3f865de74f66f122f7fc5668c7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ae9dd5f3f865de74f66f122f7fc5668c7">DrawThumb</a> (<a class="el" href="class_i_graphics.html">IGraphics</a> &amp;g, float cx, float cy, float r, const <a class="el" href="struct_i_color.html">IColor</a> &amp;fill, bool focused)</td></tr>
+<tr class="memdesc:ae9dd5f3f865de74f66f122f7fc5668c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override this method to change the way a thumb (the marker in the square or on a bar) is drawn.  <a href="class_i_color_picker_control.html#ae9dd5f3f865de74f66f122f7fc5668c7">More...</a><br /></td></tr>
+<tr class="separator:ae9dd5f3f865de74f66f122f7fc5668c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0e60504c91c095b01c05d6b4184c935"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aa0e60504c91c095b01c05d6b4184c935">DrawCheckerboard</a> (<a class="el" href="class_i_graphics.html">IGraphics</a> &amp;g, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;r, float radius, float cellSize=6.f)</td></tr>
+<tr class="memdesc:aa0e60504c91c095b01c05d6b4184c935"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a checkerboard in a rounded rectangle, to show through colors that are not opaque.  <a href="class_i_color_picker_control.html#aa0e60504c91c095b01c05d6b4184c935">More...</a><br /></td></tr>
+<tr class="separator:aa0e60504c91c095b01c05d6b4184c935"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_i_control')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplParams" colspan="2">template&lt;typename T , typename... Args&gt; </td></tr>
 <tr class="memitem:abd04b8dd81a2bd4124b9604c3b1d3eed inherit pro_methods_class_i_control"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_i_control.html#abd04b8dd81a2bd4124b9604c3b1d3eed">ForValIdx</a> (int valIdx, T func, Args... args)</td></tr>
@@ -452,6 +563,57 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:aacfe701d65b8cca577ebb9467a46b902 inherit pro_methods_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa35c559ca13bfdb2f3507216047afdbd inherit pro_methods_class_i_control"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_control.html#aa35c559ca13bfdb2f3507216047afdbd">SetNVals</a> (int nVals)</td></tr>
 <tr class="separator:aa35c559ca13bfdb2f3507216047afdbd inherit pro_methods_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
+<tr class="memitem:a96b558b401fcbda15e7610242b8b3a1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a96b558b401fcbda15e7610242b8b3a1c">mPanel</a></td></tr>
+<tr class="separator:a96b558b401fcbda15e7610242b8b3a1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f3df92d46c152601deb450ca64e64c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a2f3df92d46c152601deb450ca64e64c7">mTitleBounds</a></td></tr>
+<tr class="separator:a2f3df92d46c152601deb450ca64e64c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22420a086f9d5fefc8ea3bcc8a79b119"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a22420a086f9d5fefc8ea3bcc8a79b119">mSVBounds</a></td></tr>
+<tr class="separator:a22420a086f9d5fefc8ea3bcc8a79b119"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a806a208d98ed7d850333e1bb55dddef5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a806a208d98ed7d850333e1bb55dddef5">mHueBounds</a></td></tr>
+<tr class="separator:a806a208d98ed7d850333e1bb55dddef5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06ad3383e7e4fe5c23899d5789ebc88a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a06ad3383e7e4fe5c23899d5789ebc88a">mAlphaBounds</a></td></tr>
+<tr class="separator:a06ad3383e7e4fe5c23899d5789ebc88a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac66165e74e755af5e7b6cd6af4115aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#aac66165e74e755af5e7b6cd6af4115aa">mPreviewBounds</a></td></tr>
+<tr class="separator:aac66165e74e755af5e7b6cd6af4115aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49ff9fd0d0dd6754097ecd0fb592bd12"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a49ff9fd0d0dd6754097ecd0fb592bd12">mHexBounds</a></td></tr>
+<tr class="separator:a49ff9fd0d0dd6754097ecd0fb592bd12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f62ef7bf0acfa2e4b8c8d593a79173b"><td class="memItemLeft" align="right" valign="top">EArrowSide&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a3f62ef7bf0acfa2e4b8c8d593a79173b">mArrowSide</a> = kArrowNone</td></tr>
+<tr class="separator:a3f62ef7bf0acfa2e4b8c8d593a79173b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33cb7ccecf145e13f1592c6e36c9ce4c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a33cb7ccecf145e13f1592c6e36c9ce4c">mArrowPos</a> = 0.f</td></tr>
+<tr class="separator:a33cb7ccecf145e13f1592c6e36c9ce4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8361025dfc211d86b7746528019234ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a8361025dfc211d86b7746528019234ce">mPanelColor</a> = <a class="el" href="struct_i_color.html">IColor</a>(255, 250, 250, 250)</td></tr>
+<tr class="separator:a8361025dfc211d86b7746528019234ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe1bf85562e3f9145fa88ad172c00cc8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#afe1bf85562e3f9145fa88ad172c00cc8">mPanelBorderColor</a> = <a class="el" href="struct_i_color.html">IColor</a>(50, 0, 0, 0)</td></tr>
+<tr class="separator:afe1bf85562e3f9145fa88ad172c00cc8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34eaf4150e391e4694ca2ffec6a1e432"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a34eaf4150e391e4694ca2ffec6a1e432">mFieldColor</a> = COLOR_WHITE</td></tr>
+<tr class="separator:a34eaf4150e391e4694ca2ffec6a1e432"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a251c0488d84f36ba99ec930a516901fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a251c0488d84f36ba99ec930a516901fa">mFrameColor</a> = <a class="el" href="struct_i_color.html">IColor</a>(40, 0, 0, 0)</td></tr>
+<tr class="separator:a251c0488d84f36ba99ec930a516901fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72a630d5a36e06ef3ea5e8a7bc6e4b1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a72a630d5a36e06ef3ea5e8a7bc6e4b1e">mFocusColor</a> = <a class="el" href="struct_i_color.html">IColor</a>(255, 0, 122, 255)</td></tr>
+<tr class="separator:a72a630d5a36e06ef3ea5e8a7bc6e4b1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fc25aee69ac7b3a40265f8ea720ecf3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a9fc25aee69ac7b3a40265f8ea720ecf3">mCheckerLightColor</a> = COLOR_WHITE</td></tr>
+<tr class="separator:a9fc25aee69ac7b3a40265f8ea720ecf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5e9ded068708a9c24017ab392c438ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_color.html">IColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ac5e9ded068708a9c24017ab392c438ee">mCheckerDarkColor</a> = <a class="el" href="struct_i_color.html">IColor</a>(255, 204, 204, 204)</td></tr>
+<tr class="separator:ac5e9ded068708a9c24017ab392c438ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade8b3c0c41fae1da31d076ee1ef94cda"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ade8b3c0c41fae1da31d076ee1ef94cda">mWidth</a> = 232.f</td></tr>
+<tr class="separator:ade8b3c0c41fae1da31d076ee1ef94cda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40855abe60d7d31c80adf209985fd4ed"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a40855abe60d7d31c80adf209985fd4ed">mPadding</a> = 12.f</td></tr>
+<tr class="separator:a40855abe60d7d31c80adf209985fd4ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab855da3e3278ef289e08249cf3beca4f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ab855da3e3278ef289e08249cf3beca4f">mSVHeight</a> = 150.f</td></tr>
+<tr class="separator:ab855da3e3278ef289e08249cf3beca4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a314f9bd8de59310053a731444ffa9268"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a314f9bd8de59310053a731444ffa9268">mBarHeight</a> = 12.f</td></tr>
+<tr class="separator:a314f9bd8de59310053a731444ffa9268"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4749be061c9902f02b2c6ef453a8df98"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a4749be061c9902f02b2c6ef453a8df98">mRowHeight</a> = 26.f</td></tr>
+<tr class="separator:a4749be061c9902f02b2c6ef453a8df98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b77e0a715c2d361d355838e7701280d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a3b77e0a715c2d361d355838e7701280d">mRoundness</a> = 8.f</td></tr>
+<tr class="separator:a3b77e0a715c2d361d355838e7701280d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab2419a7de0bb8e463c4c83fc3ce7bda9"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#ab2419a7de0bb8e463c4c83fc3ce7bda9">mArrowSize</a> = 8.f</td></tr>
+<tr class="separator:ab2419a7de0bb8e463c4c83fc3ce7bda9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84953191f65ed070b0232d6afbe29582"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_color_picker_control.html#a84953191f65ed070b0232d6afbe29582">mDropShadowSize</a> = 10.f</td></tr>
+<tr class="separator:a84953191f65ed070b0232d6afbe29582"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_class_i_control"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_class_i_control')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="class_i_control.html">IControl</a></td></tr>
 <tr class="memitem:acce0760a95881e5df4c962920ef3a891 inherit pro_attribs_class_i_control"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_control.html#acce0760a95881e5df4c962920ef3a891">mRECT</a></td></tr>
 <tr class="separator:acce0760a95881e5df4c962920ef3a891 inherit pro_attribs_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -503,12 +665,61 @@ Additional Inherited Members</h2></td></tr>
 <tr class="separator:a55c1f9bc0433afce62e2ac6b4f19aa9f inherit pro_attribs_class_i_control"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p >A control for choosing a color. </p>
+<div class="textblock"><p >A color picker popover that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>, to optionally override the platform color picker. </p>
+<p >This is a special control that lives outside the main <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> control stack, like <a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a> and <a class="el" href="class_i_popup_menu_control.html" title="A base control for a pop-up menu/drop-down list that stays within the bounds of the IGraphics context...">IPopupMenuControl</a>. It can be added with <a class="el" href="class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f" title="Attach a color picker that is drawn by IGraphics, to override the platform color picker.">IGraphics::AttachColorPickerControl()</a>, after which <a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37" title="Prompt the user to choose a color.">IGraphics::PromptForColor()</a> opens it instead of the platform picker. It should not be used in the main control stack.</p>
+<p >The popover has a saturation/brightness square, a hue bar, an optional alpha (opacity) bar, a preview of the original and the new color, and a field that shows the color as a hex code. Clicking the hex field edits it with the text entry (<a class="el" href="class_i_text_entry_control.html" title="A Text entry widget drawn by IGraphics.">ITextEntryControl</a>, if attached, otherwise the platform's). Clicking the original color in the preview goes back to it.</p>
+<p >The callback passed to <a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37" title="Prompt the user to choose a color.">IGraphics::PromptForColor()</a> is called every time the color changes, as it does with the macOS and web platform pickers. Return, or clicking outside the popover, closes it and keeps the color. Escape closes it and goes back to the original color, calling the callback with it.</p>
+<p >It can also be used with the keyboard: Tab moves between the parts, the arrow keys change the focused part (hold Shift for bigger steps), and Cmd/Ctrl+C and Cmd/Ctrl+V copy and paste the hex code. While it is open it is modal, and it is exposed to assistive technology as a group of sliders.</p>
+<p >N.B. the callback usually captures the control that opened the picker. If that control can be removed while the picker is open (other than by <a class="el" href="class_i_graphics.html#a800f6cbb56df1af93389ca0e7080ec17" title="Removes all regular IControls from the control list, as well as special controls (frees memory).">IGraphics::RemoveAllControls()</a>, which closes the picker), call <a class="el" href="class_i_color_picker_control.html#a63c1626c91cd24cfaea0140c496c3613" title="Close the picker.">Close()</a> first. </p>
 
-<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00028">28</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
-</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aa11aafb309dd072db5c8f42000e7d4c7" name="aa11aafb309dd072db5c8f42000e7d4c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa11aafb309dd072db5c8f42000e7d4c7">&#9670;&#160;</a></span>IColorPickerControl()</h2>
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00051">51</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="a80fb4e14b24ff1a3e0f888013e47963d" name="a80fb4e14b24ff1a3e0f888013e47963d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80fb4e14b24ff1a3e0f888013e47963d">&#9670;&#160;</a></span>EArrowSide</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum IColorPickerControl::EArrowSide</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00515">515</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a792c50f92eb1d9fdcbbc5f16fe9f49c5" name="a792c50f92eb1d9fdcbbc5f16fe9f49c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a792c50f92eb1d9fdcbbc5f16fe9f49c5">&#9670;&#160;</a></span>EItem</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="class_i_color_picker_control.html#a792c50f92eb1d9fdcbbc5f16fe9f49c5">IColorPickerControl::EItem</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The parts of the picker that can take the keyboard focus. </p>
+<p >Each has an accessible node </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00055">55</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a16c4db47a82089aea4872dec4957128b" name="a16c4db47a82089aea4872dec4957128b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16c4db47a82089aea4872dec4957128b">&#9670;&#160;</a></span>IColorPickerControl()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -519,8 +730,58 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">IColorPickerControl::IColorPickerControl </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;&#160;</td>
-          <td class="paramname"><em>bounds</em></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="struct_i_text.html">IText</a> &amp;&#160;</td>
+          <td class="paramname"><em>text</em> = <code>DEFAULT_TEXT</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>showAlpha</em> = <code>true</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create a new <a class="el" href="class_i_color_picker_control.html" title="A color picker popover that is drawn by IGraphics, to optionally override the platform color picker.">IColorPickerControl</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">text</td><td>The text style for the title and the hex code. Its text entry colors are used when the hex code is edited </td></tr>
+    <tr><td class="paramname">showAlpha</td><td>If <code>true</code> there is a bar to choose the opacity. Otherwise the alpha of the color that the picker is opened with is kept </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00068">68</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_control_8h_source.html#l00312">IControl::SetTextEntryLength()</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a63c1626c91cd24cfaea0140c496c3613" name="a63c1626c91cd24cfaea0140c496c3613"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63c1626c91cd24cfaea0140c496c3613">&#9670;&#160;</a></span>Close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::Close </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>revert</em> = <code>false</code></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -531,11 +792,85 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00031">31</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+<p>Close the picker. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">revert</td><td>If <code>true</code> the color goes back to the one that the picker was opened with, and the callback is called with it if it had changed </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00112">112</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01162">IGraphics::ClearInTextEntryControl()</a>, <a class="el" href="class_i_graphics.html#ade42e8d5a3441092bdb868b11c7806c9">IGraphics::ForceEndUserEdit()</a>, <a class="el" href="_i_graphics_8h_source.html#l01450">IGraphics::GetControlIdx()</a>, <a class="el" href="_i_graphics_8h_source.html#l01159">IGraphics::GetControlInTextEntry()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l01406">IGraphics::GetKeyboardFocus()</a>, <a class="el" href="_i_control_8h_source.html#l00472">IControl::GetUI()</a>, <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l00690">IGraphics::SetAllControlsDirty()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l01418">IGraphics::SetKeyboardFocus()</a>, <a class="el" href="_i_control_8h_source.html#l00332">IControl::SetTargetAndDrawRECTs()</a>, and <a class="el" href="class_i_graphics.html#a7960f9bd277f40380d86194e0716eddf">IGraphics::UpdateTooltips()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00280">OnKeyDown()</a>, <a class="el" href="_i_color_picker_control_8h_source.html#l00230">OnMouseDown()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l00463">IGraphics::RemoveColorPickerControl()</a>.</p>
 
 </div>
 </div>
-<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae4aa24e0a78413d9455108d80fd0186a" name="ae4aa24e0a78413d9455108d80fd0186a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4aa24e0a78413d9455108d80fd0186a">&#9670;&#160;</a></span>CreateColorPicker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::CreateColorPicker </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>str</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IColorPickerHandlerFunc&#160;</td>
+          <td class="paramname"><em>func</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;&#160;</td>
+          <td class="paramname"><em>anchorArea</em> = <code><a class="el" href="struct_i_r_e_c_t.html">IRECT</a>()</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Open the picker. </p>
+<p >If it is already open, it is reused, and the previous callback is no longer called. Usually called by <a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37" title="Prompt the user to choose a color.">IGraphics::PromptForColor()</a> </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">color</td><td>The color to start with </td></tr>
+    <tr><td class="paramname">str</td><td>A title for the popover, or an empty string for none </td></tr>
+    <tr><td class="paramname">func</td><td>Called whenever the color changes </td></tr>
+    <tr><td class="paramname">anchorArea</td><td>The popover is placed beside this area, with an arrow pointing to it. An empty <a class="el" href="struct_i_r_e_c_t.html" title="Used to manage a rectangular area, independent of draw class/platform.">IRECT</a> means it is centered in the UI </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00084">84</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00251">IColor::Clamp()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l01406">IGraphics::GetKeyboardFocus()</a>, <a class="el" href="_i_control_8h_source.html#l00472">IControl::GetUI()</a>, <a class="el" href="_i_control_8cpp_source.html#l00413">IControl::Hide()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l00690">IGraphics::SetAllControlsDirty()</a>, and <a class="el" href="class_i_graphics.html#a7960f9bd277f40380d86194e0716eddf">IGraphics::UpdateTooltips()</a>.</p>
+
+</div>
+</div>
 <a id="a7603f53d0a19461f0b9367af40bf1a81" name="a7603f53d0a19461f0b9367af40bf1a81"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7603f53d0a19461f0b9367af40bf1a81">&#9670;&#160;</a></span>Draw()</h2>
 
@@ -570,9 +905,564 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Implements <a class="el" href="class_i_control.html#ab9d872edcc790c0506d5b90c07a968de">IControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00036">36</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00205">205</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
 
-<p class="reference">References <a class="el" href="class_i_graphics.html#a223c6189a1906071bcb3018837792946">IGraphics::GetDrawContext()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l00836">IRECT::H()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
+<p class="reference">References <a class="el" href="_i_color_picker_control_8h_source.html#l00518">DrawPanel()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l00778">IGraphics::DrawText()</a>.</p>
+
+</div>
+</div>
+<a id="aa0e60504c91c095b01c05d6b4184c935" name="aa0e60504c91c095b01c05d6b4184c935"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0e60504c91c095b01c05d6b4184c935">&#9670;&#160;</a></span>DrawCheckerboard()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::DrawCheckerboard </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_graphics.html">IGraphics</a> &amp;&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;&#160;</td>
+          <td class="paramname"><em>r</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>radius</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>cellSize</em> = <code>6.f</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw a checkerboard in a rounded rectangle, to show through colors that are not opaque. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00543">543</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00836">IRECT::H()</a>, <a class="el" href="_i_graphics_structs_8h_source.html#l00794">IRECT::MakeXYWH()</a>, <a class="el" href="class_i_graphics.html#a1e8d0d9c4f7f680827abe7db265af82d">IGraphics::PathClear()</a>, <a class="el" href="class_i_graphics.html#a185b056c70c54319c85c72246cd79458">IGraphics::PathFill()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03077">IGraphics::PathRoundRect()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
+
+</div>
+</div>
+<a id="a13d3f0aed2d8b0a07b25c0603adcac15" name="a13d3f0aed2d8b0a07b25c0603adcac15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13d3f0aed2d8b0a07b25c0603adcac15">&#9670;&#160;</a></span>DrawPanel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IColorPickerControl::DrawPanel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_graphics.html">IGraphics</a> &amp;&#160;</td>
+          <td class="paramname"><em>g</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Override this method to change the background, outline and shadow of the popover. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00518">518</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l00406">IGraphics::DrawFastDropShadow()</a>, <a class="el" href="class_i_graphics.html#a185b056c70c54319c85c72246cd79458">IGraphics::PathFill()</a>, and <a class="el" href="class_i_graphics.html#a5b28bcb1e3e7e72307ceee71ab7fbb5a">IGraphics::PathStroke()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00205">Draw()</a>.</p>
+
+</div>
+</div>
+<a id="ae9dd5f3f865de74f66f122f7fc5668c7" name="ae9dd5f3f865de74f66f122f7fc5668c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9dd5f3f865de74f66f122f7fc5668c7">&#9670;&#160;</a></span>DrawThumb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void IColorPickerControl::DrawThumb </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_graphics.html">IGraphics</a> &amp;&#160;</td>
+          <td class="paramname"><em>g</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>cx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>cy</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>r</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>fill</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>focused</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Override this method to change the way a thumb (the marker in the square or on a bar) is drawn. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fill</td><td>The color inside the thumb </td></tr>
+    <tr><td class="paramname">focused</td><td><code>true</code> if the thumb has the keyboard focus and the focus should be shown </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00529">529</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l02965">IGraphics::DrawCircle()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l03039">IGraphics::FillCircle()</a>.</p>
+
+</div>
+</div>
+<a id="a38aecd62c08d2cabb0b55adfc81533a4" name="a38aecd62c08d2cabb0b55adfc81533a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38aecd62c08d2cabb0b55adfc81533a4">&#9670;&#160;</a></span>GetAccessibleNodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::GetAccessibleNodes </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_graphics_structs.html#ga145b881e5a3dcc35da69c35ef6104390">IAccessibleNodeList</a> &amp;&#160;</td>
+          <td class="paramname"><em>nodes</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Describe the control for assistive technology (e.g. </p>
+<p >screen readers) and keyboard navigation. The default implementation adds a single node based on the role set with <a class="el" href="class_i_control.html#ab3e60086bde385448e91a4db401a205a" title="Set the role that the control reports to assistive technology.">SetAccessibleRole()</a> and the parameter linked to the control (if any). Override this for custom controls that have a more complex structure: the first node added describes the control itself, and any following nodes are treated as its children. If no nodes are added, or the role of the first node is EAccessibleRole::None, the control is not exposed. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nodes</td><td>The list to add nodes to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#aff43701545fdfec0e7fd7f0af8b7a698">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00370">370</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_color_picker_control_8h_source.html#l00453">GetHexStr()</a>, and <a class="el" href="_i_color_picker_control_8h_source.html#l00171">GetItemBounds()</a>.</p>
+
+</div>
+</div>
+<a id="aad3171a359bd9bd4387b40fbf21bbec4" name="aad3171a359bd9bd4387b40fbf21bbec4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad3171a359bd9bd4387b40fbf21bbec4">&#9670;&#160;</a></span>GetColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::GetColor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The color that is currently chosen </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00159">159</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a32be7522dca75e40f4b610174b546115" name="a32be7522dca75e40f4b610174b546115"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32be7522dca75e40f4b610174b546115">&#9670;&#160;</a></span>GetHexStr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::GetHexStr </td>
+          <td>(</td>
+          <td class="paramtype">WDL_String &amp;&#160;</td>
+          <td class="paramname"><em>str</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the color as a hex code: "#RRGGBB", followed by the alpha if it is shown and the color isn't opaque. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00453">453</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00370">GetAccessibleNodes()</a>, and <a class="el" href="_i_color_picker_control_8h_source.html#l00280">OnKeyDown()</a>.</p>
+
+</div>
+</div>
+<a id="abe86af92f984ba714ba4de4f15a6f400" name="abe86af92f984ba714ba4de4f15a6f400"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe86af92f984ba714ba4de4f15a6f400">&#9670;&#160;</a></span>GetItemBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::GetItemBounds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_i_color_picker_control.html#a792c50f92eb1d9fdcbbc5f16fe9f49c5">EItem</a>&#160;</td>
+          <td class="paramname"><em>item</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The area of a part of the picker. kSaturation and kBrightness are both the square. Empty if the part is not shown </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00171">171</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00370">GetAccessibleNodes()</a>.</p>
+
+</div>
+</div>
+<a id="af52ab1325e8222ea77290fb4be7fb684" name="af52ab1325e8222ea77290fb4be7fb684"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af52ab1325e8222ea77290fb4be7fb684">&#9670;&#160;</a></span>GetNewPreviewBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::GetNewPreviewBounds </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The area of the preview of the new color </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00188">188</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00960">IRECT::FracRectHorizontal()</a>.</p>
+
+</div>
+</div>
+<a id="a04ee7895f6c4b4332525340214a44fab" name="a04ee7895f6c4b4332525340214a44fab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04ee7895f6c4b4332525340214a44fab">&#9670;&#160;</a></span>GetOriginalColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::GetOriginalColor </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The color that the picker was opened with </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00162">162</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a14bb3d9be860dfbfcc4f6feff0573349" name="a14bb3d9be860dfbfcc4f6feff0573349"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14bb3d9be860dfbfcc4f6feff0573349">&#9670;&#160;</a></span>GetOriginalPreviewBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::GetOriginalPreviewBounds </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The area of the preview of the original color, which goes back to it when clicked </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00185">185</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_graphics_structs_8h_source.html#l00960">IRECT::FracRectHorizontal()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00230">OnMouseDown()</a>.</p>
+
+</div>
+</div>
+<a id="a531221b8e6dea2129f2d5f67a85687a8" name="a531221b8e6dea2129f2d5f67a85687a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a531221b8e6dea2129f2d5f67a85687a8">&#9670;&#160;</a></span>GetPanelBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp; IColorPickerControl::GetPanelBounds </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd>The area of the popover's background (not including its arrow or shadow) </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00168">168</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a2b19b6a4400824e5a57dc43d0ac46a18" name="a2b19b6a4400824e5a57dc43d0ac46a18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b19b6a4400824e5a57dc43d0ac46a18">&#9670;&#160;</a></span>IsOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IColorPickerControl::IsOpen </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Returns</dt><dd><code>true</code> if the picker is on screen </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00156">156</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a6c5a3c18f6a451c7a927b7e27fc672c4" name="a6c5a3c18f6a451c7a927b7e27fc672c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c5a3c18f6a451c7a927b7e27fc672c4">&#9670;&#160;</a></span>OnAccessibleAction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IColorPickerControl::OnAccessibleAction </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group___i_graphics_structs.html#ga84d4fb0849d8e9e0fff8e78395b7fe0f">EAccessibleAction</a>&#160;</td>
+          <td class="paramname"><em>action</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>nodeIdx</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>value</em> = <code>1.</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Perform an action requested by assistive technology or keyboard navigation. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">action</td><td>The action to perform </td></tr>
+    <tr><td class="paramname">nodeIdx</td><td>The index of the node that the action should be performed on, in the list supplied by <a class="el" href="class_i_color_picker_control.html#a38aecd62c08d2cabb0b55adfc81533a4" title="Describe the control for assistive technology (e.g.">GetAccessibleNodes()</a> </td></tr>
+    <tr><td class="paramname">value</td><td>For EAccessibleAction::SetValue the new value, in the units of IAccessibleNode::value. For EAccessibleAction::Increment / EAccessibleAction::Decrement the number of steps </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><code>true</code> if the action was handled </dd></dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#aa2b007b0c5017f1d3a8d8bae01960712">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00417">417</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_control_8cpp_source.html#l00198">IControl::SetDirty()</a>.</p>
+
+</div>
+</div>
+<a id="aea6538177c0db7830243344990487480" name="aea6538177c0db7830243344990487480"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea6538177c0db7830243344990487480">&#9670;&#160;</a></span>OnKeyDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IColorPickerControl::OnKeyDown </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_key_press.html">IKeyPress</a> &amp;&#160;</td>
+          <td class="paramname"><em>key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implement this method to respond to a key down event on this control. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>The X coordinate of the mouse at the time of this key down event </td></tr>
+    <tr><td class="paramname">y</td><td>The Y coordinate of the mouse at the time of this key down event </td></tr>
+    <tr><td class="paramname">key</td><td>Info about the keypress </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#a6eb800c82d6960baab8e691bb5222680">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00280">280</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_color_picker_control_8h_source.html#l00112">Close()</a>, <a class="el" href="_i_color_picker_control_8h_source.html#l00453">GetHexStr()</a>, <a class="el" href="_i_control_8h_source.html#l00472">IControl::GetUI()</a>, <a class="el" href="_i_color_picker_control_8h_source.html#l00463">ParseHexStr()</a>, and <a class="el" href="class_i_graphics.html#a37af03428d6bd7637999688358d37f63">IGraphics::SetTextInClipboard()</a>.</p>
 
 </div>
 </div>
@@ -628,7 +1518,1018 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Reimplemented from <a class="el" href="class_i_control.html#a4bf75d9b7be5d293b801b65c8834295e">IControl</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00149">149</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00230">230</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_color_picker_control_8h_source.html#l00112">Close()</a>, <a class="el" href="_i_color_picker_control_8h_source.html#l00185">GetOriginalPreviewBounds()</a>, and <a class="el" href="_i_control_8cpp_source.html#l00198">IControl::SetDirty()</a>.</p>
+
+</div>
+</div>
+<a id="ab8f777e23990983819756192a8e651fc" name="ab8f777e23990983819756192a8e651fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8f777e23990983819756192a8e651fc">&#9670;&#160;</a></span>OnMouseDrag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::OnMouseDrag </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>dX</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>dY</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_mouse_mod.html">IMouseMod</a> &amp;&#160;</td>
+          <td class="paramname"><em>mod</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implement this method to respond to a mouse drag event on this control. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>The X coordinate of the mouse event </td></tr>
+    <tr><td class="paramname">y</td><td>The Y coordinate of the mouse event </td></tr>
+    <tr><td class="paramname">dX</td><td>The X delta (difference) since the last event </td></tr>
+    <tr><td class="paramname">dY</td><td>The Y delta (difference) since the last event </td></tr>
+    <tr><td class="paramname">mod</td><td>A struct indicating which modifier keys are held for the event </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#ab5b2fc14c84159cd5e0af3386a2a12e5">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00269">269</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="af9883473e84fbff843115e43f316f0f7" name="af9883473e84fbff843115e43f316f0f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9883473e84fbff843115e43f316f0f7">&#9670;&#160;</a></span>OnMouseUp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::OnMouseUp </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_i_mouse_mod.html">IMouseMod</a> &amp;&#160;</td>
+          <td class="paramname"><em>mod</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implement this method to respond to a mouse up event on this control. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>The X coordinate of the mouse event </td></tr>
+    <tr><td class="paramname">y</td><td>The Y coordinate of the mouse event </td></tr>
+    <tr><td class="paramname">mod</td><td>A struct indicating which modifier keys are held for the event </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#a919eb7860ce5559e589f95ceb3309df7">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00275">275</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="ace194e2ba10809216425013694889a4e" name="ace194e2ba10809216425013694889a4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace194e2ba10809216425013694889a4e">&#9670;&#160;</a></span>OnTextEntryCompletion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::OnTextEntryCompletion </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>str</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>valIdx</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implement this method to handle text input after <a class="el" href="class_i_graphics.html#a1e848b57678588b4d0a1f9153a7f670b" title="Create a text entry box.">IGraphics::CreateTextEntry</a>/IControl<a class="el" href="class_i_control.html#a8adc93eefc60c189e4baffc21d21916e" title="Call this method in response to a mouse event to create an edit box so the user can enter a value,...">PromptUserInput</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">str</td><td>A CString with the inputted text </td></tr>
+    <tr><td class="paramname">valIdx</td><td>An index that indicates which of the control's values the text completion relates to </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Reimplemented from <a class="el" href="class_i_control.html#ac605973190fc20fdb94929f119fbb875">IControl</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00360">360</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">References <a class="el" href="_i_color_picker_control_8h_source.html#l00463">ParseHexStr()</a>, and <a class="el" href="_i_control_8cpp_source.html#l00198">IControl::SetDirty()</a>.</p>
+
+</div>
+</div>
+<a id="a1435f984eae7b1600c0e599bf56f4345" name="a1435f984eae7b1600c0e599bf56f4345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1435f984eae7b1600c0e599bf56f4345">&#9670;&#160;</a></span>ParseHexStr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool IColorPickerControl::ParseHexStr </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>str</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Parse a hex code. </p>
+<p >The # is optional, and it can have 3 (RGB), 4 (RGBA), 6 (RRGGBB) or 8 (RRGGBBAA) digits </p><dl class="section return"><dt>Returns</dt><dd><code>false</code> if the string isn't a hex code </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00463">463</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_i_color_picker_control_8h_source.html#l00280">OnKeyDown()</a>, and <a class="el" href="_i_color_picker_control_8h_source.html#l00360">OnTextEntryCompletion()</a>.</p>
+
+</div>
+</div>
+<a id="aa21539bbce34f4b822268cfd889aa6ba" name="aa21539bbce34f4b822268cfd889aa6ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa21539bbce34f4b822268cfd889aa6ba">&#9670;&#160;</a></span>SetColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the color while the picker is open, as if the user had chosen it. </p>
+<p >The callback is called if it changes </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00165">165</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a85591824d2db77236f1ad6d965ed25c5" name="a85591824d2db77236f1ad6d965ed25c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85591824d2db77236f1ad6d965ed25c5">&#9670;&#160;</a></span>SetFieldColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetFieldColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call this to set the background color of the hex field. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00198">198</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a975271fd152dbf38a0561af9d220d178" name="a975271fd152dbf38a0561af9d220d178"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a975271fd152dbf38a0561af9d220d178">&#9670;&#160;</a></span>SetFocusColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetFocusColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call this to set the color that shows which part has the keyboard focus. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00202">202</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a1993f29964e14fa72d46dd09069f5886" name="a1993f29964e14fa72d46dd09069f5886"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1993f29964e14fa72d46dd09069f5886">&#9670;&#160;</a></span>SetFrameColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetFrameColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call this to set the color of the thin outlines of the square, the bars, the preview and the hex field. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00200">200</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a034e22fcc75b51d1367b4b73a01cde10" name="a034e22fcc75b51d1367b4b73a01cde10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a034e22fcc75b51d1367b4b73a01cde10">&#9670;&#160;</a></span>SetPanelBorderColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetPanelBorderColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call this to set the color of the outline of the popover. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00196">196</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a57fe3c7ca59ca77fdc6115e9ecb7f724" name="a57fe3c7ca59ca77fdc6115e9ecb7f724"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57fe3c7ca59ca77fdc6115e9ecb7f724">&#9670;&#160;</a></span>SetPanelColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetPanelColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Call this to set the color of the popover's background. </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00194">194</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a06d823794b9bc396079f13210ed4db69" name="a06d823794b9bc396079f13210ed4db69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06d823794b9bc396079f13210ed4db69">&#9670;&#160;</a></span>SetShowAlpha()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void IColorPickerControl::SetShowAlpha </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>show</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set whether there is a bar to choose the opacity. </p>
+<p >Takes effect the next time the picker is opened </p>
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00191">191</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a06ad3383e7e4fe5c23899d5789ebc88a" name="a06ad3383e7e4fe5c23899d5789ebc88a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06ad3383e7e4fe5c23899d5789ebc88a">&#9670;&#160;</a></span>mAlphaBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mAlphaBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00572">572</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a33cb7ccecf145e13f1592c6e36c9ce4c" name="a33cb7ccecf145e13f1592c6e36c9ce4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33cb7ccecf145e13f1592c6e36c9ce4c">&#9670;&#160;</a></span>mArrowPos</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mArrowPos = 0.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00576">576</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a3f62ef7bf0acfa2e4b8c8d593a79173b" name="a3f62ef7bf0acfa2e4b8c8d593a79173b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f62ef7bf0acfa2e4b8c8d593a79173b">&#9670;&#160;</a></span>mArrowSide</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">EArrowSide IColorPickerControl::mArrowSide = kArrowNone</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00575">575</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="ab2419a7de0bb8e463c4c83fc3ce7bda9" name="ab2419a7de0bb8e463c4c83fc3ce7bda9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2419a7de0bb8e463c4c83fc3ce7bda9">&#9670;&#160;</a></span>mArrowSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mArrowSize = 8.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00592">592</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a314f9bd8de59310053a731444ffa9268" name="a314f9bd8de59310053a731444ffa9268"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a314f9bd8de59310053a731444ffa9268">&#9670;&#160;</a></span>mBarHeight</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mBarHeight = 12.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00589">589</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="ac5e9ded068708a9c24017ab392c438ee" name="ac5e9ded068708a9c24017ab392c438ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5e9ded068708a9c24017ab392c438ee">&#9670;&#160;</a></span>mCheckerDarkColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mCheckerDarkColor = <a class="el" href="struct_i_color.html">IColor</a>(255, 204, 204, 204)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00584">584</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a9fc25aee69ac7b3a40265f8ea720ecf3" name="a9fc25aee69ac7b3a40265f8ea720ecf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fc25aee69ac7b3a40265f8ea720ecf3">&#9670;&#160;</a></span>mCheckerLightColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mCheckerLightColor = COLOR_WHITE</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00583">583</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a84953191f65ed070b0232d6afbe29582" name="a84953191f65ed070b0232d6afbe29582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84953191f65ed070b0232d6afbe29582">&#9670;&#160;</a></span>mDropShadowSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mDropShadowSize = 10.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00593">593</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a34eaf4150e391e4694ca2ffec6a1e432" name="a34eaf4150e391e4694ca2ffec6a1e432"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34eaf4150e391e4694ca2ffec6a1e432">&#9670;&#160;</a></span>mFieldColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mFieldColor = COLOR_WHITE</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00580">580</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a72a630d5a36e06ef3ea5e8a7bc6e4b1e" name="a72a630d5a36e06ef3ea5e8a7bc6e4b1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72a630d5a36e06ef3ea5e8a7bc6e4b1e">&#9670;&#160;</a></span>mFocusColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mFocusColor = <a class="el" href="struct_i_color.html">IColor</a>(255, 0, 122, 255)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00582">582</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a251c0488d84f36ba99ec930a516901fa" name="a251c0488d84f36ba99ec930a516901fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a251c0488d84f36ba99ec930a516901fa">&#9670;&#160;</a></span>mFrameColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mFrameColor = <a class="el" href="struct_i_color.html">IColor</a>(40, 0, 0, 0)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00581">581</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a49ff9fd0d0dd6754097ecd0fb592bd12" name="a49ff9fd0d0dd6754097ecd0fb592bd12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49ff9fd0d0dd6754097ecd0fb592bd12">&#9670;&#160;</a></span>mHexBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mHexBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00574">574</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a806a208d98ed7d850333e1bb55dddef5" name="a806a208d98ed7d850333e1bb55dddef5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a806a208d98ed7d850333e1bb55dddef5">&#9670;&#160;</a></span>mHueBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mHueBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00571">571</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a40855abe60d7d31c80adf209985fd4ed" name="a40855abe60d7d31c80adf209985fd4ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40855abe60d7d31c80adf209985fd4ed">&#9670;&#160;</a></span>mPadding</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mPadding = 12.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00587">587</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a96b558b401fcbda15e7610242b8b3a1c" name="a96b558b401fcbda15e7610242b8b3a1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96b558b401fcbda15e7610242b8b3a1c">&#9670;&#160;</a></span>mPanel</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mPanel</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00568">568</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="afe1bf85562e3f9145fa88ad172c00cc8" name="afe1bf85562e3f9145fa88ad172c00cc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe1bf85562e3f9145fa88ad172c00cc8">&#9670;&#160;</a></span>mPanelBorderColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mPanelBorderColor = <a class="el" href="struct_i_color.html">IColor</a>(50, 0, 0, 0)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00579">579</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a8361025dfc211d86b7746528019234ce" name="a8361025dfc211d86b7746528019234ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8361025dfc211d86b7746528019234ce">&#9670;&#160;</a></span>mPanelColor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_color.html">IColor</a> IColorPickerControl::mPanelColor = <a class="el" href="struct_i_color.html">IColor</a>(255, 250, 250, 250)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00578">578</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="aac66165e74e755af5e7b6cd6af4115aa" name="aac66165e74e755af5e7b6cd6af4115aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac66165e74e755af5e7b6cd6af4115aa">&#9670;&#160;</a></span>mPreviewBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mPreviewBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00573">573</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a3b77e0a715c2d361d355838e7701280d" name="a3b77e0a715c2d361d355838e7701280d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b77e0a715c2d361d355838e7701280d">&#9670;&#160;</a></span>mRoundness</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mRoundness = 8.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00591">591</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a4749be061c9902f02b2c6ef453a8df98" name="a4749be061c9902f02b2c6ef453a8df98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4749be061c9902f02b2c6ef453a8df98">&#9670;&#160;</a></span>mRowHeight</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mRowHeight = 26.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00590">590</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a22420a086f9d5fefc8ea3bcc8a79b119" name="a22420a086f9d5fefc8ea3bcc8a79b119"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22420a086f9d5fefc8ea3bcc8a79b119">&#9670;&#160;</a></span>mSVBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mSVBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00570">570</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="ab855da3e3278ef289e08249cf3beca4f" name="ab855da3e3278ef289e08249cf3beca4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab855da3e3278ef289e08249cf3beca4f">&#9670;&#160;</a></span>mSVHeight</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mSVHeight = 150.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00588">588</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="a2f3df92d46c152601deb450ca64e64c7" name="a2f3df92d46c152601deb450ca64e64c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f3df92d46c152601deb450ca64e64c7">&#9670;&#160;</a></span>mTitleBounds</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_i_r_e_c_t.html">IRECT</a> IColorPickerControl::mTitleBounds</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00569">569</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
+
+</div>
+</div>
+<a id="ade8b3c0c41fae1da31d076ee1ef94cda" name="ade8b3c0c41fae1da31d076ee1ef94cda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade8b3c0c41fae1da31d076ee1ef94cda">&#9670;&#160;</a></span>mWidth</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float IColorPickerControl::mWidth = 232.f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_color_picker_control_8h_source.html#l00586">586</a> of file <a class="el" href="_i_color_picker_control_8h_source.html">IColorPickerControl.h</a>.</p>
 
 </div>
 </div>

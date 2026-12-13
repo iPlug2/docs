@@ -156,8 +156,6 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:afdbd66eb3a99ab465f367d20e4e20f20"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a13d5806bc3c581a853f294002a852ba0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#a13d5806bc3c581a853f294002a852ba0">PromptForDirectory</a> (WDL_String &amp;path, IFileDialogCompletionHandlerFunc completionHandler) override</td></tr>
 <tr class="separator:a13d5806bc3c581a853f294002a852ba0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaf9252b588198eef44ff72c91c9c23c7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#aaf9252b588198eef44ff72c91c9c23c7">PromptForColor</a> (<a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str, IColorPickerHandlerFunc func) override</td></tr>
-<tr class="separator:aaf9252b588198eef44ff72c91c9c23c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a43ed670db675571f4066b932c98a3e2e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#a43ed670db675571f4066b932c98a3e2e">OpenURL</a> (const char *url, const char *msgWindowTitle, const char *confirmMsg, const char *errMsgOnFailure) override</td></tr>
 <tr class="separator:a43ed670db675571f4066b932c98a3e2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a432872907918ca13c7bb7a7da86f5df5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#a432872907918ca13c7bb7a7da86f5df5">PlatformSupportsMultiTouch</a> () const override</td></tr>
@@ -181,6 +179,8 @@ Public Attributes</h2></td></tr>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:af228ade577d9483ed46c032eec0293ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_i_popup_menu.html">IPopupMenu</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#af228ade577d9483ed46c032eec0293ac">CreatePlatformPopupMenu</a> (<a class="el" href="class_i_popup_menu.html">IPopupMenu</a> &amp;menu, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> bounds, bool &amp;isAsync) override</td></tr>
 <tr class="separator:af228ade577d9483ed46c032eec0293ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10db4db8d8b238783e25dd29bcecfb21"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#a10db4db8d8b238783e25dd29bcecfb21">CreatePlatformColorPicker</a> (<a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str, IColorPickerHandlerFunc func) override</td></tr>
+<tr class="separator:a10db4db8d8b238783e25dd29bcecfb21"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f250da0d19fba5124c5f17b15d78eef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics_web.html#a6f250da0d19fba5124c5f17b15d78eef">CreatePlatformTextEntry</a> (int paramIdx, const <a class="el" href="struct_i_text.html">IText</a> &amp;text, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;bounds, int length, const char *str) override</td></tr>
 <tr class="separator:a6f250da0d19fba5124c5f17b15d78eef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -300,6 +300,50 @@ Protected Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00073">73</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
+
+</div>
+</div>
+<a id="a10db4db8d8b238783e25dd29bcecfb21" name="a10db4db8d8b238783e25dd29bcecfb21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10db4db8d8b238783e25dd29bcecfb21">&#9670;&#160;</a></span>CreatePlatformColorPicker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IGraphicsWeb::CreatePlatformColorPicker </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
+          <td class="paramname"><em>color</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>str</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IColorPickerHandlerFunc&#160;</td>
+          <td class="paramname"><em>func</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8cpp_source.html#l01251">1251</a> of file <a class="el" href="_i_graphics_web_8cpp_source.html">IGraphicsWeb.cpp</a>.</p>
 
 </div>
 </div>
@@ -859,7 +903,7 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00086">86</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00085">85</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
 
 </div>
 </div>
@@ -887,50 +931,6 @@ Protected Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_web_8cpp_source.html#l01581">1581</a> of file <a class="el" href="_i_graphics_web_8cpp_source.html">IGraphicsWeb.cpp</a>.</p>
-
-</div>
-</div>
-<a id="aaf9252b588198eef44ff72c91c9c23c7" name="aaf9252b588198eef44ff72c91c9c23c7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaf9252b588198eef44ff72c91c9c23c7">&#9670;&#160;</a></span>PromptForColor()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool IGraphicsWeb::PromptForColor </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_i_color.html">IColor</a> &amp;&#160;</td>
-          <td class="paramname"><em>color</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const char *&#160;</td>
-          <td class="paramname"><em>str</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">IColorPickerHandlerFunc&#160;</td>
-          <td class="paramname"><em>func</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">override</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8cpp_source.html#l01251">1251</a> of file <a class="el" href="_i_graphics_web_8cpp_source.html">IGraphicsWeb.cpp</a>.</p>
 
 </div>
 </div>
@@ -1201,7 +1201,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00090">90</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00089">89</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
 
 </div>
 </div>
@@ -1217,7 +1217,7 @@ Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00091">91</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="_i_graphics_web_8h_source.html#l00090">90</a> of file <a class="el" href="_i_graphics_web_8h_source.html">IGraphicsWeb.h</a>.</p>
 
 </div>
 </div>

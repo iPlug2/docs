@@ -545,9 +545,9 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateTooltip
 <tr class="memitem:a542c8469a9d12e0d34f7921ad4c43343 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a542c8469a9d12e0d34f7921ad4c43343">PromptForDirectory</a> (WDL_String &amp;dir, IFileDialogCompletionHandlerFunc completionHandler=nullptr)=0</td></tr>
 <tr class="memdesc:a542c8469a9d12e0d34f7921ad4c43343 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a platform file prompt dialog to choose a directory path for opening/saving a directory.  <a href="class_i_graphics.html#a542c8469a9d12e0d34f7921ad4c43343">More...</a><br /></td></tr>
 <tr class="separator:a542c8469a9d12e0d34f7921ad4c43343 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a71b874d1960c1bb5c97fdb9ad796acf8 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a71b874d1960c1bb5c97fdb9ad796acf8">PromptForColor</a> (<a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str=&quot;&quot;, IColorPickerHandlerFunc func=nullptr)=0</td></tr>
-<tr class="memdesc:a71b874d1960c1bb5c97fdb9ad796acf8 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a platform color chooser dialog.  <a href="class_i_graphics.html#a71b874d1960c1bb5c97fdb9ad796acf8">More...</a><br /></td></tr>
-<tr class="separator:a71b874d1960c1bb5c97fdb9ad796acf8 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae37defcf8fbab81ead0e3992d891ed37 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37">PromptForColor</a> (<a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str=&quot;&quot;, IColorPickerHandlerFunc func=nullptr, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> &amp;anchorArea=<a class="el" href="struct_i_r_e_c_t.html">IRECT</a>())</td></tr>
+<tr class="memdesc:ae37defcf8fbab81ead0e3992d891ed37 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prompt the user to choose a color.  <a href="class_i_graphics.html#ae37defcf8fbab81ead0e3992d891ed37">More...</a><br /></td></tr>
+<tr class="separator:ae37defcf8fbab81ead0e3992d891ed37 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0d23572c0f154262ff7dc7387bf7c3d1 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a0d23572c0f154262ff7dc7387bf7c3d1">OpenURL</a> (const char *url, const char *msgWindowTitle=0, const char *confirmMsg=0, const char *errMsgOnFailure=0)=0</td></tr>
 <tr class="memdesc:a0d23572c0f154262ff7dc7387bf7c3d1 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Open a URL in the platform's default browser.  <a href="class_i_graphics.html#a0d23572c0f154262ff7dc7387bf7c3d1">More...</a><br /></td></tr>
 <tr class="separator:a0d23572c0f154262ff7dc7387bf7c3d1 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -816,6 +816,15 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateTooltip
 <tr class="memitem:ac87a5f2cea437435c5ec1ef58fe72675 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#ac87a5f2cea437435c5ec1ef58fe72675">RemoveTextEntryControl</a> ()</td></tr>
 <tr class="memdesc:ac87a5f2cea437435c5ec1ef58fe72675 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> text entry, use platform text entry if available.  <a href="class_i_graphics.html#ac87a5f2cea437435c5ec1ef58fe72675">More...</a><br /></td></tr>
 <tr class="separator:ac87a5f2cea437435c5ec1ef58fe72675 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab900962c345bb631e0dfabd94cc9e47f inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f">AttachColorPickerControl</a> (const <a class="el" href="struct_i_text.html">IText</a> &amp;text=DEFAULT_TEXT, bool showAlpha=true)</td></tr>
+<tr class="memdesc:ab900962c345bb631e0dfabd94cc9e47f inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attach a color picker that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>, to override the platform color picker.  <a href="class_i_graphics.html#ab900962c345bb631e0dfabd94cc9e47f">More...</a><br /></td></tr>
+<tr class="separator:ab900962c345bb631e0dfabd94cc9e47f inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1a6259565561985c5931d6970eed27f inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#ad1a6259565561985c5931d6970eed27f">AttachColorPickerControl</a> (<a class="el" href="class_i_color_picker_control.html">IColorPickerControl</a> *pControl)</td></tr>
+<tr class="memdesc:ad1a6259565561985c5931d6970eed27f inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attach your own color picker, a control that inherits from <a class="el" href="class_i_color_picker_control.html" title="A color picker popover that is drawn by IGraphics, to optionally override the platform color picker.">IColorPickerControl</a>, to override the platform color picker.  <a href="class_i_graphics.html#ad1a6259565561985c5931d6970eed27f">More...</a><br /></td></tr>
+<tr class="separator:ad1a6259565561985c5931d6970eed27f inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f2c26ddc943ba089bc9ea5181bc55a7 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a3f2c26ddc943ba089bc9ea5181bc55a7">RemoveColorPickerControl</a> ()</td></tr>
+<tr class="memdesc:a3f2c26ddc943ba089bc9ea5181bc55a7 inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove the <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> color picker, use the platform color picker if available.  <a href="class_i_graphics.html#a3f2c26ddc943ba089bc9ea5181bc55a7">More...</a><br /></td></tr>
+<tr class="separator:a3f2c26ddc943ba089bc9ea5181bc55a7 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6b0a205e6e3326fdb87dafec233f39eb inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a6b0a205e6e3326fdb87dafec233f39eb">AttachBubbleControl</a> (const <a class="el" href="struct_i_text.html">IText</a> &amp;text=DEFAULT_TEXT)</td></tr>
 <tr class="memdesc:a6b0a205e6e3326fdb87dafec233f39eb inherit pub_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Attach the default control to show text as a control changes.  <a href="class_i_graphics.html#a6b0a205e6e3326fdb87dafec233f39eb">More...</a><br /></td></tr>
 <tr class="separator:a6b0a205e6e3326fdb87dafec233f39eb inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -867,6 +876,8 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateTooltip
 <tr class="separator:ad31a6269ed8eb1308eb24b50d4b743c2 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2bc8a3e37076b853294f5c2a060e3536 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_i_text_entry_control.html">ITextEntryControl</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a2bc8a3e37076b853294f5c2a060e3536">GetTextEntryControl</a> ()</td></tr>
 <tr class="separator:a2bc8a3e37076b853294f5c2a060e3536 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51ca7f40ecc68410ba241c6854251b80 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_i_color_picker_control.html">IColorPickerControl</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a51ca7f40ecc68410ba241c6854251b80">GetColorPickerControl</a> ()</td></tr>
+<tr class="separator:a51ca7f40ecc68410ba241c6854251b80 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d57ecac0476325af0710bb2b1a97fc4 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_i_bubble_control.html">IBubbleControl</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a6d57ecac0476325af0710bb2b1a97fc4">GetBubbleControl</a> (int i=0)</td></tr>
 <tr class="separator:a6d57ecac0476325af0710bb2b1a97fc4 inherit pub_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7cbe718d325f933967219a87c5214d82 inherit pub_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#a7cbe718d325f933967219a87c5214d82">NBubbleControls</a> () const</td></tr>
@@ -1073,6 +1084,9 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:aa7dc8a78a1ea1b8a766b596face37e0b inherit pro_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="class_i_popup_menu.html">IPopupMenu</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#aa7dc8a78a1ea1b8a766b596face37e0b">CreatePlatformPopupMenu</a> (<a class="el" href="class_i_popup_menu.html">IPopupMenu</a> &amp;menu, const <a class="el" href="struct_i_r_e_c_t.html">IRECT</a> bounds, bool &amp;isAsync)=0</td></tr>
 <tr class="memdesc:aa7dc8a78a1ea1b8a766b596face37e0b inherit pro_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls the platform backend to create the platform popup menu.  <a href="class_i_graphics.html#aa7dc8a78a1ea1b8a766b596face37e0b">More...</a><br /></td></tr>
 <tr class="separator:aa7dc8a78a1ea1b8a766b596face37e0b inherit pro_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab16481dfa203fe50d32812852364362e inherit pro_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#ab16481dfa203fe50d32812852364362e">CreatePlatformColorPicker</a> (<a class="el" href="struct_i_color.html">IColor</a> &amp;color, const char *str, IColorPickerHandlerFunc func)=0</td></tr>
+<tr class="memdesc:ab16481dfa203fe50d32812852364362e inherit pro_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a platform color chooser dialog.  <a href="class_i_graphics.html#ab16481dfa203fe50d32812852364362e">More...</a><br /></td></tr>
+<tr class="separator:ab16481dfa203fe50d32812852364362e inherit pro_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa19fc1038d0e25ad9183f76f1cf6944e inherit pro_methods_class_i_graphics"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_i_graphics.html#aa19fc1038d0e25ad9183f76f1cf6944e">ConstrainDrawScale</a> (float scale) const</td></tr>
 <tr class="memdesc:aa19fc1038d0e25ad9183f76f1cf6944e inherit pro_methods_class_i_graphics"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply the configured drawing-scale limits.  <a href="class_i_graphics.html#aa19fc1038d0e25ad9183f76f1cf6944e">More...</a><br /></td></tr>
 <tr class="separator:aa19fc1038d0e25ad9183f76f1cf6944e inherit pro_methods_class_i_graphics"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1301,7 +1315,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00427">427</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00394">CreateAPIBitmap()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00587">DrawBitmap()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00153">APIBitmap::GetDrawScale()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00147">APIBitmap::GetHeight()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00150">APIBitmap::GetScale()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00144">APIBitmap::GetWidth()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00755">PathFill()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02995">IGraphics::PathRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03068">IGraphics::PathTransformRestore()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03063">IGraphics::PathTransformSave()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03090">IGraphics::PathTransformTranslate()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02374">IGraphics::PopLayer()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02365">IGraphics::PushLayer()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l01559">IRECT::Translate()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00394">CreateAPIBitmap()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00587">DrawBitmap()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00153">APIBitmap::GetDrawScale()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00147">APIBitmap::GetHeight()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00150">APIBitmap::GetScale()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00144">APIBitmap::GetWidth()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00755">PathFill()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03068">IGraphics::PathRect()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03141">IGraphics::PathTransformRestore()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03136">IGraphics::PathTransformSave()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l03163">IGraphics::PathTransformTranslate()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02447">IGraphics::PopLayer()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02438">IGraphics::PushLayer()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l01559">IRECT::Translate()</a>.</p>
 
 </div>
 </div>
@@ -1335,7 +1349,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00531">531</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l00939">IGraphics::BeginFrame()</a>, <a class="el" href="_i_graphics_8h_source.html#l01123">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01111">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01107">IGraphics::WindowWidth()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l00985">IGraphics::BeginFrame()</a>, <a class="el" href="_i_graphics_8h_source.html#l01133">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01121">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01117">IGraphics::WindowWidth()</a>.</p>
 
 </div>
 </div>
@@ -1444,7 +1458,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00394">394</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01123">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01111">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01107">IGraphics::WindowWidth()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01133">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01121">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01117">IGraphics::WindowWidth()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00427">ApplyShadowMask()</a>.</p>
 
@@ -1531,7 +1545,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00705">705</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l03068">IGraphics::PathTransformRestore()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l03063">IGraphics::PathTransformSave()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l03141">IGraphics::PathTransformRestore()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l03136">IGraphics::PathTransformSave()</a>.</p>
 
 </div>
 </div>
@@ -1590,7 +1604,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00695">695</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l02587">IGraphics::DoMeasureTextRotation()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l02660">IGraphics::DoMeasureTextRotation()</a>, and <a class="el" href="_i_graphics_structs_8h_source.html#l00833">IRECT::W()</a>.</p>
 
 </div>
 </div>
@@ -1993,7 +2007,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00502">502</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01123">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01111">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01107">IGraphics::WindowWidth()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01133">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01121">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01117">IGraphics::WindowWidth()</a>.</p>
 
 </div>
 </div>
@@ -2026,7 +2040,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00549">549</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01123">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01111">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01107">IGraphics::WindowWidth()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l01133">IGraphics::GetScreenScale()</a>, <a class="el" href="_i_graphics_8h_source.html#l01121">IGraphics::WindowHeight()</a>, and <a class="el" href="_i_graphics_8h_source.html#l01117">IGraphics::WindowWidth()</a>.</p>
 
 </div>
 </div>
@@ -2169,7 +2183,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00412">412</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_private_8h_source.html#l00141">APIBitmap::GetBitmap()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00147">APIBitmap::GetHeight()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00144">APIBitmap::GetWidth()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02374">IGraphics::PopLayer()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l02365">IGraphics::PushLayer()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_private_8h_source.html#l00141">APIBitmap::GetBitmap()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00147">APIBitmap::GetHeight()</a>, <a class="el" href="_i_graphics_private_8h_source.html#l00144">APIBitmap::GetWidth()</a>, <a class="el" href="_i_graphics_8cpp_source.html#l02447">IGraphics::PopLayer()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l02438">IGraphics::PushLayer()</a>.</p>
 
 </div>
 </div>
@@ -2285,7 +2299,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00332">332</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l00927">IGraphics::GetWinModuleHandle()</a>, and <a class="el" href="_i_plug_paths_8h.html#a0238ef4a2d49efc240321b8b5ce290fe">LoadWinResource()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8h_source.html#l00930">IGraphics::GetWinModuleHandle()</a>, and <a class="el" href="_i_plug_paths_8h.html#a0238ef4a2d49efc240321b8b5ce290fe">LoadWinResource()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00284">LoadBitmap()</a>.</p>
 
@@ -2467,7 +2481,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00284">284</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00277">BitmapExtSupported()</a>, <a class="el" href="_i_graphics_8h_source.html#l01127">IGraphics::GetRoundedScreenScale()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00332">LoadAPIBitmap()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l02232">IGraphics::SearchImageResource()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00277">BitmapExtSupported()</a>, <a class="el" href="_i_graphics_8h_source.html#l01137">IGraphics::GetRoundedScreenScale()</a>, <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00332">LoadAPIBitmap()</a>, and <a class="el" href="_i_graphics_8cpp_source.html#l02289">IGraphics::SearchImageResource()</a>.</p>
 
 </div>
 </div>
@@ -2501,7 +2515,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html#l00483">483</a> of file <a class="el" href="_i_graphics_nano_v_g_8cpp_source.html">IGraphicsNanoVG.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l00224">IGraphics::RemoveAllControls()</a>.</p>
+<p class="reference">References <a class="el" href="_i_graphics_8cpp_source.html#l00229">IGraphics::RemoveAllControls()</a>.</p>
 
 </div>
 </div>

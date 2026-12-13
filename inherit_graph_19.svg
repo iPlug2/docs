@@ -215,7 +215,7 @@
 <!-- Node14 -->
 <g id="node18" class="node">
 <title>Node14</title>
-<g id="a_node18"><a xlink:href="class_i_color_picker_control.html" target="_top" xlink:title="A control for choosing a color.">
+<g id="a_node18"><a xlink:href="class_i_color_picker_control.html" target="_top" xlink:title="A color picker popover that is drawn by IGraphics, to optionally override the platform color picker.">
 <polygon fill="white" stroke="#666666" points="277,-1555 176,-1555 176,-1536 277,-1536 277,-1555"/>
 <text text-anchor="middle" x="226.5" y="-1543" font-family="Helvetica,sans-Serif" font-size="10.00">IColorPickerControl</text>
 </a>

@@ -150,6 +150,23 @@ Keyboard navigation</h1>
 <td class="markdownTableBodyNone">Typing   </td><td class="markdownTableBodyNone">Move to the item that starts with what was typed   </td></tr>
 </table>
 <p >While the menu is open it is modal and has the keyboard focus, which goes back to where it was when the menu closes.</p>
+<p >The same goes for the color picker that is drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> (<code>AttachColorPickerControl()</code>), which is exposed as a group of sliders (saturation, brightness, hue and opacity) and a text input for the hex code:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Key   </th><th class="markdownTableHeadNone">Action in an open color picker    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Tab / Shift+Tab   </td><td class="markdownTableBodyNone">Move between the square, the hue bar, the opacity bar and the hex field    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Arrows   </td><td class="markdownTableBodyNone">Change the focused part (in the square, left/right is the saturation and up/down the brightness). Hold Shift for bigger steps    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Home / End   </td><td class="markdownTableBodyNone">Set the focused bar to its minimum / maximum    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Return   </td><td class="markdownTableBodyNone">In the hex field, edit the code. Elsewhere, close the picker and keep the color    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Escape   </td><td class="markdownTableBodyNone">Close the picker and go back to the original color    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Cmd/Ctrl+C, Cmd/Ctrl+V   </td><td class="markdownTableBodyNone">Copy / paste the hex code   </td></tr>
+</table>
 <p >Keys that aren't used for navigation still reach the control under the mouse and the function set with <code>SetKeyHandlerFunc()</code>, as before. <code>SetFocusRingColor()</code> changes the colour of the focus ring.</p>
 <h1><a class="anchor" id="autotoc_md4"></a>
 iOS</h1>
