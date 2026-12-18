@@ -274,12 +274,20 @@ IGraphics Popup Menu Styling</h1>
 <div class="line">  --iplug-popup-menu-separator-color: #444;</div>
 <div class="line">}</div>
 </div><!-- fragment --><p >For more specific styling, the DOM uses these class hooks: <code>.iplug-popup-menu</code>, <code>.iplug-popup-menu__panel</code>, <code>.iplug-popup-menu__item</code>, <code>.iplug-popup-menu__check</code>, <code>.iplug-popup-menu__submenu-indicator</code>, <code>.iplug-popup-menu__title</code>, and <code>.iplug-popup-menu__separator</code>.</p>
-<h1><a class="anchor" id="autotoc_md121"></a>
+<h2><a class="anchor" id="autotoc_md121"></a>
+Text Entry</h2>
+<p >By default text entries are an HTML <code>&lt;input&gt;</code> laid over the canvas, using the font, size, alignment and text entry colors of the control's <code><a class="el" href="struct_i_text.html" title="IText is used to manage font and text/text entry style for a piece of text on the UI,...">IText</a></code>. This supports IME composition, mobile virtual keyboards, the system clipboard, undo and screen readers. Return, Tab or clicking elsewhere commits the text, Escape cancels.</p>
+<p >The element is added next to the canvas (in the component's shadow root, if there is one) with the class and part name <code>iplug-text-entry</code> / <code>text-entry</code>. Its styles are set inline, so overrides need <code>!important</code>:</p>
+<div class="fragment"><div class="line">iplug-myplugin::part(text-entry) {</div>
+<div class="line">  border-radius: 4px !important;</div>
+<div class="line">}</div>
+</div><!-- fragment --><p ><code><a class="el" href="class_i_graphics.html#a4f57da0dc3b88c6b7c4f7d18b14b3d71" title="Attach a control for text entry, to override platform text entry.">IGraphics::AttachTextEntryControl()</a></code> replaces it with a text entry drawn by <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a>. That looks the same on every platform, but on the web it has no IME or virtual keyboard support, and its clipboard is private to the plug-in.</p>
+<h1><a class="anchor" id="autotoc_md122"></a>
 Debugging</h1>
-<h2><a class="anchor" id="autotoc_md122"></a>
+<h2><a class="anchor" id="autotoc_md123"></a>
 Console Messages</h2>
 <p >Both DSP and UI modules log to the browser console. DSP messages are prefixed with the plugin name.</p>
-<h2><a class="anchor" id="autotoc_md123"></a>
+<h2><a class="anchor" id="autotoc_md124"></a>
 Common Issues</h2>
 <p >**"SharedArrayBuffer is not defined"** Server missing COOP/COEP headers. Plugin will work but visualization data uses slower <code>postMessage</code> path.</p>
 <p >**"Module not found in globalThis"** DSP module failed to load. Check browser console for WASM compilation errors.</p>
@@ -288,7 +296,7 @@ Common Issues</h2>
 <li>Disabling SIMD if causing issues</li>
 <li>Checking for allocations in <code>ProcessBlock</code></li>
 </ul>
-<h2><a class="anchor" id="autotoc_md124"></a>
+<h2><a class="anchor" id="autotoc_md125"></a>
 Local Development Server</h2>
 <p >Python 3 with COOP/COEP headers:</p>
 <div class="fragment"><div class="line"><span class="comment">#!/usr/bin/env python3</span></div>
@@ -310,7 +318,7 @@ Local Development Server</h2>
 <div class="line">print(f<span class="stringliteral">&#39;Serving at http://localhost:{port}&#39;</span>)</div>
 <div class="line">HTTPServer((<span class="stringliteral">&#39;localhost&#39;</span>, port), CORPHandler).serve_forever()</div>
 </div><!-- fragment --><p >Save as <code><a class="el" href="serve_8py_source.html">serve.py</a></code> and run: <code>python3 <a class="el" href="serve_8py_source.html">serve.py</a> 8080</code></p>
-<h1><a class="anchor" id="autotoc_md125"></a>
+<h1><a class="anchor" id="autotoc_md126"></a>
 Multi-Instance Support</h1>
 <p >The WASM DSP module supports multiple plugin instances running in the same AudioWorklet context. This enables:</p>
 <ul>
@@ -318,7 +326,7 @@ Multi-Instance Support</h1>
 <li>Plugin chains where audio flows through multiple effects</li>
 <li>Hosting multiple plugins in a single web page</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md126"></a>
+<h2><a class="anchor" id="autotoc_md127"></a>
 How It Works</h2>
 <p >Each <code>AudioWorkletProcessor</code> creates its own DSP instance:</p>
 <div class="fragment"><div class="line">// In AudioWorkletProcessor constructor</div>
@@ -333,7 +341,7 @@ How It Works</h2>
 <li><code>destroyInstance(id)</code> - cleans up instance</li>
 <li>All other functions take <code>instanceId</code> as first parameter</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md127"></a>
+<h2><a class="anchor" id="autotoc_md128"></a>
 Instance Lifecycle</h2>
 <ol type="1">
 <li><b>Create</b>: Processor constructor calls <code>Module.createInstance()</code></li>
@@ -341,7 +349,7 @@ Instance Lifecycle</h2>
 <li><b>Use</b>: All WASM calls include instance ID</li>
 <li><b>Destroy</b>: On cleanup, call <code>Module.destroyInstance(instanceId)</code></li>
 </ol>
-<h2><a class="anchor" id="autotoc_md128"></a>
+<h2><a class="anchor" id="autotoc_md129"></a>
 Memory Considerations</h2>
 <p >Each instance has its own:</p><ul>
 <li>Plugin state and parameters</li>
@@ -349,7 +357,7 @@ Memory Considerations</h2>
 <li>Message port for DSP→UI communication</li>
 </ul>
 <p >The WASM module code is shared across all instances, but each instance has isolated state.</p>
-<h1><a class="anchor" id="autotoc_md129"></a>
+<h1><a class="anchor" id="autotoc_md130"></a>
 Comparison with WAM Builds</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -367,7 +375,7 @@ Comparison with WAM Builds</h1>
 </table>
 <p >Use <b>WASM Split</b> for: standalone web plugins, embedding in web apps, simple deployment.</p>
 <p >Use <b>WAM</b> for: DAW integration, WAM-compatible hosts, standardized plugin format.</p>
-<h1><a class="anchor" id="autotoc_md130"></a>
+<h1><a class="anchor" id="autotoc_md131"></a>
 WebMCP Agent Bridge</h1>
 <p >Configure a separate local preview with <code>-DIPLUG2_WASM_WEBMCP=ON</code> and build the full <code>-wasm-dist</code> target. Keep the option off for public distributions. Each enabled host page (<code>index.html</code> for <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> UIs, <code>webview.html</code> for WebView UIs) loads <code>scripts/IPlugWasmWebMCP.js</code>, which registers a set of <a href="https://webmachinelearning.github.io/webmcp/">WebMCP</a> tools on <code>document.modelContext</code> (or <code>navigator.modelContext</code> in older implementations). A compatible browser agent can discover and set parameters, snapshot and restore the complete plugin state, inspect and manipulate <a class="el" href="class_i_graphics.html" title="The lowest level base class of an IGraphics context.">IGraphics</a> controls, simulate pointer and keyboard input, take screenshots, and drive WebView UIs.</p>
 <p >In browsers without WebMCP the preview installs a local development shim at <code>window.__iplugWebMCPShim</code> with the same <code>registerTool</code> contract, so the tools can be driven from DevTools or from a browser automation MCP:</p>
@@ -375,7 +383,7 @@ WebMCP Agent Bridge</h1>
 <div class="line">await __iplugWebMCPShim.call(&#39;iplug_templateproject_get_status&#39;, {});</div>
 <div class="line">await __iplugWebMCPShim.call(&#39;iplug_templateproject_set_parameter&#39;, { paramIdx: 0, normalized: 0.25 });</div>
 </div><!-- fragment --><p >Add <code>?iplugWebMCPShim=1</code> to the URL to force the shim even when the browser has WebMCP. Tool names are prefixed with <code>iplug_&lt;pluginname&gt;_</code>; a second plugin on the same page gets an <code>_2</code> suffix. Always discover names through <code>get_status</code> rather than hard-coding them.</p>
-<h2><a class="anchor" id="autotoc_md131"></a>
+<h2><a class="anchor" id="autotoc_md132"></a>
 Readiness model</h2>
 <p >All tools are registered when the page loads, so they are discoverable before audio starts. Execution is gated: a tool that cannot run yet rejects with an <code>Error</code> whose message ends in a hint and whose <code>code</code> is one of <code>ui-not-ready</code>, <code>dsp-not-ready</code>, <code>live-edit-unavailable</code>, <code>screenshot-unavailable</code>, <code>not-supported</code>, <code>invalid-input</code>, <code>not-found</code>, <code>stale</code> or <code>disposed</code>. <code>get_status</code> reports the same information up front:</p>
 <div class="fragment"><div class="line">{</div>
@@ -386,7 +394,7 @@ Readiness model</h2>
 <div class="line">  &quot;hints&quot;: [ &quot;Parameter and state tools need the DSP: call set_audio_enabled({enabled:true}) or click Start Audio ...&quot; ]</div>
 <div class="line">}</div>
 </div><!-- fragment --><p >The DSP worklet only exists once audio has been started. <code>set_audio_enabled</code> does this, but browser autoplay rules may require a real click first; the tool then returns <code>reason: "autoplay-blocked"</code> instead of throwing. Mutating tools are serialized; read-only tools run immediately.</p>
-<h2><a class="anchor" id="autotoc_md132"></a>
+<h2><a class="anchor" id="autotoc_md133"></a>
 Tools</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -427,7 +435,7 @@ Tools</h2>
 <td class="markdownTableBodyNone"><code>get_webview_controls</code>, <code>activate_webview_action</code>   </td><td class="markdownTableBodyNone">WebView   </td><td class="markdownTableBodyNone"><code>[param-id]</code> elements, <code>data-iplug-action</code> elements and registered actions   </td></tr>
 </table>
 <p >Controls are identified by <code>tag</code> (stable, assigned in <code>AttachControl</code>) or, as a fallback, by runtime <code>index</code>. Set values on the DSP with <code>set_parameter</code> when you only care about the sound; use <code>set_control_value</code> when you want the UI control's behaviour (action functions, linked controls, gesture messages) exercised too.</p>
-<h2><a class="anchor" id="autotoc_md133"></a>
+<h2><a class="anchor" id="autotoc_md134"></a>
 Build switches</h2>
 <p >The bridge's C++ side lives in <code><a class="el" href="_i_graphics_introspect_8cpp_source.html">IGraphics/IGraphicsIntrospect.cpp</a></code> (platform independent) and <code><a class="el" href="_i_graphics_web_m_c_p_8cpp.html" title="Emscripten exports for the WebMCP agent bridge.">IGraphics/Platforms/IGraphicsWebMCP.cpp</a></code> (Emscripten exports). The CMake option defines <code>IPLUG_WEBMCP</code> for the UI and DSP targets. The default build omits the bridge script and its automation exports.</p>
 <ul>
@@ -445,7 +453,7 @@ Build switches</h2>
 <div class="line">pluginElement.addEventListener(&#39;uiready&#39;, () =&gt; bridge.refresh());</div>
 <div class="line">pluginElement.addEventListener(&#39;audioready&#39;, () =&gt; bridge.refresh());</div>
 <div class="line">bridge.dispose(); // unregisters everything</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md134"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md135"></a>
 WebView UIs</h2>
 <p ><code>webview.html</code> discovers elements with a <code>param-id</code> attribute (light DOM and open shadow roots) and clickable elements annotated with a stable <code>data-iplug-action="id"</code>. For anything asynchronous or with input, register an action from the UI's own script:</p>
 <div class="fragment"><div class="line">window.iPlugWebMCP?.registerAction({</div>
@@ -455,7 +463,7 @@ WebView UIs</h2>
 <div class="line">  run: async (input, { signal }) =&gt; { SPVFUI(0, 1); return { normalized: 1 }; }</div>
 <div class="line">});</div>
 </div><!-- fragment --><p >Registered actions take precedence over DOM actions with the same id and are cleared whenever a new document is loaded. Parameter values reach WebView controls through the normal <code>SPVFD</code> path, so <code>set_parameter</code> moves the knobs.</p>
-<h2><a class="anchor" id="autotoc_md135"></a>
+<h2><a class="anchor" id="autotoc_md136"></a>
 Verifying with a browser automation tool</h2>
 <ol type="1">
 <li>Configure with <code>-DIPLUG2_WASM_WEBMCP=ON</code>, build a distribution (<code>cmake --build --preset web --target YourPlugin-wasm-dist</code>) and serve it with the generated <code><a class="el" href="serve_8py_source.html">serve.py</a></code> (sends COOP/COEP headers and <code>Cache-Control: no-store</code>).</li>
@@ -465,7 +473,7 @@ Verifying with a browser automation tool</h2>
 </ol>
 <p >Unit tests for the JavaScript side run with:</p>
 <div class="fragment"><div class="line">node --test Tests/WebMCP/*.test.cjs</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md136"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md137"></a>
 See Also</h1>
 <ul>
 <li>How to setup iPlug2 with emscripten</li>
